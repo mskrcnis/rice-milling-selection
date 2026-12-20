@@ -1,0 +1,621 @@
+source,target,trials,entries,later,model,seed,mae_pp
+Uruguay,Arkansas,62,1611,True,xRFM,17,7.216425762041458
+Uruguay,Arkansas,62,1611,True,xRFM,29,7.152867683991494
+Uruguay,Arkansas,62,1611,True,xRFM,43,7.209780972549424
+Uruguay,Arkansas,62,1611,True,TabM,17,7.145374695865483
+Uruguay,Arkansas,62,1611,True,TabM,29,7.157927484416267
+Uruguay,Arkansas,62,1611,True,TabM,43,7.150509021227671
+Uruguay,Arkansas,62,1611,True,RealMLP,17,7.3451289137187565
+Uruguay,Arkansas,62,1611,True,RealMLP,29,7.368800008674379
+Uruguay,Arkansas,62,1611,True,RealMLP,43,7.324834539500667
+Uruguay,Arkansas,62,1611,True,Mean,,7.023328596384955
+Uruguay,Arkansas,62,1611,True,MLP,17,7.073363836087333
+Uruguay,Arkansas,62,1611,True,MLP,29,7.073402100380038
+Uruguay,Arkansas,62,1611,True,MLP,43,7.0734130464759755
+Uruguay,Arkansas,62,1611,True,Extra trees,17,7.363454502491574
+Uruguay,Arkansas,62,1611,True,Extra trees,29,7.349676677848525
+Uruguay,Arkansas,62,1611,True,Extra trees,43,7.36002640557593
+Uruguay,Arkansas,62,1611,True,Random forest,17,7.5691464784279585
+Uruguay,Arkansas,62,1611,True,Random forest,29,7.543021967210517
+Uruguay,Arkansas,62,1611,True,Random forest,43,7.545296050183233
+Uruguay,Arkansas,62,1611,True,HGB squared,17,7.222487969620864
+Uruguay,Arkansas,62,1611,True,HGB squared,29,7.222487969620864
+Uruguay,Arkansas,62,1611,True,HGB squared,43,7.222487969620864
+Uruguay,Mississippi,25,874,True,xRFM,17,6.800883163859492
+Uruguay,Mississippi,25,874,True,xRFM,29,6.730659882842704
+Uruguay,Mississippi,25,874,True,xRFM,43,6.792658199792703
+Uruguay,Mississippi,25,874,True,TabM,17,6.621845550859521
+Uruguay,Mississippi,25,874,True,TabM,29,6.6471241579041465
+Uruguay,Mississippi,25,874,True,TabM,43,6.635984845787988
+Uruguay,Mississippi,25,874,True,RealMLP,17,6.708817079784165
+Uruguay,Mississippi,25,874,True,RealMLP,29,6.711244792695965
+Uruguay,Mississippi,25,874,True,RealMLP,43,6.708921732975917
+Uruguay,Mississippi,25,874,True,Mean,,6.514774898547122
+Uruguay,Mississippi,25,874,True,MLP,17,6.586708304427206
+Uruguay,Mississippi,25,874,True,MLP,29,6.586885517305962
+Uruguay,Mississippi,25,874,True,MLP,43,6.58681069113051
+Uruguay,Mississippi,25,874,True,Extra trees,17,6.8061501443015295
+Uruguay,Mississippi,25,874,True,Extra trees,29,6.799633380623459
+Uruguay,Mississippi,25,874,True,Extra trees,43,6.800238343973126
+Uruguay,Mississippi,25,874,True,Random forest,17,6.977085102801546
+Uruguay,Mississippi,25,874,True,Random forest,29,6.980704823052727
+Uruguay,Mississippi,25,874,True,Random forest,43,6.968875795132841
+Uruguay,Mississippi,25,874,True,HGB squared,17,6.654314667224363
+Uruguay,Mississippi,25,874,True,HGB squared,29,6.654314667224363
+Uruguay,Mississippi,25,874,True,HGB squared,43,6.654314667224363
+Uruguay,Missouri,8,192,True,xRFM,17,5.978586177031202
+Uruguay,Missouri,8,192,True,xRFM,29,5.911205252011619
+Uruguay,Missouri,8,192,True,xRFM,43,5.892428894837698
+Uruguay,Missouri,8,192,True,TabM,17,5.820459353764347
+Uruguay,Missouri,8,192,True,TabM,29,5.842703257930717
+Uruguay,Missouri,8,192,True,TabM,43,5.820025461445266
+Uruguay,Missouri,8,192,True,RealMLP,17,6.080536961555481
+Uruguay,Missouri,8,192,True,RealMLP,29,6.032940864562987
+Uruguay,Missouri,8,192,True,RealMLP,43,6.0741649667422015
+Uruguay,Missouri,8,192,True,Mean,,5.7137118881350055
+Uruguay,Missouri,8,192,True,MLP,17,5.776771752776989
+Uruguay,Missouri,8,192,True,MLP,29,5.776868441642973
+Uruguay,Missouri,8,192,True,MLP,43,5.776819556782862
+Uruguay,Missouri,8,192,True,Extra trees,17,6.188232064497766
+Uruguay,Missouri,8,192,True,Extra trees,29,6.192081818993173
+Uruguay,Missouri,8,192,True,Extra trees,43,6.144781966120895
+Uruguay,Missouri,8,192,True,Random forest,17,6.289706958677736
+Uruguay,Missouri,8,192,True,Random forest,29,6.278036274595626
+Uruguay,Missouri,8,192,True,Random forest,43,6.2390727136082464
+Uruguay,Missouri,8,192,True,HGB squared,17,5.915993993971483
+Uruguay,Missouri,8,192,True,HGB squared,29,5.915993993971483
+Uruguay,Missouri,8,192,True,HGB squared,43,5.915993993971483
+Uruguay,Louisiana,29,999,True,xRFM,17,5.498679120139881
+Uruguay,Louisiana,29,999,True,xRFM,29,5.476641185309283
+Uruguay,Louisiana,29,999,True,xRFM,43,5.445177375515135
+Uruguay,Louisiana,29,999,True,TabM,17,5.316627640079019
+Uruguay,Louisiana,29,999,True,TabM,29,5.3374449190485045
+Uruguay,Louisiana,29,999,True,TabM,43,5.303964173496679
+Uruguay,Louisiana,29,999,True,RealMLP,17,5.34862472846681
+Uruguay,Louisiana,29,999,True,RealMLP,29,5.360834977319976
+Uruguay,Louisiana,29,999,True,RealMLP,43,5.319565028546416
+Uruguay,Louisiana,29,999,True,Mean,,5.431611713121434
+Uruguay,Louisiana,29,999,True,MLP,17,5.431865093369805
+Uruguay,Louisiana,29,999,True,MLP,29,5.431972087158861
+Uruguay,Louisiana,29,999,True,MLP,43,5.431830611142051
+Uruguay,Louisiana,29,999,True,Extra trees,17,5.394376100286992
+Uruguay,Louisiana,29,999,True,Extra trees,29,5.401890522324197
+Uruguay,Louisiana,29,999,True,Extra trees,43,5.408574987436176
+Uruguay,Louisiana,29,999,True,Random forest,17,5.5682461129639576
+Uruguay,Louisiana,29,999,True,Random forest,29,5.570250880368778
+Uruguay,Louisiana,29,999,True,Random forest,43,5.555096215596409
+Uruguay,Louisiana,29,999,True,HGB squared,17,5.29752859643242
+Uruguay,Louisiana,29,999,True,HGB squared,29,5.29752859643242
+Uruguay,Louisiana,29,999,True,HGB squared,43,5.29752859643242
+Arkansas,Uruguay,188,7568,False,xRFM,17,7.512836243373115
+Arkansas,Uruguay,188,7568,False,xRFM,29,7.764372154809338
+Arkansas,Uruguay,188,7568,False,xRFM,43,10.62879800833826
+Arkansas,Uruguay,188,7568,False,TabM,17,9.09465323477728
+Arkansas,Uruguay,188,7568,False,TabM,29,8.888332679245655
+Arkansas,Uruguay,188,7568,False,TabM,43,9.019873824392393
+Arkansas,Uruguay,188,7568,False,RealMLP,17,9.772345379580534
+Arkansas,Uruguay,188,7568,False,RealMLP,29,10.02104177852471
+Arkansas,Uruguay,188,7568,False,RealMLP,43,10.001566454797235
+Arkansas,Uruguay,188,7568,False,Mean,,8.67544173315939
+Arkansas,Uruguay,188,7568,False,MLP,17,8.748582850671484
+Arkansas,Uruguay,188,7568,False,MLP,29,8.748299987872654
+Arkansas,Uruguay,188,7568,False,MLP,43,8.748011905370468
+Arkansas,Uruguay,188,7568,False,Extra trees,17,9.32644026917228
+Arkansas,Uruguay,188,7568,False,Extra trees,29,9.320903141925056
+Arkansas,Uruguay,188,7568,False,Extra trees,43,9.336647338075576
+Arkansas,Uruguay,188,7568,False,Random forest,17,9.610072008485997
+Arkansas,Uruguay,188,7568,False,Random forest,29,9.568263694630668
+Arkansas,Uruguay,188,7568,False,Random forest,43,9.576158392496827
+Arkansas,Uruguay,188,7568,False,HGB squared,17,9.416191251975722
+Arkansas,Uruguay,188,7568,False,HGB squared,29,9.416191251975722
+Arkansas,Uruguay,188,7568,False,HGB squared,43,9.416191251975722
+Arkansas,Mississippi,25,874,False,xRFM,17,7.29591758750357
+Arkansas,Mississippi,25,874,False,xRFM,29,7.01605583769964
+Arkansas,Mississippi,25,874,False,xRFM,43,7.932505095246418
+Arkansas,Mississippi,25,874,False,TabM,17,6.811083709468989
+Arkansas,Mississippi,25,874,False,TabM,29,6.760066363118057
+Arkansas,Mississippi,25,874,False,TabM,43,6.77699248959468
+Arkansas,Mississippi,25,874,False,RealMLP,17,7.05798693168076
+Arkansas,Mississippi,25,874,False,RealMLP,29,7.207031742295731
+Arkansas,Mississippi,25,874,False,RealMLP,43,7.159780181658883
+Arkansas,Mississippi,25,874,False,Mean,,6.7732314132274904
+Arkansas,Mississippi,25,874,False,MLP,17,6.646648156477934
+Arkansas,Mississippi,25,874,False,MLP,29,6.6465121487306975
+Arkansas,Mississippi,25,874,False,MLP,43,6.646530195712359
+Arkansas,Mississippi,25,874,False,Extra trees,17,6.994448412004069
+Arkansas,Mississippi,25,874,False,Extra trees,29,7.013808732422735
+Arkansas,Mississippi,25,874,False,Extra trees,43,7.013073135202127
+Arkansas,Mississippi,25,874,False,Random forest,17,7.395698026826091
+Arkansas,Mississippi,25,874,False,Random forest,29,7.361108755143498
+Arkansas,Mississippi,25,874,False,Random forest,43,7.407903251175998
+Arkansas,Mississippi,25,874,False,HGB squared,17,7.047561513712902
+Arkansas,Mississippi,25,874,False,HGB squared,29,7.047561513712902
+Arkansas,Mississippi,25,874,False,HGB squared,43,7.047561513712902
+Arkansas,Missouri,8,192,False,xRFM,17,6.192848563194277
+Arkansas,Missouri,8,192,False,xRFM,29,6.14360107978185
+Arkansas,Missouri,8,192,False,xRFM,43,7.086318194866181
+Arkansas,Missouri,8,192,False,TabM,17,5.82767027836448
+Arkansas,Missouri,8,192,False,TabM,29,5.77544400134678
+Arkansas,Missouri,8,192,False,TabM,43,5.7955666694658134
+Arkansas,Missouri,8,192,False,RealMLP,17,6.400068660577139
+Arkansas,Missouri,8,192,False,RealMLP,29,6.387877206007641
+Arkansas,Missouri,8,192,False,RealMLP,43,6.51612146695455
+Arkansas,Missouri,8,192,False,Mean,,6.097077670602102
+Arkansas,Missouri,8,192,False,MLP,17,5.923398204316253
+Arkansas,Missouri,8,192,False,MLP,29,5.923176450499228
+Arkansas,Missouri,8,192,False,MLP,43,5.923314580270609
+Arkansas,Missouri,8,192,False,Extra trees,17,6.073008966522656
+Arkansas,Missouri,8,192,False,Extra trees,29,6.075891445955738
+Arkansas,Missouri,8,192,False,Extra trees,43,6.1130268786777915
+Arkansas,Missouri,8,192,False,Random forest,17,6.437769453451168
+Arkansas,Missouri,8,192,False,Random forest,29,6.437063281552563
+Arkansas,Missouri,8,192,False,Random forest,43,6.454717670793499
+Arkansas,Missouri,8,192,False,HGB squared,17,6.09191762013188
+Arkansas,Missouri,8,192,False,HGB squared,29,6.09191762013188
+Arkansas,Missouri,8,192,False,HGB squared,43,6.09191762013188
+Arkansas,Louisiana,29,999,False,xRFM,17,7.580075808305403
+Arkansas,Louisiana,29,999,False,xRFM,29,7.137110068396604
+Arkansas,Louisiana,29,999,False,xRFM,43,7.982449100894655
+Arkansas,Louisiana,29,999,False,TabM,17,6.914530673798371
+Arkansas,Louisiana,29,999,False,TabM,29,6.781976870664471
+Arkansas,Louisiana,29,999,False,TabM,43,6.862042360837391
+Arkansas,Louisiana,29,999,False,RealMLP,17,7.987771856013644
+Arkansas,Louisiana,29,999,False,RealMLP,29,8.180513203565468
+Arkansas,Louisiana,29,999,False,RealMLP,43,8.15991068365221
+Arkansas,Louisiana,29,999,False,Mean,,5.833226001592736
+Arkansas,Louisiana,29,999,False,MLP,17,5.913827567863494
+Arkansas,Louisiana,29,999,False,MLP,29,5.91374579516647
+Arkansas,Louisiana,29,999,False,MLP,43,5.913611487125028
+Arkansas,Louisiana,29,999,False,Extra trees,17,7.245363806818632
+Arkansas,Louisiana,29,999,False,Extra trees,29,7.218029987948849
+Arkansas,Louisiana,29,999,False,Extra trees,43,7.259418396169961
+Arkansas,Louisiana,29,999,False,Random forest,17,7.898243643460183
+Arkansas,Louisiana,29,999,False,Random forest,29,7.801362504428782
+Arkansas,Louisiana,29,999,False,Random forest,43,7.810827166422116
+Arkansas,Louisiana,29,999,False,HGB squared,17,7.599566474457948
+Arkansas,Louisiana,29,999,False,HGB squared,29,7.599566474457948
+Arkansas,Louisiana,29,999,False,HGB squared,43,7.599566474457948
+Mississippi,Uruguay,188,7568,False,xRFM,17,9.813227267864036
+Mississippi,Uruguay,188,7568,False,xRFM,29,9.433357353214982
+Mississippi,Uruguay,188,7568,False,xRFM,43,9.749595338638139
+Mississippi,Uruguay,188,7568,False,TabM,17,8.83375694310505
+Mississippi,Uruguay,188,7568,False,TabM,29,8.860476041809079
+Mississippi,Uruguay,188,7568,False,TabM,43,8.883969547109686
+Mississippi,Uruguay,188,7568,False,RealMLP,17,8.805106304389184
+Mississippi,Uruguay,188,7568,False,RealMLP,29,8.986298794663698
+Mississippi,Uruguay,188,7568,False,RealMLP,43,9.157689609439492
+Mississippi,Uruguay,188,7568,False,Mean,,8.533595874858294
+Mississippi,Uruguay,188,7568,False,MLP,17,8.658956646154367
+Mississippi,Uruguay,188,7568,False,MLP,29,8.658914641180091
+Mississippi,Uruguay,188,7568,False,MLP,43,8.659149757380009
+Mississippi,Uruguay,188,7568,False,Extra trees,17,8.944171756344595
+Mississippi,Uruguay,188,7568,False,Extra trees,29,8.937948253353149
+Mississippi,Uruguay,188,7568,False,Extra trees,43,8.952077356508246
+Mississippi,Uruguay,188,7568,False,Random forest,17,9.204398446980564
+Mississippi,Uruguay,188,7568,False,Random forest,29,9.169144906270844
+Mississippi,Uruguay,188,7568,False,Random forest,43,9.17385979893837
+Mississippi,Uruguay,188,7568,False,HGB squared,17,9.142246343611117
+Mississippi,Uruguay,188,7568,False,HGB squared,29,9.142246343611117
+Mississippi,Uruguay,188,7568,False,HGB squared,43,9.142246343611117
+Mississippi,Arkansas,62,1611,False,xRFM,17,8.550304852173705
+Mississippi,Arkansas,62,1611,False,xRFM,29,8.343914293027789
+Mississippi,Arkansas,62,1611,False,xRFM,43,8.467010395463918
+Mississippi,Arkansas,62,1611,False,TabM,17,7.314108768307306
+Mississippi,Arkansas,62,1611,False,TabM,29,7.322903335749076
+Mississippi,Arkansas,62,1611,False,TabM,43,7.324711842123981
+Mississippi,Arkansas,62,1611,False,RealMLP,17,7.347410964755178
+Mississippi,Arkansas,62,1611,False,RealMLP,29,7.502104084665768
+Mississippi,Arkansas,62,1611,False,RealMLP,43,7.423892357509529
+Mississippi,Arkansas,62,1611,False,Mean,,7.327376492020689
+Mississippi,Arkansas,62,1611,False,MLP,17,7.214717391945229
+Mississippi,Arkansas,62,1611,False,MLP,29,7.214693661593518
+Mississippi,Arkansas,62,1611,False,MLP,43,7.214750872789292
+Mississippi,Arkansas,62,1611,False,Extra trees,17,7.435392643514936
+Mississippi,Arkansas,62,1611,False,Extra trees,29,7.406128057451549
+Mississippi,Arkansas,62,1611,False,Extra trees,43,7.419664034300206
+Mississippi,Arkansas,62,1611,False,Random forest,17,7.708176349018521
+Mississippi,Arkansas,62,1611,False,Random forest,29,7.685385901366645
+Mississippi,Arkansas,62,1611,False,Random forest,43,7.681635680515517
+Mississippi,Arkansas,62,1611,False,HGB squared,17,7.54309171450599
+Mississippi,Arkansas,62,1611,False,HGB squared,29,7.54309171450599
+Mississippi,Arkansas,62,1611,False,HGB squared,43,7.54309171450599
+Mississippi,Missouri,8,192,True,xRFM,17,7.055187801520029
+Mississippi,Missouri,8,192,True,xRFM,29,6.58041340112686
+Mississippi,Missouri,8,192,True,xRFM,43,6.997303922971088
+Mississippi,Missouri,8,192,True,TabM,17,5.83660052649455
+Mississippi,Missouri,8,192,True,TabM,29,5.838255141561592
+Mississippi,Missouri,8,192,True,TabM,43,5.832247282932032
+Mississippi,Missouri,8,192,True,RealMLP,17,5.75270128250122
+Mississippi,Missouri,8,192,True,RealMLP,29,5.933909535408018
+Mississippi,Missouri,8,192,True,RealMLP,43,5.891443312168121
+Mississippi,Missouri,8,192,True,Mean,,6.051928567184453
+Mississippi,Missouri,8,192,True,MLP,17,5.8722899122366545
+Mississippi,Missouri,8,192,True,MLP,29,5.87226548747805
+Mississippi,Missouri,8,192,True,MLP,43,5.872335963746138
+Mississippi,Missouri,8,192,True,Extra trees,17,5.789921627663656
+Mississippi,Missouri,8,192,True,Extra trees,29,5.770652395729462
+Mississippi,Missouri,8,192,True,Extra trees,43,5.7849112024787885
+Mississippi,Missouri,8,192,True,Random forest,17,6.281476801959499
+Mississippi,Missouri,8,192,True,Random forest,29,6.251962223281853
+Mississippi,Missouri,8,192,True,Random forest,43,6.173403698372996
+Mississippi,Missouri,8,192,True,HGB squared,17,5.914627114740284
+Mississippi,Missouri,8,192,True,HGB squared,29,5.914627114740284
+Mississippi,Missouri,8,192,True,HGB squared,43,5.914627114740284
+Mississippi,Louisiana,29,999,True,xRFM,17,6.460512676592504
+Mississippi,Louisiana,29,999,True,xRFM,29,6.322784708788949
+Mississippi,Louisiana,29,999,True,xRFM,43,6.575398933659844
+Mississippi,Louisiana,29,999,True,TabM,17,5.752189351591862
+Mississippi,Louisiana,29,999,True,TabM,29,5.75205698924779
+Mississippi,Louisiana,29,999,True,TabM,43,5.775384683975577
+Mississippi,Louisiana,29,999,True,RealMLP,17,5.654976954875739
+Mississippi,Louisiana,29,999,True,RealMLP,29,5.96978077083001
+Mississippi,Louisiana,29,999,True,RealMLP,43,5.598992857848318
+Mississippi,Louisiana,29,999,True,Mean,,5.790383590170515
+Mississippi,Louisiana,29,999,True,MLP,17,5.833453280701409
+Mississippi,Louisiana,29,999,True,MLP,29,5.833460843884537
+Mississippi,Louisiana,29,999,True,MLP,43,5.833548645238382
+Mississippi,Louisiana,29,999,True,Extra trees,17,5.798572452774945
+Mississippi,Louisiana,29,999,True,Extra trees,29,5.774723834972291
+Mississippi,Louisiana,29,999,True,Extra trees,43,5.775896888637788
+Mississippi,Louisiana,29,999,True,Random forest,17,5.917875740255043
+Mississippi,Louisiana,29,999,True,Random forest,29,5.968311478592596
+Mississippi,Louisiana,29,999,True,Random forest,43,5.92849995346456
+Mississippi,Louisiana,29,999,True,HGB squared,17,5.992384739335292
+Mississippi,Louisiana,29,999,True,HGB squared,29,5.992384739335292
+Mississippi,Louisiana,29,999,True,HGB squared,43,5.992384739335292
+Missouri,Uruguay,188,7568,False,xRFM,17,9.790846369688213
+Missouri,Uruguay,188,7568,False,xRFM,29,6.992735235872776
+Missouri,Uruguay,188,7568,False,xRFM,43,8.219651217611508
+Missouri,Uruguay,188,7568,False,TabM,17,8.122493383295417
+Missouri,Uruguay,188,7568,False,TabM,29,8.094010805767258
+Missouri,Uruguay,188,7568,False,TabM,43,8.156240065197817
+Missouri,Uruguay,188,7568,False,RealMLP,17,8.107709908255119
+Missouri,Uruguay,188,7568,False,RealMLP,29,8.037394506217165
+Missouri,Uruguay,188,7568,False,RealMLP,43,8.168939532195374
+Missouri,Uruguay,188,7568,False,Mean,,8.053316577331442
+Missouri,Uruguay,188,7568,False,MLP,17,8.120509037031923
+Missouri,Uruguay,188,7568,False,MLP,29,8.12054817418967
+Missouri,Uruguay,188,7568,False,MLP,43,8.119917151800767
+Missouri,Uruguay,188,7568,False,Extra trees,17,8.115928979213525
+Missouri,Uruguay,188,7568,False,Extra trees,29,8.112577478494911
+Missouri,Uruguay,188,7568,False,Extra trees,43,8.117202691892016
+Missouri,Uruguay,188,7568,False,Random forest,17,8.111913463727607
+Missouri,Uruguay,188,7568,False,Random forest,29,8.030793552361855
+Missouri,Uruguay,188,7568,False,Random forest,43,8.12864207437402
+Missouri,Uruguay,188,7568,False,HGB squared,17,8.185330733792862
+Missouri,Uruguay,188,7568,False,HGB squared,29,8.185330733792862
+Missouri,Uruguay,188,7568,False,HGB squared,43,8.185330733792862
+Missouri,Arkansas,62,1611,False,xRFM,17,8.777903926104317
+Missouri,Arkansas,62,1611,False,xRFM,29,7.38825687387507
+Missouri,Arkansas,62,1611,False,xRFM,43,7.635398855668623
+Missouri,Arkansas,62,1611,False,TabM,17,6.999099680767111
+Missouri,Arkansas,62,1611,False,TabM,29,6.999245681212592
+Missouri,Arkansas,62,1611,False,TabM,43,6.996528716584581
+Missouri,Arkansas,62,1611,False,RealMLP,17,7.017967496011283
+Missouri,Arkansas,62,1611,False,RealMLP,29,7.054587835803284
+Missouri,Arkansas,62,1611,False,RealMLP,43,7.060058292774384
+Missouri,Arkansas,62,1611,False,Mean,,7.210138207844778
+Missouri,Arkansas,62,1611,False,MLP,17,7.109747130899281
+Missouri,Arkansas,62,1611,False,MLP,29,7.109623822771019
+Missouri,Arkansas,62,1611,False,MLP,43,7.109630476068299
+Missouri,Arkansas,62,1611,False,Extra trees,17,7.094919048403583
+Missouri,Arkansas,62,1611,False,Extra trees,29,7.091705837758833
+Missouri,Arkansas,62,1611,False,Extra trees,43,7.096028036338421
+Missouri,Arkansas,62,1611,False,Random forest,17,7.2447765182220385
+Missouri,Arkansas,62,1611,False,Random forest,29,7.251494581999887
+Missouri,Arkansas,62,1611,False,Random forest,43,7.308182988578831
+Missouri,Arkansas,62,1611,False,HGB squared,17,7.147611595964105
+Missouri,Arkansas,62,1611,False,HGB squared,29,7.147611595964105
+Missouri,Arkansas,62,1611,False,HGB squared,43,7.147611595964105
+Missouri,Mississippi,25,874,False,xRFM,17,8.13329482939542
+Missouri,Mississippi,25,874,False,xRFM,29,7.056404305854905
+Missouri,Mississippi,25,874,False,xRFM,43,7.097537181613533
+Missouri,Mississippi,25,874,False,TabM,17,6.497074478346248
+Missouri,Mississippi,25,874,False,TabM,29,6.487030063574974
+Missouri,Mississippi,25,874,False,TabM,43,6.501403241613234
+Missouri,Mississippi,25,874,False,RealMLP,17,6.475318868342199
+Missouri,Mississippi,25,874,False,RealMLP,29,6.4749249722985835
+Missouri,Mississippi,25,874,False,RealMLP,43,6.499391653010691
+Missouri,Mississippi,25,874,False,Mean,,6.632117200364995
+Missouri,Mississippi,25,874,False,MLP,17,6.516792653608008
+Missouri,Mississippi,25,874,False,MLP,29,6.516737305655027
+Missouri,Mississippi,25,874,False,MLP,43,6.51676548912827
+Missouri,Mississippi,25,874,False,Extra trees,17,6.501524061099451
+Missouri,Mississippi,25,874,False,Extra trees,29,6.498259030838358
+Missouri,Mississippi,25,874,False,Extra trees,43,6.516790376222598
+Missouri,Mississippi,25,874,False,Random forest,17,6.770708042142989
+Missouri,Mississippi,25,874,False,Random forest,29,6.7425227359795565
+Missouri,Mississippi,25,874,False,Random forest,43,6.780826578673759
+Missouri,Mississippi,25,874,False,HGB squared,17,6.641094782433061
+Missouri,Mississippi,25,874,False,HGB squared,29,6.641094782433061
+Missouri,Mississippi,25,874,False,HGB squared,43,6.641094782433061
+Missouri,Louisiana,29,999,False,xRFM,17,6.352592429064649
+Missouri,Louisiana,29,999,False,xRFM,29,6.265217039366958
+Missouri,Louisiana,29,999,False,xRFM,43,6.645568973311951
+Missouri,Louisiana,29,999,False,TabM,17,6.0259713088145865
+Missouri,Louisiana,29,999,False,TabM,29,6.00382615610327
+Missouri,Louisiana,29,999,False,TabM,43,6.069808934466988
+Missouri,Louisiana,29,999,False,RealMLP,17,5.942161062129451
+Missouri,Louisiana,29,999,False,RealMLP,29,5.929872264346494
+Missouri,Louisiana,29,999,False,RealMLP,43,5.81291566709824
+Missouri,Louisiana,29,999,False,Mean,,5.6625431814354235
+Missouri,Louisiana,29,999,False,MLP,17,5.688993816485529
+Missouri,Louisiana,29,999,False,MLP,29,5.689279978173716
+Missouri,Louisiana,29,999,False,MLP,43,5.689355548212399
+Missouri,Louisiana,29,999,False,Extra trees,17,5.806003331623711
+Missouri,Louisiana,29,999,False,Extra trees,29,5.824019484846948
+Missouri,Louisiana,29,999,False,Extra trees,43,5.813719331063018
+Missouri,Louisiana,29,999,False,Random forest,17,6.086557716227695
+Missouri,Louisiana,29,999,False,Random forest,29,6.023442802607071
+Missouri,Louisiana,29,999,False,Random forest,43,6.0481071750663356
+Missouri,Louisiana,29,999,False,HGB squared,17,5.936218566878977
+Missouri,Louisiana,29,999,False,HGB squared,29,5.936218566878977
+Missouri,Louisiana,29,999,False,HGB squared,43,5.936218566878977
+Louisiana,Uruguay,188,7568,False,xRFM,17,8.288473590491275
+Louisiana,Uruguay,188,7568,False,xRFM,29,8.03545601667365
+Louisiana,Uruguay,188,7568,False,xRFM,43,7.970071256995866
+Louisiana,Uruguay,188,7568,False,TabM,17,8.240013414207054
+Louisiana,Uruguay,188,7568,False,TabM,29,8.28575438594664
+Louisiana,Uruguay,188,7568,False,TabM,43,8.266031528401736
+Louisiana,Uruguay,188,7568,False,RealMLP,17,7.926954981016042
+Louisiana,Uruguay,188,7568,False,RealMLP,29,8.16085038980154
+Louisiana,Uruguay,188,7568,False,RealMLP,43,7.657744544480434
+Louisiana,Uruguay,188,7568,False,Mean,,7.745762228718513
+Louisiana,Uruguay,188,7568,False,MLP,17,8.108892528892335
+Louisiana,Uruguay,188,7568,False,MLP,29,8.058805236984098
+Louisiana,Uruguay,188,7568,False,MLP,43,8.060981904517847
+Louisiana,Uruguay,188,7568,False,Extra trees,17,8.058421103736235
+Louisiana,Uruguay,188,7568,False,Extra trees,29,8.07392464498833
+Louisiana,Uruguay,188,7568,False,Extra trees,43,8.083634784067804
+Louisiana,Uruguay,188,7568,False,Random forest,17,8.124033607994262
+Louisiana,Uruguay,188,7568,False,Random forest,29,8.122436321012843
+Louisiana,Uruguay,188,7568,False,Random forest,43,8.085952777241097
+Louisiana,Uruguay,188,7568,False,HGB squared,17,8.145201988627921
+Louisiana,Uruguay,188,7568,False,HGB squared,29,8.145201988627921
+Louisiana,Uruguay,188,7568,False,HGB squared,43,8.145201988627921
+Louisiana,Arkansas,62,1611,False,xRFM,17,7.781753686967203
+Louisiana,Arkansas,62,1611,False,xRFM,29,7.901187691676323
+Louisiana,Arkansas,62,1611,False,xRFM,43,7.888504869696644
+Louisiana,Arkansas,62,1611,False,TabM,17,7.472164832670701
+Louisiana,Arkansas,62,1611,False,TabM,29,7.460698347684881
+Louisiana,Arkansas,62,1611,False,TabM,43,7.471345847924453
+Louisiana,Arkansas,62,1611,False,RealMLP,17,7.589884292633726
+Louisiana,Arkansas,62,1611,False,RealMLP,29,7.7427377008901415
+Louisiana,Arkansas,62,1611,False,RealMLP,43,7.326863525063603
+Louisiana,Arkansas,62,1611,False,Mean,,7.145357272077044
+Louisiana,Arkansas,62,1611,False,MLP,17,7.292774973435916
+Louisiana,Arkansas,62,1611,False,MLP,29,7.2458608436826015
+Louisiana,Arkansas,62,1611,False,MLP,43,7.257208261958292
+Louisiana,Arkansas,62,1611,False,Extra trees,17,7.458525377202246
+Louisiana,Arkansas,62,1611,False,Extra trees,29,7.473669960444518
+Louisiana,Arkansas,62,1611,False,Extra trees,43,7.470436543583875
+Louisiana,Arkansas,62,1611,False,Random forest,17,7.630241289542928
+Louisiana,Arkansas,62,1611,False,Random forest,29,7.646427447627501
+Louisiana,Arkansas,62,1611,False,Random forest,43,7.62167332280389
+Louisiana,Arkansas,62,1611,False,HGB squared,17,7.601261849444705
+Louisiana,Arkansas,62,1611,False,HGB squared,29,7.601261849444705
+Louisiana,Arkansas,62,1611,False,HGB squared,43,7.601261849444705
+Louisiana,Mississippi,25,874,False,xRFM,17,7.479068254249442
+Louisiana,Mississippi,25,874,False,xRFM,29,7.563363793919282
+Louisiana,Mississippi,25,874,False,xRFM,43,7.521402664605512
+Louisiana,Mississippi,25,874,False,TabM,17,6.909059194888722
+Louisiana,Mississippi,25,874,False,TabM,29,6.926968333246886
+Louisiana,Mississippi,25,874,False,TabM,43,6.9281779666639896
+Louisiana,Mississippi,25,874,False,RealMLP,17,6.980166217355619
+Louisiana,Mississippi,25,874,False,RealMLP,29,7.1450920195730205
+Louisiana,Mississippi,25,874,False,RealMLP,43,6.786137489298385
+Louisiana,Mississippi,25,874,False,Mean,,6.576952054328963
+Louisiana,Mississippi,25,874,False,MLP,17,6.732253042842894
+Louisiana,Mississippi,25,874,False,MLP,29,6.767347036259424
+Louisiana,Mississippi,25,874,False,MLP,43,6.7686456738476215
+Louisiana,Mississippi,25,874,False,Extra trees,17,6.724037073007646
+Louisiana,Mississippi,25,874,False,Extra trees,29,6.7516507732850615
+Louisiana,Mississippi,25,874,False,Extra trees,43,6.7465100719706586
+Louisiana,Mississippi,25,874,False,Random forest,17,7.0221887542274155
+Louisiana,Mississippi,25,874,False,Random forest,29,7.016833906799867
+Louisiana,Mississippi,25,874,False,Random forest,43,6.994052918072303
+Louisiana,Mississippi,25,874,False,HGB squared,17,6.953623039164735
+Louisiana,Mississippi,25,874,False,HGB squared,29,6.953623039164735
+Louisiana,Mississippi,25,874,False,HGB squared,43,6.953623039164735
+Louisiana,Missouri,8,192,True,xRFM,17,6.581365029017129
+Louisiana,Missouri,8,192,True,xRFM,29,6.643591860930124
+Louisiana,Missouri,8,192,True,xRFM,43,6.5932422280311656
+Louisiana,Missouri,8,192,True,TabM,17,6.179161045903484
+Louisiana,Missouri,8,192,True,TabM,29,6.163241628588618
+Louisiana,Missouri,8,192,True,TabM,43,6.176014659934995
+Louisiana,Missouri,8,192,True,RealMLP,17,6.309856116771699
+Louisiana,Missouri,8,192,True,RealMLP,29,6.71219692627589
+Louisiana,Missouri,8,192,True,RealMLP,43,5.921143551667528
+Louisiana,Missouri,8,192,True,Mean,,5.828667898732015
+Louisiana,Missouri,8,192,True,MLP,17,5.933862674794337
+Louisiana,Missouri,8,192,True,MLP,29,5.957653646005177
+Louisiana,Missouri,8,192,True,MLP,43,5.967725372336451
+Louisiana,Missouri,8,192,True,Extra trees,17,5.991784540795846
+Louisiana,Missouri,8,192,True,Extra trees,29,6.0424602084976105
+Louisiana,Missouri,8,192,True,Extra trees,43,6.0184378049053615
+Louisiana,Missouri,8,192,True,Random forest,17,6.2874549351432645
+Louisiana,Missouri,8,192,True,Random forest,29,6.314235277216559
+Louisiana,Missouri,8,192,True,Random forest,43,6.2357175710327795
+Louisiana,Missouri,8,192,True,HGB squared,17,6.308954003627544
+Louisiana,Missouri,8,192,True,HGB squared,29,6.308954003627544
+Louisiana,Missouri,8,192,True,HGB squared,43,6.308954003627544
+Arkansas,Louisiana,29,999,False,Fixed-half,17,5.3950481657582552
+Arkansas,Louisiana,29,999,False,Fixed-half,29,5.5056189450651605
+Arkansas,Louisiana,29,999,False,Fixed-half,43,5.4840457305082078
+Arkansas,Louisiana,29,999,False,Global,17,5.402789263500428
+Arkansas,Louisiana,29,999,False,Global,29,5.5375997805885318
+Arkansas,Louisiana,29,999,False,Global,43,5.4803495235806006
+Arkansas,Louisiana,29,999,False,Uncentered,17,6.4679715598243925
+Arkansas,Louisiana,29,999,False,Uncentered,29,6.8580627048188934
+Arkansas,Louisiana,29,999,False,Uncentered,43,6.0091125154413003
+Arkansas,Mississippi,25,874,False,Fixed-half,17,6.4466761676277704
+Arkansas,Mississippi,25,874,False,Fixed-half,29,6.5966942079197439
+Arkansas,Mississippi,25,874,False,Fixed-half,43,6.4199290260929516
+Arkansas,Mississippi,25,874,False,Global,17,6.4610968665411566
+Arkansas,Mississippi,25,874,False,Global,29,6.6455582296264133
+Arkansas,Mississippi,25,874,False,Global,43,6.4285758425162216
+Arkansas,Mississippi,25,874,False,Uncentered,17,7.5321521633461961
+Arkansas,Mississippi,25,874,False,Uncentered,29,8.2467783854533216
+Arkansas,Mississippi,25,874,False,Uncentered,43,7.1622846158329354
+Arkansas,Missouri,8,192,False,Fixed-half,17,5.7387948830922451
+Arkansas,Missouri,8,192,False,Fixed-half,29,5.6837577422459926
+Arkansas,Missouri,8,192,False,Fixed-half,43,5.5886260271072388
+Arkansas,Missouri,8,192,False,Global,17,5.7495129704475403
+Arkansas,Missouri,8,192,False,Global,29,5.7228222091992702
+Arkansas,Missouri,8,192,False,Global,43,5.591074426968893
+Arkansas,Missouri,8,192,False,Uncentered,17,6.7118249932924909
+Arkansas,Missouri,8,192,False,Uncentered,29,7.1320230563481655
+Arkansas,Missouri,8,192,False,Uncentered,43,6.1764846642812099
+Arkansas,Uruguay,188,7568,False,Fixed-half,17,6.2645857353738306
+Arkansas,Uruguay,188,7568,False,Fixed-half,29,5.6962712687602561
+Arkansas,Uruguay,188,7568,False,Fixed-half,43,6.7339619055687594
+Arkansas,Uruguay,188,7568,False,Global,17,6.1840601665973631
+Arkansas,Uruguay,188,7568,False,Global,29,5.5704710478782422
+Arkansas,Uruguay,188,7568,False,Global,43,6.6424943528647216
+Arkansas,Uruguay,188,7568,False,Uncentered,17,4.3563266416090736
+Arkansas,Uruguay,188,7568,False,Uncentered,29,4.2581466102795833
+Arkansas,Uruguay,188,7568,False,Uncentered,43,4.7758590079131276
+Louisiana,Arkansas,62,1611,False,Fixed-half,17,7.2087934279546859
+Louisiana,Arkansas,62,1611,False,Fixed-half,29,7.2689006140346439
+Louisiana,Arkansas,62,1611,False,Fixed-half,43,7.0724989523413919
+Louisiana,Arkansas,62,1611,False,Global,17,7.2164153534905244
+Louisiana,Arkansas,62,1611,False,Global,29,7.2895952534060031
+Louisiana,Arkansas,62,1611,False,Global,43,7.0759055150354913
+Louisiana,Arkansas,62,1611,False,Uncentered,17,7.4583501988824539
+Louisiana,Arkansas,62,1611,False,Uncentered,29,8.1207968855466284
+Louisiana,Arkansas,62,1611,False,Uncentered,43,7.5228652632855564
+Louisiana,Mississippi,25,874,False,Fixed-half,17,6.6477141797763757
+Louisiana,Mississippi,25,874,False,Fixed-half,29,6.7483813124953675
+Louisiana,Mississippi,25,874,False,Fixed-half,43,6.5858067815730292
+Louisiana,Mississippi,25,874,False,Global,17,6.6577187831636788
+Louisiana,Mississippi,25,874,False,Global,29,6.7721121639565469
+Louisiana,Mississippi,25,874,False,Global,43,6.5917270631819154
+Louisiana,Mississippi,25,874,False,Uncentered,17,6.9454395906867203
+Louisiana,Mississippi,25,874,False,Uncentered,29,7.656648586053592
+Louisiana,Mississippi,25,874,False,Uncentered,43,7.0765136425666242
+Louisiana,Missouri,8,192,True,Fixed-half,17,5.9548539519309998
+Louisiana,Missouri,8,192,True,Fixed-half,29,5.9808430870374041
+Louisiana,Missouri,8,192,True,Fixed-half,43,5.7728074789047241
+Louisiana,Missouri,8,192,True,Global,17,5.9628537495930987
+Louisiana,Missouri,8,192,True,Global,29,5.99994840224584
+Louisiana,Missouri,8,192,True,Global,43,5.7742970387140913
+Louisiana,Missouri,8,192,True,Uncentered,17,6.2418767015139256
+Louisiana,Missouri,8,192,True,Uncentered,29,6.9837532043457031
+Louisiana,Missouri,8,192,True,Uncentered,43,6.3113411466280622
+Louisiana,Uruguay,188,7568,False,Fixed-half,17,6.3277595522874721
+Louisiana,Uruguay,188,7568,False,Fixed-half,29,6.1004642608731556
+Louisiana,Uruguay,188,7568,False,Fixed-half,43,6.8580502773877203
+Louisiana,Uruguay,188,7568,False,Global,17,6.2680898941188428
+Louisiana,Uruguay,188,7568,False,Global,29,6.0033635568444961
+Louisiana,Uruguay,188,7568,False,Global,43,6.7897000914210075
+Louisiana,Uruguay,188,7568,False,Uncentered,17,5.3169058554940127
+Louisiana,Uruguay,188,7568,False,Uncentered,29,4.4266692757671677
+Louisiana,Uruguay,188,7568,False,Uncentered,43,5.1201345475685622
+Mississippi,Arkansas,62,1611,False,Fixed-half,17,7.2944540894204311
+Mississippi,Arkansas,62,1611,False,Fixed-half,29,7.3088152090803149
+Mississippi,Arkansas,62,1611,False,Fixed-half,43,7.0991754227344357
+Mississippi,Arkansas,62,1611,False,Global,17,7.3263569564668041
+Mississippi,Arkansas,62,1611,False,Global,29,7.356630845670292
+Mississippi,Arkansas,62,1611,False,Global,43,7.1190487954049662
+Mississippi,Arkansas,62,1611,False,Uncentered,17,8.9023915378233323
+Mississippi,Arkansas,62,1611,False,Uncentered,29,8.9690629036787115
+Mississippi,Arkansas,62,1611,False,Uncentered,43,7.9479169668256384
+Mississippi,Louisiana,29,999,True,Fixed-half,17,5.5809447244348958
+Mississippi,Louisiana,29,999,True,Fixed-half,29,5.5627134881139009
+Mississippi,Louisiana,29,999,True,Fixed-half,43,5.4192188389079785
+Mississippi,Louisiana,29,999,True,Global,17,5.6298708259420183
+Mississippi,Louisiana,29,999,True,Global,29,5.6248605340703595
+Mississippi,Louisiana,29,999,True,Global,43,5.4408385873926157
+Mississippi,Louisiana,29,999,True,Uncentered,17,7.6679182194085991
+Mississippi,Louisiana,29,999,True,Uncentered,29,7.4966400516053628
+Mississippi,Louisiana,29,999,True,Uncentered,43,6.4170816711205791
+Mississippi,Missouri,8,192,True,Fixed-half,17,6.0188270012537632
+Mississippi,Missouri,8,192,True,Fixed-half,29,5.9513355294863377
+Mississippi,Missouri,8,192,True,Fixed-half,43,5.7432408928871155
+Mississippi,Missouri,8,192,True,Global,17,6.057780047257741
+Mississippi,Missouri,8,192,True,Global,29,6.0116850336392726
+Mississippi,Missouri,8,192,True,Global,43,5.7656661073366804
+Mississippi,Missouri,8,192,True,Uncentered,17,7.9832748373349514
+Mississippi,Missouri,8,192,True,Uncentered,29,7.9968371589978533
+Mississippi,Missouri,8,192,True,Uncentered,43,6.7258239785830174
+Mississippi,Uruguay,188,7568,False,Fixed-half,17,5.2587057338146144
+Mississippi,Uruguay,188,7568,False,Fixed-half,29,5.209555180205979
+Mississippi,Uruguay,188,7568,False,Fixed-half,43,5.8456221225533458
+Mississippi,Uruguay,188,7568,False,Global,17,5.175978720608196
+Mississippi,Uruguay,188,7568,False,Global,29,5.1005644286330032
+Mississippi,Uruguay,188,7568,False,Global,43,5.7610972041747184
+Mississippi,Uruguay,188,7568,False,Uncentered,17,3.89601334611155
+Mississippi,Uruguay,188,7568,False,Uncentered,29,3.8998794551817837
+Mississippi,Uruguay,188,7568,False,Uncentered,43,4.3426777243824581
+Missouri,Arkansas,62,1611,False,Fixed-half,17,7.0934159234248622
+Missouri,Arkansas,62,1611,False,Fixed-half,29,7.2408581632680873
+Missouri,Arkansas,62,1611,False,Fixed-half,43,7.0057703375651972
+Missouri,Arkansas,62,1611,False,Global,17,7.0952815054928768
+Missouri,Arkansas,62,1611,False,Global,29,7.2695974761859263
+Missouri,Arkansas,62,1611,False,Global,43,7.0116092499882008
+Missouri,Arkansas,62,1611,False,Uncentered,17,7.474024403392491
+Missouri,Arkansas,62,1611,False,Uncentered,29,8.3644008651033381
+Missouri,Arkansas,62,1611,False,Uncentered,43,7.4829833607888077
+Missouri,Louisiana,29,999,False,Fixed-half,17,5.3620862084148193
+Missouri,Louisiana,29,999,False,Fixed-half,29,5.5487074805150884
+Missouri,Louisiana,29,999,False,Fixed-half,43,5.4168551836751986
+Missouri,Louisiana,29,999,False,Global,17,5.3654574149462917
+Missouri,Louisiana,29,999,False,Global,29,5.5873154214059628
+Missouri,Louisiana,29,999,False,Global,43,5.4230372001617919
+Missouri,Louisiana,29,999,False,Uncentered,17,5.9265745844161115
+Missouri,Louisiana,29,999,False,Uncentered,29,6.9498075660843472
+Missouri,Louisiana,29,999,False,Uncentered,43,6.0226238302938944
+Missouri,Mississippi,25,874,False,Fixed-half,17,6.5304135790300419
+Missouri,Mississippi,25,874,False,Fixed-half,29,6.8368136864196147
+Missouri,Mississippi,25,874,False,Fixed-half,43,6.5531232165970037
+Missouri,Mississippi,25,874,False,Global,17,6.5345311645705975
+Missouri,Mississippi,25,874,False,Global,29,6.8780912180297742
+Missouri,Mississippi,25,874,False,Global,43,6.5640201088820094
+Missouri,Mississippi,25,874,False,Uncentered,17,7.0468697650850824
+Missouri,Mississippi,25,874,False,Uncentered,29,8.2798076271669121
+Missouri,Mississippi,25,874,False,Uncentered,43,7.2280056945230902
+Missouri,Uruguay,188,7568,False,Fixed-half,17,6.5102559566263993
+Missouri,Uruguay,188,7568,False,Fixed-half,29,5.374323198438165
+Missouri,Uruguay,188,7568,False,Fixed-half,43,6.2071196971754814
+Missouri,Uruguay,188,7568,False,Global,17,6.4820344172935931
+Missouri,Uruguay,188,7568,False,Global,29,5.2962053769767463
+Missouri,Uruguay,188,7568,False,Global,43,6.1631425076405701
+Missouri,Uruguay,188,7568,False,Uncentered,17,5.1615201994265618
+Missouri,Uruguay,188,7568,False,Uncentered,29,4.1900097191166115
+Missouri,Uruguay,188,7568,False,Uncentered,43,4.8359461774952486
+Uruguay,Arkansas,62,1611,True,Fixed-half,17,7.6959934920456039
+Uruguay,Arkansas,62,1611,True,Fixed-half,29,7.9014047954596389
+Uruguay,Arkansas,62,1611,True,Fixed-half,43,7.3854884491160275
+Uruguay,Arkansas,62,1611,True,Global,17,7.7227133537585377
+Uruguay,Arkansas,62,1611,True,Global,29,7.9560063586102583
+Uruguay,Arkansas,62,1611,True,Global,43,7.4036093400601306
+Uruguay,Arkansas,62,1611,True,Uncentered,17,9.0888031431044851
+Uruguay,Arkansas,62,1611,True,Uncentered,29,9.4668349137826127
+Uruguay,Arkansas,62,1611,True,Uncentered,43,8.6994426482320666
+Uruguay,Louisiana,29,999,True,Fixed-half,17,6.0918783862480277
+Uruguay,Louisiana,29,999,True,Fixed-half,29,6.2225900209047911
+Uruguay,Louisiana,29,999,True,Fixed-half,43,5.713282183566152
+Uruguay,Louisiana,29,999,True,Global,17,6.1290860669796405
+Uruguay,Louisiana,29,999,True,Global,29,6.2897085077505501
+Uruguay,Louisiana,29,999,True,Global,43,5.7341315049200112
+Uruguay,Louisiana,29,999,True,Uncentered,17,7.8404495073097911
+Uruguay,Louisiana,29,999,True,Uncentered,29,8.1084597703569106
+Uruguay,Louisiana,29,999,True,Uncentered,43,7.1954757039307768
+Uruguay,Mississippi,25,874,True,Fixed-half,17,7.3207801694716679
+Uruguay,Mississippi,25,874,True,Fixed-half,29,7.5262622681675619
+Uruguay,Mississippi,25,874,True,Fixed-half,43,7.0215411175569749
+Uruguay,Mississippi,25,874,True,Global,17,7.3513937947263468
+Uruguay,Mississippi,25,874,True,Global,29,7.5798833773032825
+Uruguay,Mississippi,25,874,True,Global,43,7.0439804303985145
+Uruguay,Mississippi,25,874,True,Uncentered,17,8.7289826015033665
+Uruguay,Mississippi,25,874,True,Uncentered,29,9.0770140566083803
+Uruguay,Mississippi,25,874,True,Uncentered,43,8.3477005339844386
+Uruguay,Missouri,8,192,True,Fixed-half,17,6.6129245559374485
+Uruguay,Missouri,8,192,True,Fixed-half,29,6.7959378759066258
+Uruguay,Missouri,8,192,True,Fixed-half,43,6.2073841094970703
+Uruguay,Missouri,8,192,True,Global,17,6.6445091168085737
+Uruguay,Missouri,8,192,True,Global,29,6.85332852602005
+Uruguay,Missouri,8,192,True,Global,43,6.2282255490620937
+Uruguay,Missouri,8,192,True,Uncentered,17,8.1547633409500122
+Uruguay,Missouri,8,192,True,Uncentered,29,8.5293830037117004
+Uruguay,Missouri,8,192,True,Uncentered,43,7.5835778315862017

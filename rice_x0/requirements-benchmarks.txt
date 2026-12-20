@@ -1,0 +1,13 @@
+numpy==2.3.5
+scipy==1.17.0
+pandas==2.2.3
+scikit-learn==1.8.0
+threadpoolctl==3.6.0
+torch==2.8.0
+pytabkit==1.8.0
+pytorch-lightning==2.5.5
+lightning-utilities==0.15.3
+torchmetrics==1.8.2
+tabm==0.0.3
+rtdl_num_embeddings==0.0.12
+xrfm==0.4.5

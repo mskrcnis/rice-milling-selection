@@ -1,0 +1,386 @@
+scope,left,right,directions,left_minus_right_pp,left_wins,ties,left_losses
+all_20,Fixed-half,Global,20,-0.004111777506864467,16,0,4
+all_20,Fixed-half,Uncentered,20,-0.6058099757691455,16,0,4
+all_20,Fixed-half,Mean,20,-0.388548786831234,12,0,8
+all_20,Fixed-half,MLP,20,-0.4158686213837962,12,0,8
+all_20,Fixed-half,Extra trees,20,-0.6153784422290157,13,0,7
+all_20,Fixed-half,Random forest,20,-0.851139543159038,16,0,4
+all_20,Fixed-half,HGB squared,20,-0.6953820618220746,16,0,4
+all_20,Fixed-half,TabM,20,-0.5386257650512625,13,0,7
+all_20,Fixed-half,RealMLP,20,-0.7258817468763058,13,0,7
+all_20,Fixed-half,xRFM,20,-1.0130346428069459,16,0,4
+all_20,Global,Uncentered,20,-0.6016981982622811,16,0,4
+all_20,Global,Mean,20,-0.3844370093243695,12,0,8
+all_20,Global,MLP,20,-0.41175684387693173,12,0,8
+all_20,Global,Extra trees,20,-0.6112666647221513,13,0,7
+all_20,Global,Random forest,20,-0.8470277656521734,16,0,4
+all_20,Global,HGB squared,20,-0.6912702843152101,14,0,6
+all_20,Global,TabM,20,-0.534513987544398,13,0,7
+all_20,Global,RealMLP,20,-0.7217699693694414,13,0,7
+all_20,Global,xRFM,20,-1.0089228653000812,16,0,4
+all_20,Uncentered,Mean,20,0.21726118893791152,4,0,16
+all_20,Uncentered,MLP,20,0.18994135438534934,4,0,16
+all_20,Uncentered,Extra trees,20,-0.009568466459870218,5,0,15
+all_20,Uncentered,Random forest,20,-0.24532956738989245,5,0,15
+all_20,Uncentered,HGB squared,20,-0.08957208605292907,5,0,15
+all_20,Uncentered,TabM,20,0.06718421071788305,5,0,15
+all_20,Uncentered,RealMLP,20,-0.1200717711071603,5,0,15
+all_20,Uncentered,xRFM,20,-0.4072246670378002,10,0,10
+all_20,Mean,MLP,20,-0.02731983455256217,14,0,6
+all_20,Mean,Extra trees,20,-0.22682965539778172,14,0,6
+all_20,Mean,Random forest,20,-0.4625907563278039,20,0,0
+all_20,Mean,HGB squared,20,-0.30683327499084057,16,0,4
+all_20,Mean,TabM,20,-0.15007697822002847,13,0,7
+all_20,Mean,RealMLP,20,-0.3373329600450718,15,0,5
+all_20,Mean,xRFM,20,-0.6244858559757118,19,0,1
+all_20,MLP,Extra trees,20,-0.19950982084521957,12,0,8
+all_20,MLP,Random forest,20,-0.4352709217752418,19,0,1
+all_20,MLP,HGB squared,20,-0.2795134404382784,19,0,1
+all_20,MLP,TabM,20,-0.12275714366746629,14,0,6
+all_20,MLP,RealMLP,20,-0.31001312549250964,13,0,7
+all_20,MLP,xRFM,20,-0.5971660214231496,19,0,1
+all_20,Extra trees,Random forest,20,-0.23576110093002223,19,0,1
+all_20,Extra trees,HGB squared,20,-0.08000361959305886,16,0,4
+all_20,Extra trees,TabM,20,0.07675267717775328,7,0,13
+all_20,Extra trees,RealMLP,20,-0.11050330464729008,11,0,9
+all_20,Extra trees,xRFM,20,-0.39765620057793,16,0,4
+all_20,Random forest,HGB squared,20,0.15575748133696338,4,0,16
+all_20,Random forest,TabM,20,0.3125137781077755,2,0,18
+all_20,Random forest,RealMLP,20,0.12525779628273215,4,0,16
+all_20,Random forest,xRFM,20,-0.16189509964790777,13,0,7
+all_20,HGB squared,TabM,20,0.15675629677081213,3,0,17
+all_20,HGB squared,RealMLP,20,-0.03049968505423122,10,0,10
+all_20,HGB squared,xRFM,20,-0.31765258098487115,16,0,4
+all_20,TabM,RealMLP,20,-0.18725598182504335,15,0,5
+all_20,TabM,xRFM,20,-0.4744088777556833,18,0,2
+all_20,RealMLP,xRFM,20,-0.2871528959306399,16,0,4
+uruguay_target_4,Fixed-half,Global,4,0.0791227603344733,0,0,4
+uruguay_target_4,Fixed-half,Uncentered,4,1.4838821940599531,0,0,4
+uruguay_target_4,Fixed-half,Mean,4,-2.2198061960948117,4,0,0
+uruguay_target_4,Fixed-half,MLP,4,-2.368741244415044,4,0,0
+uruguay_target_4,Fixed-half,Extra trees,4,-2.5827669090588787,4,0,0
+uruguay_target_4,Fixed-half,Random forest,4,-2.7099161796208144,4,0,0
+uruguay_target_4,Fixed-half,HGB squared,4,-2.690019672079807,4,0,0
+uruguay_target_4,Fixed-half,TabM,4,-2.5299109136824907,4,0,0
+uruguay_target_4,Fixed-half,RealMLP,4,-2.701413941191279,4,0,0
+uruguay_target_4,Fixed-half,xRFM,4,-2.651062097042165,4,0,0
+uruguay_target_4,Global,Uncentered,4,1.4047594337254798,0,0,4
+uruguay_target_4,Global,Mean,4,-2.2989289564292847,4,0,0
+uruguay_target_4,Global,MLP,4,-2.4478640047495173,4,0,0
+uruguay_target_4,Global,Extra trees,4,-2.661889669393352,4,0,0
+uruguay_target_4,Global,Random forest,4,-2.7890389399552875,4,0,0
+uruguay_target_4,Global,HGB squared,4,-2.76914243241428,4,0,0
+uruguay_target_4,Global,TabM,4,-2.609033674016964,4,0,0
+uruguay_target_4,Global,RealMLP,4,-2.7805367015257523,4,0,0
+uruguay_target_4,Global,xRFM,4,-2.7301848573766385,4,0,0
+uruguay_target_4,Uncentered,Mean,4,-3.7036883901547646,4,0,0
+uruguay_target_4,Uncentered,MLP,4,-3.852623438474997,4,0,0
+uruguay_target_4,Uncentered,Extra trees,4,-4.066649103118832,4,0,0
+uruguay_target_4,Uncentered,Random forest,4,-4.193798373680767,4,0,0
+uruguay_target_4,Uncentered,HGB squared,4,-4.17390186613976,4,0,0
+uruguay_target_4,Uncentered,TabM,4,-4.013793107742444,4,0,0
+uruguay_target_4,Uncentered,RealMLP,4,-4.185296135251232,4,0,0
+uruguay_target_4,Uncentered,xRFM,4,-4.134944291102118,4,0,0
+uruguay_target_4,Mean,MLP,4,-0.14893504832023274,4,0,0
+uruguay_target_4,Mean,Extra trees,4,-0.3629607129640673,4,0,0
+uruguay_target_4,Mean,Random forest,4,-0.490109983526003,4,0,0
+uruguay_target_4,Mean,HGB squared,4,-0.4702134759849954,4,0,0
+uruguay_target_4,Mean,TabM,4,-0.3101047175876792,4,0,0
+uruguay_target_4,Mean,RealMLP,4,-0.48160774509646753,4,0,0
+uruguay_target_4,Mean,xRFM,4,-0.43125590094735355,3,0,1
+uruguay_target_4,MLP,Extra trees,4,-0.21402566464383455,2,0,2
+uruguay_target_4,MLP,Random forest,4,-0.34117493520577025,3,0,1
+uruguay_target_4,MLP,HGB squared,4,-0.32127842766476267,4,0,0
+uruguay_target_4,MLP,TabM,4,-0.16116966926744647,4,0,0
+uruguay_target_4,MLP,RealMLP,4,-0.3326726967762348,2,0,2
+uruguay_target_4,MLP,xRFM,4,-0.2823208526271208,3,0,1
+uruguay_target_4,Extra trees,Random forest,4,-0.1271492705619357,3,0,1
+uruguay_target_4,Extra trees,HGB squared,4,-0.10725276302092812,4,0,0
+uruguay_target_4,Extra trees,TabM,4,0.052855995376388076,2,0,2
+uruguay_target_4,Extra trees,RealMLP,4,-0.11864703213240024,2,0,2
+uruguay_target_4,Extra trees,xRFM,4,-0.06829518798328627,3,0,1
+uruguay_target_4,Random forest,HGB squared,4,0.01989650754100758,2,0,2
+uruguay_target_4,Random forest,TabM,4,0.18000526593832378,2,0,2
+uruguay_target_4,Random forest,RealMLP,4,0.008502238429535458,2,0,2
+uruguay_target_4,Random forest,xRFM,4,0.058854082578649436,2,0,2
+uruguay_target_4,HGB squared,TabM,4,0.1601087583973162,1,0,3
+uruguay_target_4,HGB squared,RealMLP,4,-0.011394269111472122,1,0,3
+uruguay_target_4,HGB squared,xRFM,4,0.038957575037641856,2,0,2
+uruguay_target_4,TabM,RealMLP,4,-0.17150302750878832,2,0,2
+uruguay_target_4,TabM,xRFM,4,-0.12115118335967434,2,0,2
+uruguay_target_4,RealMLP,xRFM,4,0.05035184414911398,3,0,1
+us_target_16,Fixed-half,Global,16,-0.024920411967198908,16,0,0
+us_target_16,Fixed-half,Uncentered,16,-1.1282330182264202,16,0,0
+us_target_16,Fixed-half,Mean,16,0.06926556548466034,8,0,8
+us_target_16,Fixed-half,MLP,16,0.07234953437401581,8,0,8
+us_target_16,Fixed-half,Extra trees,16,-0.12353132552155,9,0,7
+us_target_16,Fixed-half,Random forest,16,-0.38644538404359385,12,0,4
+us_target_16,Fixed-half,HGB squared,16,-0.19672265925764154,12,0,4
+us_target_16,Fixed-half,TabM,16,-0.040804477893455426,9,0,7
+us_target_16,Fixed-half,RealMLP,16,-0.23199869829756253,9,0,7
+us_target_16,Fixed-half,xRFM,16,-0.6035277792481409,12,0,4
+us_target_16,Global,Uncentered,16,-1.1033126062592213,16,0,0
+us_target_16,Global,Mean,16,0.09418597745185925,8,0,8
+us_target_16,Global,MLP,16,0.09726994634121472,8,0,8
+us_target_16,Global,Extra trees,16,-0.09861091355435109,9,0,7
+us_target_16,Global,Random forest,16,-0.36152497207639495,12,0,4
+us_target_16,Global,HGB squared,16,-0.17180224729044263,10,0,6
+us_target_16,Global,TabM,16,-0.01588406592625652,9,0,7
+us_target_16,Global,RealMLP,16,-0.20707828633036363,9,0,7
+us_target_16,Global,xRFM,16,-0.578607367280942,12,0,4
+us_target_16,Uncentered,Mean,16,1.1974985837110805,0,0,16
+us_target_16,Uncentered,MLP,16,1.200582552600436,0,0,16
+us_target_16,Uncentered,Extra trees,16,1.0047016927048702,1,0,15
+us_target_16,Uncentered,Random forest,16,0.7417876341828263,1,0,15
+us_target_16,Uncentered,HGB squared,16,0.9315103589687787,1,0,15
+us_target_16,Uncentered,TabM,16,1.0874285403329647,1,0,15
+us_target_16,Uncentered,RealMLP,16,0.8962343199288576,1,0,15
+us_target_16,Uncentered,xRFM,16,0.5247052389782793,6,0,10
+us_target_16,Mean,MLP,16,0.0030839688893554706,10,0,6
+us_target_16,Mean,Extra trees,16,-0.19279689100621034,10,0,6
+us_target_16,Mean,Random forest,16,-0.4557109495282542,16,0,0
+us_target_16,Mean,HGB squared,16,-0.2659882247423019,12,0,4
+us_target_16,Mean,TabM,16,-0.11007004337811577,9,0,7
+us_target_16,Mean,RealMLP,16,-0.3012642637822229,11,0,5
+us_target_16,Mean,xRFM,16,-0.6727933447328013,16,0,0
+us_target_16,MLP,Extra trees,16,-0.1958808598955658,10,0,6
+us_target_16,MLP,Random forest,16,-0.45879491841760967,16,0,0
+us_target_16,MLP,HGB squared,16,-0.26907219363165735,15,0,1
+us_target_16,MLP,TabM,16,-0.11315401226747124,10,0,6
+us_target_16,MLP,RealMLP,16,-0.30434823267157834,11,0,5
+us_target_16,MLP,xRFM,16,-0.6758773136221568,16,0,0
+us_target_16,Extra trees,Random forest,16,-0.26291405852204386,16,0,0
+us_target_16,Extra trees,HGB squared,16,-0.07319133373609155,12,0,4
+us_target_16,Extra trees,TabM,16,0.08272684762809457,5,0,11
+us_target_16,Extra trees,RealMLP,16,-0.10846737277601254,9,0,7
+us_target_16,Extra trees,xRFM,16,-0.47999645372659094,13,0,3
+us_target_16,Random forest,HGB squared,16,0.1897227247859523,2,0,14
+us_target_16,Random forest,TabM,16,0.3456409061501384,0,0,16
+us_target_16,Random forest,RealMLP,16,0.15444668574603132,2,0,14
+us_target_16,Random forest,xRFM,16,-0.21708239520454709,11,0,5
+us_target_16,HGB squared,TabM,16,0.15591818136418611,2,0,14
+us_target_16,HGB squared,RealMLP,16,-0.03527603903992099,9,0,7
+us_target_16,HGB squared,xRFM,16,-0.4068051199904994,14,0,2
+us_target_16,TabM,RealMLP,16,-0.1911942204041071,13,0,3
+us_target_16,TabM,xRFM,16,-0.5627233013546855,16,0,0
+us_target_16,RealMLP,xRFM,16,-0.3715290809505784,13,0,3
+later_harvest_7,Fixed-half,Global,7,-0.03448208741690476,7,0,0
+later_harvest_7,Fixed-half,Uncentered,7,-1.4364372194173374,7,0,0
+later_harvest_7,Fixed-half,Mean,7,0.3531919504765812,2,0,5
+later_harvest_7,Fixed-half,MLP,7,0.3284259786539526,2,0,5
+later_harvest_7,Fixed-half,Extra trees,7,0.2154178355193151,2,0,5
+later_harvest_7,Fixed-half,Random forest,7,0.0017512078521895497,3,0,4
+later_harvest_7,Fixed-half,HGB squared,7,0.21720853152275982,3,0,4
+later_harvest_7,Fixed-half,TabM,7,0.3035766926085047,2,0,5
+later_harvest_7,Fixed-half,RealMLP,7,0.20718269114021165,2,0,5
+later_harvest_7,Fixed-half,xRFM,7,-0.06835913408214646,3,0,4
+later_harvest_7,Global,Uncentered,7,-1.4019551320004326,7,0,0
+later_harvest_7,Global,Mean,7,0.3876740378934859,2,0,5
+later_harvest_7,Global,MLP,7,0.36290806607085735,2,0,5
+later_harvest_7,Global,Extra trees,7,0.24989992293621985,2,0,5
+later_harvest_7,Global,Random forest,7,0.03623329526909431,3,0,4
+later_harvest_7,Global,HGB squared,7,0.25169061893966455,2,0,5
+later_harvest_7,Global,TabM,7,0.3380587800254094,2,0,5
+later_harvest_7,Global,RealMLP,7,0.2416647785571164,2,0,5
+later_harvest_7,Global,xRFM,7,-0.0338770466652417,3,0,4
+later_harvest_7,Uncentered,Mean,7,1.7896291698939186,0,0,7
+later_harvest_7,Uncentered,MLP,7,1.7648631980712899,0,0,7
+later_harvest_7,Uncentered,Extra trees,7,1.6518550549366524,0,0,7
+later_harvest_7,Uncentered,Random forest,7,1.438188427269527,0,0,7
+later_harvest_7,Uncentered,HGB squared,7,1.6536457509400972,0,0,7
+later_harvest_7,Uncentered,TabM,7,1.740013912025842,0,0,7
+later_harvest_7,Uncentered,RealMLP,7,1.6436199105575489,0,0,7
+later_harvest_7,Uncentered,xRFM,7,1.3680780853351908,1,0,6
+later_harvest_7,Mean,MLP,7,-0.02476597182262858,6,0,1
+later_harvest_7,Mean,Extra trees,7,-0.13777411495726608,4,0,3
+later_harvest_7,Mean,Random forest,7,-0.3514407426243916,7,0,0
+later_harvest_7,Mean,HGB squared,7,-0.13598341895382138,5,0,2
+later_harvest_7,Mean,TabM,7,-0.04961525786807654,4,0,3
+later_harvest_7,Mean,RealMLP,7,-0.14600925933636955,4,0,3
+later_harvest_7,Mean,xRFM,7,-0.42155108455872764,7,0,0
+later_harvest_7,MLP,Extra trees,7,-0.1130081431346375,4,0,3
+later_harvest_7,MLP,Random forest,7,-0.32667477080176305,7,0,0
+later_harvest_7,MLP,HGB squared,7,-0.11121744713119279,6,0,1
+later_harvest_7,MLP,TabM,7,-0.024849286045447956,4,0,3
+later_harvest_7,MLP,RealMLP,7,-0.12124328751374096,4,0,3
+later_harvest_7,MLP,xRFM,7,-0.39678511273609907,7,0,0
+later_harvest_7,Extra trees,Random forest,7,-0.21366662766712555,7,0,0
+later_harvest_7,Extra trees,HGB squared,7,0.0017906960034447092,3,0,4
+later_harvest_7,Extra trees,TabM,7,0.08815885708918955,2,0,5
+later_harvest_7,Extra trees,RealMLP,7,-0.008235144379103458,2,0,5
+later_harvest_7,Extra trees,xRFM,7,-0.28377696960146154,4,0,3
+later_harvest_7,Random forest,HGB squared,7,0.21545732367057027,2,0,5
+later_harvest_7,Random forest,TabM,7,0.3018254847563151,0,0,7
+later_harvest_7,Random forest,RealMLP,7,0.2054314832880221,1,0,6
+later_harvest_7,Random forest,xRFM,7,-0.070110341934336,3,0,4
+later_harvest_7,HGB squared,TabM,7,0.08636816108574484,1,0,6
+later_harvest_7,HGB squared,RealMLP,7,-0.010025840382548168,5,0,2
+later_harvest_7,HGB squared,xRFM,7,-0.28556766560490626,6,0,1
+later_harvest_7,TabM,RealMLP,7,-0.09639400146829301,6,0,1
+later_harvest_7,TabM,xRFM,7,-0.3719358266906511,7,0,0
+later_harvest_7,RealMLP,xRFM,7,-0.2755418252223581,5,0,2
+uruguay_to_us_4,Fixed-half,Global,4,-0.03675904187669965,4,0,0
+uruguay_to_us_4,Fixed-half,Uncentered,4,-1.527118302598596,4,0,0
+uruguay_to_us_4,Fixed-half,Mean,4,0.7037655112760033,0,0,4
+uruguay_to_us_4,Fixed-half,MLP,4,0.6573963654330852,0,0,4
+uruguay_to_us_4,Fixed-half,Extra trees,4,0.4405292091170203,0,0,4
+uruguay_to_us_4,Fixed-half,Random forest,4,0.2842440042715011,0,0,4
+uruguay_to_us_4,Fixed-half,HGB squared,4,0.60204097851085,0,0,4
+uruguay_to_us_4,Fixed-half,TabM,4,0.6412897385043319,0,0,4
+uruguay_to_us_4,Fixed-half,RealMLP,4,0.5092544024444889,0,0,4
+uruguay_to_us_4,Fixed-half,xRFM,4,0.5324561461629582,0,0,4
+uruguay_to_us_4,Global,Uncentered,4,-1.4903592607218963,4,0,0
+uruguay_to_us_4,Global,Mean,4,0.7405245531527029,0,0,4
+uruguay_to_us_4,Global,MLP,4,0.6941554073097849,0,0,4
+uruguay_to_us_4,Global,Extra trees,4,0.47728825099371996,0,0,4
+uruguay_to_us_4,Global,Random forest,4,0.32100304614820074,0,0,4
+uruguay_to_us_4,Global,HGB squared,4,0.6388000203875497,0,0,4
+uruguay_to_us_4,Global,TabM,4,0.6780487803810316,0,0,4
+uruguay_to_us_4,Global,RealMLP,4,0.5460134443211886,0,0,4
+uruguay_to_us_4,Global,xRFM,4,0.5692151880396579,0,0,4
+uruguay_to_us_4,Uncentered,Mean,4,2.230883813874599,0,0,4
+uruguay_to_us_4,Uncentered,MLP,4,2.184514668031681,0,0,4
+uruguay_to_us_4,Uncentered,Extra trees,4,1.9676475117156162,0,0,4
+uruguay_to_us_4,Uncentered,Random forest,4,1.811362306870097,0,0,4
+uruguay_to_us_4,Uncentered,HGB squared,4,2.129159281109446,0,0,4
+uruguay_to_us_4,Uncentered,TabM,4,2.1684080411029276,0,0,4
+uruguay_to_us_4,Uncentered,RealMLP,4,2.036372705043085,0,0,4
+uruguay_to_us_4,Uncentered,xRFM,4,2.059574448761554,0,0,4
+uruguay_to_us_4,Mean,MLP,4,-0.04636914584291807,4,0,0
+uruguay_to_us_4,Mean,Extra trees,4,-0.26323630215898297,3,0,1
+uruguay_to_us_4,Mean,Random forest,4,-0.4195215070045022,4,0,0
+uruguay_to_us_4,Mean,HGB squared,4,-0.10172453276515325,3,0,1
+uruguay_to_us_4,Mean,TabM,4,-0.06247577277167138,3,0,1
+uruguay_to_us_4,Mean,RealMLP,4,-0.19451110883151435,3,0,1
+uruguay_to_us_4,Mean,xRFM,4,-0.17130936511304506,4,0,0
+uruguay_to_us_4,MLP,Extra trees,4,-0.2168671563160649,3,0,1
+uruguay_to_us_4,MLP,Random forest,4,-0.3731523611615841,4,0,0
+uruguay_to_us_4,MLP,HGB squared,4,-0.055355386922235184,3,0,1
+uruguay_to_us_4,MLP,TabM,4,-0.01610662692875331,3,0,1
+uruguay_to_us_4,MLP,RealMLP,4,-0.14814196298859628,3,0,1
+uruguay_to_us_4,MLP,xRFM,4,-0.124940219270127,4,0,0
+uruguay_to_us_4,Extra trees,Random forest,4,-0.15628520484551922,4,0,0
+uruguay_to_us_4,Extra trees,HGB squared,4,0.16151176939382972,0,0,4
+uruguay_to_us_4,Extra trees,TabM,4,0.2007605293873116,0,0,4
+uruguay_to_us_4,Extra trees,RealMLP,4,0.06872519332746863,0,0,4
+uruguay_to_us_4,Extra trees,xRFM,4,0.0919269370459379,1,0,3
+uruguay_to_us_4,Random forest,HGB squared,4,0.31779697423934894,0,0,4
+uruguay_to_us_4,Random forest,TabM,4,0.3570457342328308,0,0,4
+uruguay_to_us_4,Random forest,RealMLP,4,0.22501039817298785,0,0,4
+uruguay_to_us_4,Random forest,xRFM,4,0.24821214189145713,0,0,4
+uruguay_to_us_4,HGB squared,TabM,4,0.039248759993481874,1,0,3
+uruguay_to_us_4,HGB squared,RealMLP,4,-0.09278657606636109,4,0,0
+uruguay_to_us_4,HGB squared,xRFM,4,-0.06958483234789181,3,0,1
+uruguay_to_us_4,TabM,RealMLP,4,-0.13203533605984297,4,0,0
+uruguay_to_us_4,TabM,xRFM,4,-0.10883359234137369,4,0,0
+uruguay_to_us_4,RealMLP,xRFM,4,0.02320174371846928,2,0,2
+us_to_uruguay_4,Fixed-half,Global,4,0.0791227603344733,0,0,4
+us_to_uruguay_4,Fixed-half,Uncentered,4,1.4838821940599531,0,0,4
+us_to_uruguay_4,Fixed-half,Mean,4,-2.2198061960948117,4,0,0
+us_to_uruguay_4,Fixed-half,MLP,4,-2.368741244415044,4,0,0
+us_to_uruguay_4,Fixed-half,Extra trees,4,-2.5827669090588787,4,0,0
+us_to_uruguay_4,Fixed-half,Random forest,4,-2.7099161796208144,4,0,0
+us_to_uruguay_4,Fixed-half,HGB squared,4,-2.690019672079807,4,0,0
+us_to_uruguay_4,Fixed-half,TabM,4,-2.5299109136824907,4,0,0
+us_to_uruguay_4,Fixed-half,RealMLP,4,-2.701413941191279,4,0,0
+us_to_uruguay_4,Fixed-half,xRFM,4,-2.651062097042165,4,0,0
+us_to_uruguay_4,Global,Uncentered,4,1.4047594337254798,0,0,4
+us_to_uruguay_4,Global,Mean,4,-2.2989289564292847,4,0,0
+us_to_uruguay_4,Global,MLP,4,-2.4478640047495173,4,0,0
+us_to_uruguay_4,Global,Extra trees,4,-2.661889669393352,4,0,0
+us_to_uruguay_4,Global,Random forest,4,-2.7890389399552875,4,0,0
+us_to_uruguay_4,Global,HGB squared,4,-2.76914243241428,4,0,0
+us_to_uruguay_4,Global,TabM,4,-2.609033674016964,4,0,0
+us_to_uruguay_4,Global,RealMLP,4,-2.7805367015257523,4,0,0
+us_to_uruguay_4,Global,xRFM,4,-2.7301848573766385,4,0,0
+us_to_uruguay_4,Uncentered,Mean,4,-3.7036883901547646,4,0,0
+us_to_uruguay_4,Uncentered,MLP,4,-3.852623438474997,4,0,0
+us_to_uruguay_4,Uncentered,Extra trees,4,-4.066649103118832,4,0,0
+us_to_uruguay_4,Uncentered,Random forest,4,-4.193798373680767,4,0,0
+us_to_uruguay_4,Uncentered,HGB squared,4,-4.17390186613976,4,0,0
+us_to_uruguay_4,Uncentered,TabM,4,-4.013793107742444,4,0,0
+us_to_uruguay_4,Uncentered,RealMLP,4,-4.185296135251232,4,0,0
+us_to_uruguay_4,Uncentered,xRFM,4,-4.134944291102118,4,0,0
+us_to_uruguay_4,Mean,MLP,4,-0.14893504832023274,4,0,0
+us_to_uruguay_4,Mean,Extra trees,4,-0.3629607129640673,4,0,0
+us_to_uruguay_4,Mean,Random forest,4,-0.490109983526003,4,0,0
+us_to_uruguay_4,Mean,HGB squared,4,-0.4702134759849954,4,0,0
+us_to_uruguay_4,Mean,TabM,4,-0.3101047175876792,4,0,0
+us_to_uruguay_4,Mean,RealMLP,4,-0.48160774509646753,4,0,0
+us_to_uruguay_4,Mean,xRFM,4,-0.43125590094735355,3,0,1
+us_to_uruguay_4,MLP,Extra trees,4,-0.21402566464383455,2,0,2
+us_to_uruguay_4,MLP,Random forest,4,-0.34117493520577025,3,0,1
+us_to_uruguay_4,MLP,HGB squared,4,-0.32127842766476267,4,0,0
+us_to_uruguay_4,MLP,TabM,4,-0.16116966926744647,4,0,0
+us_to_uruguay_4,MLP,RealMLP,4,-0.3326726967762348,2,0,2
+us_to_uruguay_4,MLP,xRFM,4,-0.2823208526271208,3,0,1
+us_to_uruguay_4,Extra trees,Random forest,4,-0.1271492705619357,3,0,1
+us_to_uruguay_4,Extra trees,HGB squared,4,-0.10725276302092812,4,0,0
+us_to_uruguay_4,Extra trees,TabM,4,0.052855995376388076,2,0,2
+us_to_uruguay_4,Extra trees,RealMLP,4,-0.11864703213240024,2,0,2
+us_to_uruguay_4,Extra trees,xRFM,4,-0.06829518798328627,3,0,1
+us_to_uruguay_4,Random forest,HGB squared,4,0.01989650754100758,2,0,2
+us_to_uruguay_4,Random forest,TabM,4,0.18000526593832378,2,0,2
+us_to_uruguay_4,Random forest,RealMLP,4,0.008502238429535458,2,0,2
+us_to_uruguay_4,Random forest,xRFM,4,0.058854082578649436,2,0,2
+us_to_uruguay_4,HGB squared,TabM,4,0.1601087583973162,1,0,3
+us_to_uruguay_4,HGB squared,RealMLP,4,-0.011394269111472122,1,0,3
+us_to_uruguay_4,HGB squared,xRFM,4,0.038957575037641856,2,0,2
+us_to_uruguay_4,TabM,RealMLP,4,-0.17150302750878832,2,0,2
+us_to_uruguay_4,TabM,xRFM,4,-0.12115118335967434,2,0,2
+us_to_uruguay_4,RealMLP,xRFM,4,0.05035184414911398,3,0,1
+us_to_us_12,Fixed-half,Global,12,-0.020974201997365327,12,0,0
+us_to_us_12,Fixed-half,Uncentered,12,-0.9952712567690284,12,0,0
+us_to_us_12,Fixed-half,Mean,12,-0.1422344164457873,8,0,4
+us_to_us_12,Fixed-half,MLP,12,-0.12266607597900732,8,0,4
+us_to_us_12,Fixed-half,Extra trees,12,-0.31155150373440677,9,0,3
+us_to_us_12,Fixed-half,Random forest,12,-0.6100085134819588,12,0,0
+us_to_us_12,Fixed-half,HGB squared,12,-0.4629772051804721,12,0,0
+us_to_us_12,Fixed-half,TabM,12,-0.26816921669271787,9,0,3
+us_to_us_12,Fixed-half,RealMLP,12,-0.4790830652115797,9,0,3
+us_to_us_12,Fixed-half,xRFM,12,-0.9821890877185074,12,0,0
+us_to_us_12,Global,Uncentered,12,-0.9742970547716631,12,0,0
+us_to_us_12,Global,Mean,12,-0.12126021444842199,8,0,4
+us_to_us_12,Global,MLP,12,-0.10169187398164199,8,0,4
+us_to_us_12,Global,Extra trees,12,-0.29057730173704144,9,0,3
+us_to_us_12,Global,Random forest,12,-0.5890343114845935,12,0,0
+us_to_us_12,Global,HGB squared,12,-0.44200300318310676,10,0,2
+us_to_us_12,Global,TabM,12,-0.24719501469535254,9,0,3
+us_to_us_12,Global,RealMLP,12,-0.45810886321421435,9,0,3
+us_to_us_12,Global,xRFM,12,-0.9612148857211421,12,0,0
+us_to_us_12,Uncentered,Mean,12,0.853036840323241,0,0,12
+us_to_us_12,Uncentered,MLP,12,0.8726051807900209,0,0,12
+us_to_us_12,Uncentered,Extra trees,12,0.6837197530346216,1,0,11
+us_to_us_12,Uncentered,Random forest,12,0.38526274328706944,1,0,11
+us_to_us_12,Uncentered,HGB squared,12,0.5322940515885562,1,0,11
+us_to_us_12,Uncentered,TabM,12,0.7271020400763103,1,0,11
+us_to_us_12,Uncentered,RealMLP,12,0.5161881915574486,1,0,11
+us_to_us_12,Uncentered,xRFM,12,0.013082169050520953,6,0,6
+us_to_us_12,Mean,MLP,12,0.019568340466779983,6,0,6
+us_to_us_12,Mean,Extra trees,12,-0.16931708728861947,7,0,5
+us_to_us_12,Mean,Random forest,12,-0.4677740970361715,12,0,0
+us_to_us_12,Mean,HGB squared,12,-0.32074278873468476,9,0,3
+us_to_us_12,Mean,TabM,12,-0.12593480024693057,6,0,6
+us_to_us_12,Mean,RealMLP,12,-0.3368486487657924,8,0,4
+us_to_us_12,Mean,xRFM,12,-0.83995467127272,12,0,0
+us_to_us_12,MLP,Extra trees,12,-0.18888542775539943,7,0,5
+us_to_us_12,MLP,Random forest,12,-0.48734243750295153,12,0,0
+us_to_us_12,MLP,HGB squared,12,-0.3403111292014647,12,0,0
+us_to_us_12,MLP,TabM,12,-0.14550314071371054,7,0,5
+us_to_us_12,MLP,RealMLP,12,-0.35641698923257237,8,0,4
+us_to_us_12,MLP,xRFM,12,-0.8595230117395,12,0,0
+us_to_us_12,Extra trees,Random forest,12,-0.29845700974755207,12,0,0
+us_to_us_12,Extra trees,HGB squared,12,-0.1514257014460653,12,0,0
+us_to_us_12,Extra trees,TabM,12,0.043382287041688894,5,0,7
+us_to_us_12,Extra trees,RealMLP,12,-0.16753156147717294,9,0,3
+us_to_us_12,Extra trees,xRFM,12,-0.6706375839841007,12,0,0
+us_to_us_12,Random forest,HGB squared,12,0.14703130830148678,2,0,10
+us_to_us_12,Random forest,TabM,12,0.34183929678924097,0,0,12
+us_to_us_12,Random forest,RealMLP,12,0.13092544827037914,2,0,10
+us_to_us_12,Random forest,xRFM,12,-0.3721805742365485,11,0,1
+us_to_us_12,HGB squared,TabM,12,0.19480798848775419,1,0,11
+us_to_us_12,HGB squared,RealMLP,12,-0.016105860031107627,5,0,7
+us_to_us_12,HGB squared,xRFM,12,-0.5192118825380353,11,0,1
+us_to_us_12,TabM,RealMLP,12,-0.21091384851886183,9,0,3
+us_to_us_12,TabM,xRFM,12,-0.7140198710257893,12,0,0
+us_to_us_12,RealMLP,xRFM,12,-0.5031060225069276,11,0,1

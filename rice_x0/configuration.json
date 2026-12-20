@@ -1,0 +1,90 @@
+{
+  "seed_list": [
+    17,
+    29,
+    43
+  ],
+  "total_updates_per_fit": 138,
+  "source_counts": {
+    "uruguay": [
+      727,
+      26855
+    ],
+    "arkansas": [
+      62,
+      1611
+    ],
+    "mississippi": [
+      25,
+      874
+    ],
+    "missouri": [
+      8,
+      192
+    ],
+    "louisiana": [
+      29,
+      999
+    ]
+  },
+  "target_counts": {
+    "uruguay": [
+      188,
+      7568
+    ],
+    "arkansas": [
+      62,
+      1611
+    ],
+    "mississippi": [
+      25,
+      874
+    ],
+    "missouri": [
+      8,
+      192
+    ],
+    "louisiana": [
+      29,
+      999
+    ]
+  },
+  "source_year_max": {
+    "uruguay": 2016,
+    "arkansas": 2025,
+    "mississippi": 2022,
+    "missouri": 2024,
+    "louisiana": 2023
+  },
+  "target_year_min": {
+    "uruguay": 2017,
+    "arkansas": 2017,
+    "mississippi": 2019,
+    "missouri": 2024,
+    "louisiana": 2023
+  },
+  "features": [
+    "yield_rel",
+    "yield_rank"
+  ],
+  "tolerance_pp": 1e-09,
+  "joint": {
+    "width": 32,
+    "rank": 2,
+    "pooling": "mean",
+    "dropout": 0.1,
+    "lr": 0.001,
+    "weight_decay": 0.0003,
+    "batch_size": 32,
+    "train_draws": 16,
+    "lambda_c": 1.0,
+    "lambda_g": 100.0,
+    "historical_yield_precision": "float64_v2"
+  },
+  "new_work_budget": {
+    "training_starts": 0,
+    "optimizer_steps": 0,
+    "inference_calls": 0
+  },
+  "retrospective_focal_configuration": "Fixed-half"
+}

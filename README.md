@@ -4,6 +4,8 @@ Reproducible research software for selecting rice entries for milling measuremen
 
 The primary two-batch policy did **not** improve its matched no-feedback decisions at the 25% design budget. This repository preserves that result, the full policy comparisons and separately identified post hoc diagnostics. A query is a reported candidate-level answer, not a measured laboratory assay, cost or time saving.
 
+The separate [X0 cross-program prediction experiment](rice_x0/README.md) provides an offline replay of 11 retrospectively selected methods across 20 transfers.
+
 ## Quick start
 
 Use Linux, Bash and Python 3.12 on a CPU. No GPU, R or LaTeX installation is needed for the computational replay.

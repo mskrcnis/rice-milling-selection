@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "methods": 11,
+  "benchmarks": 8,
+  "directions": 20,
+  "score_records": 620,
+  "joint_records": 180,
+  "benchmark_records": 440,
+  "method_direction_averages": 220,
+  "later_directions": 7,
+  "training_starts": 0,
+  "optimizer_steps": 0,
+  "inference_calls": 0,
+  "evidence_level": "stored seed-direction score aggregation",
+  "input_sha256": "49774d3b897ea4104d4d0dbe7711445e00c802a7c52e43a7a1a64e274f25f27b"
+}
