@@ -1,2 +1,0 @@
--r requirements.lock
-black==24.10.0

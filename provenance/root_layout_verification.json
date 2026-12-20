@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "operation": "Replace old repository root with the verified X0 project",
+  "previous_commit": "a74a909eb9cf2d54f3d8a78d2953b096263fc743",
+  "history_preserved": true,
+  "scientific_code_and_score_bytes_unchanged": true,
+  "documentation_paths_updated": [
+    "DATA.md",
+    "README.md",
+    "REFERENCES.md",
+    "VERIFICATION.md"
+  ],
+  "relative_markdown_links_valid": true,
+  "offline_tests_passed": 3,
+  "reference_outputs_reproduced": 16,
+  "methods": 11,
+  "directions": 20,
+  "score_records": 620,
+  "averages": 220,
+  "training_starts": 0,
+  "optimizer_steps": 0,
+  "inference_calls": 0
+}

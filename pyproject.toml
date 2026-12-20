@@ -1,4 +1,0 @@
-[tool.black]
-line-length = 88
-include = '\.pyi?$'
-force-exclude = '/(provenance|revision/audit|\.venv|study/outputs|revision/outputs)/'
