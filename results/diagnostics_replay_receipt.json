@@ -1,0 +1,48 @@
+{
+  "execution": {
+    "model_loads": 0,
+    "network": 0,
+    "new_fits": 0,
+    "new_inference": 0,
+    "pca_fits": 0
+  },
+  "input_manifest_sha256": "2742886756343e17ef93e269db91d53256e9f92c45bc6da36606673037774df0",
+  "inputs": {
+    "effective_settings.json": "f8bcf2afcd8b1b090f8cec93947591bd163e9309e759fd3067d3c61db541e6f0",
+    "exposure_diagnostics.json": "3ec794a4f6afd16553ad23c01d75f1443225d47317321b1e8f6dfaba1531cb76",
+    "group_support.json": "c9460622b784706ae4a699ad70246a096e804845a5f1d5461e7627edffe9b16c",
+    "sampling_diagnostics.json": "7967aa6ef185c2bd883cc802e1bafd4da28580ed8f4ba8eb4aa2987eed60e0d0",
+    "similarity_pca_facts.json": "03f820f0987cdf77248e9277785205f59d19a84ab6d896f6e78227b525181c33",
+    "source_provenance.json": "8cf01aeb31aeaa7ebf1cd6795482ca8514a08ef9953e82205ee0a3511490a152",
+    "split_facts.json": "b82cc7afcd286f3452715739b60916b6ba57a185b8462b3abb35d637ff452ac2",
+    "weather_diagnostics.json": "609c3dc1211874749d9871dda46afa6455ca847484233ec36b46f4c4fd4e3a80"
+  },
+  "outputs": {
+    "table_01.csv": "c54e7164ce63e339ab3599df7b7c8e2af7ccdb55ad34c9c69d7b20acac8be2b4",
+    "table_02.csv": "262287f8beb68c56f085dae1364fcc062d10cfd6b65453f47d8c995b14217b73",
+    "table_03.csv": "2acb3ae8d70fa5b874b71fef431f4c059dcd9b4014a2a65af0d2aee84f1274c2",
+    "table_04.csv": "042e2109fbe49e50198b405e343981399b3a7776be1680b8b1a38b85dce40bc8",
+    "table_15.csv": "54935559af101615300ca70b9286db9df3c2ed51155b5600435b1c26fbffd503",
+    "table_16.csv": "cb461c5b516d945961e9add5dd83b4352c41169925b528f9ce09e3aaeee23a47",
+    "table_17.csv": "26d820cbb0efc4ed60d867427cb4219b989c0deee69ad8845f6fe0b6b2372005"
+  },
+  "schema": "rice-genomic-diagnostic-replay-v1",
+  "table_rows": {
+    "table_01.csv": 6,
+    "table_02.csv": 6,
+    "table_03.csv": 34,
+    "table_04.csv": 9,
+    "table_15.csv": 8,
+    "table_16.csv": 12,
+    "table_17.csv": 5
+  },
+  "verification_boundaries": {
+    "effective_settings.json": "Final six-split receipts/configs plus actual original and continuation adapter code; no training rerun.",
+    "exposure_diagnostics.json": "Actual draw-specific line sets independently derived from frozen sampled rosters and checked against saved membership. Paired rank denominators and trial-centered errors privately recomputed; no membership identifiers released.",
+    "group_support.json": "Privately rebuilt from exact six primary forecasts, observed answers and trial-by-fold identities. Only frequency bins and distinct-trial counts are released.",
+    "sampling_diagnostics.json": "Training counts and shared-line counts checked from saved sampled rosters; metric sufficient statistics privately recomputed from frozen HGB row forecasts. No new sampling or fitting.",
+    "similarity_pca_facts.json": "Categorical agreement reduced from saved per-line neighbor metadata; no marker matrix recomputation. PCA explained variance is an archived fitted-receipt fact checked against saved summary and PC artifact digest, not refitted.",
+    "split_facts.json": "Counts and isolation recomputed privately from archived row identities and profile hashes; identities are not redistributed.",
+    "weather_diagnostics.json": "Group sums and pooled variance denominator privately recomputed from saved row forecasts; feature lists, interaction constraint and timing categories are archived metadata, not a new weather download or timing validation."
+  }
+}

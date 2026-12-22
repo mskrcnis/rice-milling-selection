@@ -1,0 +1,47 @@
+{
+  "extra_trees": {
+    "groups": 18,
+    "defined": 18,
+    "correct": 1
+  },
+  "hgb_AG": {
+    "groups": 18,
+    "defined": 18,
+    "correct": 5
+  },
+  "mlp": {
+    "groups": 18,
+    "defined": 18,
+    "correct": 9
+  },
+  "primary": {
+    "groups": 18,
+    "defined": 18,
+    "correct": 17
+  },
+  "random_forest": {
+    "groups": 18,
+    "defined": 18,
+    "correct": 4
+  },
+  "realmlp": {
+    "groups": 18,
+    "defined": 18,
+    "correct": 10
+  },
+  "tabm": {
+    "groups": 18,
+    "defined": 18,
+    "correct": 2
+  },
+  "training_mean": {
+    "groups": 18,
+    "defined": 0,
+    "correct": null
+  },
+  "xrfm": {
+    "groups": 18,
+    "defined": 18,
+    "correct": 5
+  }
+}

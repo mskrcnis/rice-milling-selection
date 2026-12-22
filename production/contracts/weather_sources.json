@@ -1,0 +1,490 @@
+{
+  "article_test_timing": "All 676 later G5 entries have provisional harvest-unknown/invalid timing, not verified preharvest timing.",
+  "raw_data_redistributed": false,
+  "requests": [
+    {
+      "bytes": 73245,
+      "location_key": "UY_UEPL_station",
+      "name": "weather/UY_UEPL_station_1997.json",
+      "params": {
+        "cell_selection": "nearest",
+        "elevation": "nan",
+        "end_date": "1997-05-08",
+        "hourly": "temperature_2m,relative_humidity_2m,dew_point_2m,precipitation",
+        "latitude": -33.275,
+        "longitude": -54.17222222,
+        "models": "era5",
+        "start_date": "1997-01-20",
+        "timeformat": "unixtime",
+        "timezone": "UTC"
+      },
+      "sha256": "c37b0c2a8d522ecd9e60d5ef86d014e9aab898b0c46fa202f248ebe4e0e7930e",
+      "timezone": "America/Montevideo",
+      "url": "https://archive-api.open-meteo.com/v1/archive",
+      "year": "1997"
+    },
+    {
+      "bytes": 68783,
+      "location_key": "UY_UEPL_station",
+      "name": "weather/UY_UEPL_station_1998.json",
+      "params": {
+        "cell_selection": "nearest",
+        "elevation": "nan",
+        "end_date": "1998-05-02",
+        "hourly": "temperature_2m,relative_humidity_2m,dew_point_2m,precipitation",
+        "latitude": -33.275,
+        "longitude": -54.17222222,
+        "models": "era5",
+        "start_date": "1998-01-21",
+        "timeformat": "unixtime",
+        "timezone": "UTC"
+      },
+      "sha256": "e5096b77efdb92d16b6f0b08757d6c6834bc7d3a9f5a36b32be8c71b806122ae",
+      "timezone": "America/Montevideo",
+      "url": "https://archive-api.open-meteo.com/v1/archive",
+      "year": "1998"
+    },
+    {
+      "bytes": 72565,
+      "location_key": "UY_UEPL_station",
+      "name": "weather/UY_UEPL_station_1999.json",
+      "params": {
+        "cell_selection": "nearest",
+        "elevation": "nan",
+        "end_date": "1999-05-08",
+        "hourly": "temperature_2m,relative_humidity_2m,dew_point_2m,precipitation",
+        "latitude": -33.275,
+        "longitude": -54.17222222,
+        "models": "era5",
+        "start_date": "1999-01-21",
+        "timeformat": "unixtime",
+        "timezone": "UTC"
+      },
+      "sha256": "f626229b5b19ae10943d204d72df0e0cef575bc8b358c21e5f15b187c3746145",
+      "timezone": "America/Montevideo",
+      "url": "https://archive-api.open-meteo.com/v1/archive",
+      "year": "1999"
+    },
+    {
+      "bytes": 80754,
+      "location_key": "UY_UEPL_station",
+      "name": "weather/UY_UEPL_station_2000.json",
+      "params": {
+        "cell_selection": "nearest",
+        "elevation": "nan",
+        "end_date": "2000-05-19",
+        "hourly": "temperature_2m,relative_humidity_2m,dew_point_2m,precipitation",
+        "latitude": -33.275,
+        "longitude": -54.17222222,
+        "models": "era5",
+        "start_date": "2000-01-21",
+        "timeformat": "unixtime",
+        "timezone": "UTC"
+      },
+      "sha256": "dde3f0957d7248841d8d43f6de5f8a24e1423dbe8fb44e0f27648247f66a9ed4",
+      "timezone": "America/Montevideo",
+      "url": "https://archive-api.open-meteo.com/v1/archive",
+      "year": "2000"
+    },
+    {
+      "bytes": 49452,
+      "location_key": "UY_UEPL_station",
+      "name": "weather/UY_UEPL_station_2001.json",
+      "params": {
+        "cell_selection": "nearest",
+        "elevation": "nan",
+        "end_date": "2001-03-31",
+        "hourly": "temperature_2m,relative_humidity_2m,dew_point_2m,precipitation",
+        "latitude": -33.275,
+        "longitude": -54.17222222,
+        "models": "era5",
+        "start_date": "2001-01-18",
+        "timeformat": "unixtime",
+        "timezone": "UTC"
+      },
+      "sha256": "b5dd530d48e2c03a7589d08543468ecda08343acfad16eb7149129a2eb40a165",
+      "timezone": "America/Montevideo",
+      "url": "https://archive-api.open-meteo.com/v1/archive",
+      "year": "2001"
+    },
+    {
+      "bytes": 49014,
+      "location_key": "UY_UEPL_station",
+      "name": "weather/UY_UEPL_station_2003.json",
+      "params": {
+        "cell_selection": "nearest",
+        "elevation": "nan",
+        "end_date": "2003-04-08",
+        "hourly": "temperature_2m,relative_humidity_2m,dew_point_2m,precipitation",
+        "latitude": -33.275,
+        "longitude": -54.17222222,
+        "models": "era5",
+        "start_date": "2003-01-29",
+        "timeformat": "unixtime",
+        "timezone": "UTC"
+      },
+      "sha256": "8775d6c593318ac2f7df0f274e79104733b76f6a86b7b10dfe25699b2ea188bf",
+      "timezone": "America/Montevideo",
+      "url": "https://archive-api.open-meteo.com/v1/archive",
+      "year": "2003"
+    },
+    {
+      "bytes": 109172,
+      "location_key": "UY_UEPL_station",
+      "name": "weather/UY_UEPL_station_2004.json",
+      "params": {
+        "cell_selection": "nearest",
+        "elevation": "nan",
+        "end_date": "2004-06-29",
+        "hourly": "temperature_2m,relative_humidity_2m,dew_point_2m,precipitation",
+        "latitude": -33.275,
+        "longitude": -54.17222222,
+        "models": "era5",
+        "start_date": "2004-01-24",
+        "timeformat": "unixtime",
+        "timezone": "UTC"
+      },
+      "sha256": "404887ce4dcd5339c176b3a7d29bc970be30dc2aac64800053bf81ab4d341b9b",
+      "timezone": "America/Montevideo",
+      "url": "https://archive-api.open-meteo.com/v1/archive",
+      "year": "2004"
+    },
+    {
+      "bytes": 63427,
+      "location_key": "UY_UEPL_station",
+      "name": "weather/UY_UEPL_station_2005.json",
+      "params": {
+        "cell_selection": "nearest",
+        "elevation": "nan",
+        "end_date": "2005-04-21",
+        "hourly": "temperature_2m,relative_humidity_2m,dew_point_2m,precipitation",
+        "latitude": -33.275,
+        "longitude": -54.17222222,
+        "models": "era5",
+        "start_date": "2005-01-21",
+        "timeformat": "unixtime",
+        "timezone": "UTC"
+      },
+      "sha256": "d148c951646f63fa6d73653794c7fcf5f715794a14cba36f8549061d24f4c399",
+      "timezone": "America/Montevideo",
+      "url": "https://archive-api.open-meteo.com/v1/archive",
+      "year": "2005"
+    },
+    {
+      "bytes": 58083,
+      "location_key": "UY_UEPL_station",
+      "name": "weather/UY_UEPL_station_2006.json",
+      "params": {
+        "cell_selection": "nearest",
+        "elevation": "nan",
+        "end_date": "2006-04-13",
+        "hourly": "temperature_2m,relative_humidity_2m,dew_point_2m,precipitation",
+        "latitude": -33.275,
+        "longitude": -54.17222222,
+        "models": "era5",
+        "start_date": "2006-01-21",
+        "timeformat": "unixtime",
+        "timezone": "UTC"
+      },
+      "sha256": "f2c960a6dfc2f92a85428f226eb43a9ca05c2cec6415f8df186fc1792b07d3d9",
+      "timezone": "America/Montevideo",
+      "url": "https://archive-api.open-meteo.com/v1/archive",
+      "year": "2006"
+    },
+    {
+      "bytes": 86914,
+      "location_key": "UY_UEPL_station",
+      "name": "weather/UY_UEPL_station_2007.json",
+      "params": {
+        "cell_selection": "nearest",
+        "elevation": "nan",
+        "end_date": "2007-05-17",
+        "hourly": "temperature_2m,relative_humidity_2m,dew_point_2m,precipitation",
+        "latitude": -33.275,
+        "longitude": -54.17222222,
+        "models": "era5",
+        "start_date": "2007-01-13",
+        "timeformat": "unixtime",
+        "timezone": "UTC"
+      },
+      "sha256": "ae208b10c0528e741128f9826db219a840e35972c03f0847d26c28f221614c69",
+      "timezone": "America/Montevideo",
+      "url": "https://archive-api.open-meteo.com/v1/archive",
+      "year": "2007"
+    },
+    {
+      "bytes": 79228,
+      "location_key": "UY_UEPL_station",
+      "name": "weather/UY_UEPL_station_2008.json",
+      "params": {
+        "cell_selection": "nearest",
+        "elevation": "nan",
+        "end_date": "2008-05-17",
+        "hourly": "temperature_2m,relative_humidity_2m,dew_point_2m,precipitation",
+        "latitude": -33.275,
+        "longitude": -54.17222222,
+        "models": "era5",
+        "start_date": "2008-01-25",
+        "timeformat": "unixtime",
+        "timezone": "UTC"
+      },
+      "sha256": "7ce48c467e19544f3336223755e8c4fa1aa782f20d94c0c10ca4a4ced6edeca8",
+      "timezone": "America/Montevideo",
+      "url": "https://archive-api.open-meteo.com/v1/archive",
+      "year": "2008"
+    },
+    {
+      "bytes": 94590,
+      "location_key": "UY_UEPL_station",
+      "name": "weather/UY_UEPL_station_2009.json",
+      "params": {
+        "cell_selection": "nearest",
+        "elevation": "nan",
+        "end_date": "2009-05-16",
+        "hourly": "temperature_2m,relative_humidity_2m,dew_point_2m,precipitation",
+        "latitude": -33.275,
+        "longitude": -54.17222222,
+        "models": "era5",
+        "start_date": "2009-01-01",
+        "timeformat": "unixtime",
+        "timezone": "UTC"
+      },
+      "sha256": "8e458bc0473118b990534d42c72d050b9a85b8905b7b2ac5804cd65d4a7e82a7",
+      "timezone": "America/Montevideo",
+      "url": "https://archive-api.open-meteo.com/v1/archive",
+      "year": "2009"
+    },
+    {
+      "bytes": 68568,
+      "location_key": "UY_UEPL_station",
+      "name": "weather/UY_UEPL_station_2010.json",
+      "params": {
+        "cell_selection": "nearest",
+        "elevation": "nan",
+        "end_date": "2010-04-03",
+        "hourly": "temperature_2m,relative_humidity_2m,dew_point_2m,precipitation",
+        "latitude": -33.275,
+        "longitude": -54.17222222,
+        "models": "era5",
+        "start_date": "2009-12-27",
+        "timeformat": "unixtime",
+        "timezone": "UTC"
+      },
+      "sha256": "e76ce778cd81d8b3694f6f959731fbacbe2648417cc3387d3a56ba206a44b8ee",
+      "timezone": "America/Montevideo",
+      "url": "https://archive-api.open-meteo.com/v1/archive",
+      "year": "2010"
+    },
+    {
+      "bytes": 64239,
+      "location_key": "UY_UEPL_station",
+      "name": "weather/UY_UEPL_station_2011.json",
+      "params": {
+        "cell_selection": "nearest",
+        "elevation": "nan",
+        "end_date": "2011-04-25",
+        "hourly": "temperature_2m,relative_humidity_2m,dew_point_2m,precipitation",
+        "latitude": -33.275,
+        "longitude": -54.17222222,
+        "models": "era5",
+        "start_date": "2011-01-24",
+        "timeformat": "unixtime",
+        "timezone": "UTC"
+      },
+      "sha256": "5fdd09dc594f3c591dd5d3430fe1f2737c8acb9badbafee628df03107ca9472f",
+      "timezone": "America/Montevideo",
+      "url": "https://archive-api.open-meteo.com/v1/archive",
+      "year": "2011"
+    },
+    {
+      "bytes": 70422,
+      "location_key": "UY_UEPL_station",
+      "name": "weather/UY_UEPL_station_2012.json",
+      "params": {
+        "cell_selection": "nearest",
+        "elevation": "nan",
+        "end_date": "2012-04-27",
+        "hourly": "temperature_2m,relative_humidity_2m,dew_point_2m,precipitation",
+        "latitude": -33.275,
+        "longitude": -54.17222222,
+        "models": "era5",
+        "start_date": "2012-01-18",
+        "timeformat": "unixtime",
+        "timezone": "UTC"
+      },
+      "sha256": "c469069094c61d0ff3d4dc22a4982e44abffbfdb07ceaad93f2959e1ae8f513f",
+      "timezone": "America/Montevideo",
+      "url": "https://archive-api.open-meteo.com/v1/archive",
+      "year": "2012"
+    },
+    {
+      "bytes": 79390,
+      "location_key": "UY_UEPL_station",
+      "name": "weather/UY_UEPL_station_2013.json",
+      "params": {
+        "cell_selection": "nearest",
+        "elevation": "nan",
+        "end_date": "2013-04-24",
+        "hourly": "temperature_2m,relative_humidity_2m,dew_point_2m,precipitation",
+        "latitude": -33.275,
+        "longitude": -54.17222222,
+        "models": "era5",
+        "start_date": "2013-01-01",
+        "timeformat": "unixtime",
+        "timezone": "UTC"
+      },
+      "sha256": "ca2e5c49319915ef0efef4342cc55b9de87633fc7d0bf9f7d45b93e1bdb10b37",
+      "timezone": "America/Montevideo",
+      "url": "https://archive-api.open-meteo.com/v1/archive",
+      "year": "2013"
+    },
+    {
+      "bytes": 51825,
+      "location_key": "UY_UEPL_station",
+      "name": "weather/UY_UEPL_station_2014.json",
+      "params": {
+        "cell_selection": "nearest",
+        "elevation": "nan",
+        "end_date": "2014-03-27",
+        "hourly": "temperature_2m,relative_humidity_2m,dew_point_2m,precipitation",
+        "latitude": -33.275,
+        "longitude": -54.17222222,
+        "models": "era5",
+        "start_date": "2014-01-13",
+        "timeformat": "unixtime",
+        "timezone": "UTC"
+      },
+      "sha256": "8d6af8bde103813a23e338770efe80716d3a164fca8283ff6565acc61c7bb434",
+      "timezone": "America/Montevideo",
+      "url": "https://archive-api.open-meteo.com/v1/archive",
+      "year": "2014"
+    },
+    {
+      "bytes": 74086,
+      "location_key": "UY_UEPL_station",
+      "name": "weather/UY_UEPL_station_2015.json",
+      "params": {
+        "cell_selection": "nearest",
+        "elevation": "nan",
+        "end_date": "2015-04-18",
+        "hourly": "temperature_2m,relative_humidity_2m,dew_point_2m,precipitation",
+        "latitude": -33.275,
+        "longitude": -54.17222222,
+        "models": "era5",
+        "start_date": "2015-01-03",
+        "timeformat": "unixtime",
+        "timezone": "UTC"
+      },
+      "sha256": "a0749646ffe94ed850071a33562356855e60c5a639b2fb9201bd1f0eef04d27c",
+      "timezone": "America/Montevideo",
+      "url": "https://archive-api.open-meteo.com/v1/archive",
+      "year": "2015"
+    },
+    {
+      "bytes": 66240,
+      "location_key": "UY_UEPL_station",
+      "name": "weather/UY_UEPL_station_2016.json",
+      "params": {
+        "cell_selection": "nearest",
+        "elevation": "nan",
+        "end_date": "2016-05-02",
+        "hourly": "temperature_2m,relative_humidity_2m,dew_point_2m,precipitation",
+        "latitude": -33.275,
+        "longitude": -54.17222222,
+        "models": "era5",
+        "start_date": "2016-01-29",
+        "timeformat": "unixtime",
+        "timezone": "UTC"
+      },
+      "sha256": "45cbf56af0b21d54d5d406fe6958c7e774bc4452c069a9ca4ef7537442a74cf0",
+      "timezone": "America/Montevideo",
+      "url": "https://archive-api.open-meteo.com/v1/archive",
+      "year": "2016"
+    },
+    {
+      "bytes": 49053,
+      "location_key": "UY_UEPL_station",
+      "name": "weather/UY_UEPL_station_2017.json",
+      "params": {
+        "cell_selection": "nearest",
+        "elevation": "nan",
+        "end_date": "2017-03-28",
+        "hourly": "temperature_2m,relative_humidity_2m,dew_point_2m,precipitation",
+        "latitude": -33.275,
+        "longitude": -54.17222222,
+        "models": "era5",
+        "start_date": "2017-01-18",
+        "timeformat": "unixtime",
+        "timezone": "UTC"
+      },
+      "sha256": "990264dd482b500e0f63bf9b0646c5c814ec0aa6ecb65e1a917919bfc54ddedc",
+      "timezone": "America/Montevideo",
+      "url": "https://archive-api.open-meteo.com/v1/archive",
+      "year": "2017"
+    },
+    {
+      "bytes": 74711,
+      "location_key": "UY_UEPL_station",
+      "name": "weather/UY_UEPL_station_2018.json",
+      "params": {
+        "cell_selection": "nearest",
+        "elevation": "nan",
+        "end_date": "2018-04-18",
+        "hourly": "temperature_2m,relative_humidity_2m,dew_point_2m,precipitation",
+        "latitude": -33.275,
+        "longitude": -54.17222222,
+        "models": "era5",
+        "start_date": "2018-01-02",
+        "timeformat": "unixtime",
+        "timezone": "UTC"
+      },
+      "sha256": "05f9af2269880e5ad20d1ddb266fbeb1d3d9237108c430bc716e01d6accfc4be",
+      "timezone": "America/Montevideo",
+      "url": "https://archive-api.open-meteo.com/v1/archive",
+      "year": "2018"
+    },
+    {
+      "bytes": 67120,
+      "location_key": "UY_UEPL_station",
+      "name": "weather/UY_UEPL_station_2019.json",
+      "params": {
+        "cell_selection": "nearest",
+        "elevation": "nan",
+        "end_date": "2019-04-05",
+        "hourly": "temperature_2m,relative_humidity_2m,dew_point_2m,precipitation",
+        "latitude": -33.275,
+        "longitude": -54.17222222,
+        "models": "era5",
+        "start_date": "2018-12-31",
+        "timeformat": "unixtime",
+        "timezone": "UTC"
+      },
+      "sha256": "5b3ab72c68759af4f1c66c87197fdfe27cc6ac4f96da878a2344d3e560a73b1a",
+      "timezone": "America/Montevideo",
+      "url": "https://archive-api.open-meteo.com/v1/archive",
+      "year": "2019"
+    },
+    {
+      "bytes": 64385,
+      "location_key": "UY_UEPL_station",
+      "name": "weather/UY_UEPL_station_2020.json",
+      "params": {
+        "cell_selection": "nearest",
+        "elevation": "nan",
+        "end_date": "2020-03-31",
+        "hourly": "temperature_2m,relative_humidity_2m,dew_point_2m,precipitation",
+        "latitude": -33.275,
+        "longitude": -54.17222222,
+        "models": "era5",
+        "start_date": "2019-12-31",
+        "timeformat": "unixtime",
+        "timezone": "UTC"
+      },
+      "sha256": "a804c02943efc3f357dc5d3f680f5a1bbf575208ff613a1e6979b2bad9ce4b46",
+      "timezone": "America/Montevideo",
+      "url": "https://archive-api.open-meteo.com/v1/archive",
+      "year": "2020"
+    }
+  ],
+  "scope": "Uruguay archived hourly input requests only; not a new acquisition instruction or guarantee of unchanged current API bytes."
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "experiment": "G2",
+    "scope": "all",
+    "entries": 5634,
+    "sst": 140514.9026729435
+  },
+  {
+    "experiment": "G2",
+    "scope": "at_least_3_genotypes",
+    "entries": 3856,
+    "sst": 87224.80529276484
+  },
+  {
+    "experiment": "G3",
+    "scope": "all",
+    "entries": 676,
+    "sst": 10477.649780555555
+  },
+  {
+    "experiment": "G3",
+    "scope": "at_least_3_genotypes",
+    "entries": 636,
+    "sst": 9695.842210307475
+  },
+  {
+    "experiment": "G3",
+    "scope": "omit_GID_9411",
+    "entries": 595,
+    "sst": 9562.274272906161
+  }
+]

@@ -1,0 +1,106 @@
+{
+  "mlp_penalties": [
+    {
+      "alpha": 3.24,
+      "split": "G3",
+      "training_weight_sum": 324.0
+    },
+    {
+      "alpha": 5.72,
+      "split": "G2_F1",
+      "training_weight_sum": 572.0
+    },
+    {
+      "alpha": 5.74,
+      "split": "G2_F2",
+      "training_weight_sum": 574.0
+    },
+    {
+      "alpha": 5.72,
+      "split": "G2_F3",
+      "training_weight_sum": 572.0
+    },
+    {
+      "alpha": 5.63,
+      "split": "G2_F4",
+      "training_weight_sum": 563.0
+    },
+    {
+      "alpha": 5.74,
+      "split": "G2_F5",
+      "training_weight_sum": 574.0
+    }
+  ],
+  "parameters": {
+    "extra_trees": {
+      "min_samples_leaf": 5,
+      "n_estimators": 150
+    },
+    "hgb": {
+      "early_stopping": false,
+      "l2_regularization": 1.0,
+      "learning_rate": 0.05,
+      "max_iter": 150,
+      "max_leaf_nodes": 15,
+      "min_samples_leaf": 10
+    },
+    "mlp": {
+      "activation": "tanh",
+      "hidden_layer_sizes": [
+        16,
+        8
+      ],
+      "max_iter": 2000,
+      "solver": "lbfgs",
+      "tol": 1e-06
+    },
+    "random_forest": {
+      "min_samples_leaf": 5,
+      "n_estimators": 150
+    },
+    "realmlp": {
+      "batch_size": 256,
+      "n_cv": 1,
+      "n_epochs": 256,
+      "n_refit": 0,
+      "val_fraction": 0.0
+    },
+    "tabm": {
+      "d_block": 64,
+      "dropout": 0.1,
+      "k": 16,
+      "lr": 0.002,
+      "n_blocks": 2,
+      "optimizer": "AdamW",
+      "trial_batch": 32,
+      "updates": 138,
+      "weight_decay": 0.0003
+    },
+    "xrfm": {
+      "agop_subset": 1024,
+      "inner_validation_fraction": 0.2,
+      "max_leaf_size": 1024,
+      "n_trees": 1
+    }
+  },
+  "seed": 17,
+  "verification_boundary": "Final six-split receipts/configs plus actual original and continuation adapter code; no training rerun.",
+  "versions_continuation": {
+    "numpy": "2.3.5",
+    "pytabkit": "1.8.0",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.0",
+    "tabm": "0.0.3",
+    "torch": "2.8.0+cpu",
+    "xrfm": "0.4.5"
+  },
+  "versions_original": {
+    "numpy": "2.0.1",
+    "pytabkit": null,
+    "scikit-learn": "1.8.0",
+    "scipy": "1.16.3",
+    "tabm": "0.0.3",
+    "torch": "2.5.1+cu121",
+    "xrfm": null
+  }
+}

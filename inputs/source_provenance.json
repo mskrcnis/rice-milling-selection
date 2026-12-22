@@ -1,0 +1,1299 @@
+{
+  "PCA_fits": 0,
+  "calculation_inputs": "No article target file or final article table was used to calculate these facts. Archived report summaries are validation references only.",
+  "model_loads": 0,
+  "network_calls": 0,
+  "new_inference_calls": 0,
+  "new_model_fits": 0,
+  "scope": "Immutable non-identifying aggregate facts extracted from read-only archived sources. No raw observations, row identifiers, GIDs, fitted objects or private absolute paths are redistributed.",
+  "sources": [
+    {
+      "bytes": 48834,
+      "sha256": "5794f360b494ef5cf19ccfab68a047c33fc533ca226d5393912f1f0c92e6c96a",
+      "sha256_after": "5794f360b494ef5cf19ccfab68a047c33fc533ca226d5393912f1f0c92e6c96a",
+      "sha256_before": "5794f360b494ef5cf19ccfab68a047c33fc533ca226d5393912f1f0c92e6c96a",
+      "source_file": "rice_final_eight_benchmarks/configuration.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 2109,
+      "sha256": "f2d33e77daab65a5820fd1bd6f4947eea87519e0af7da88e6cead023bbc4d927",
+      "sha256_after": "f2d33e77daab65a5820fd1bd6f4947eea87519e0af7da88e6cead023bbc4d927",
+      "sha256_before": "f2d33e77daab65a5820fd1bd6f4947eea87519e0af7da88e6cead023bbc4d927",
+      "source_file": "rice_final_eight_benchmarks/verification.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 32540,
+      "sha256": "b8b2f5a3731b9e81c64dd62445416878da6a7cd940d4d348f99a6d90afac0eda",
+      "sha256_after": "b8b2f5a3731b9e81c64dd62445416878da6a7cd940d4d348f99a6d90afac0eda",
+      "sha256_before": "b8b2f5a3731b9e81c64dd62445416878da6a7cd940d4d348f99a6d90afac0eda",
+      "source_file": "rice_final_eight_benchmarks/benchmark.py",
+      "verification": "inspected final execution/verification code"
+    },
+    {
+      "bytes": 10206,
+      "sha256": "49df9460ea9f5da92be4a5c5c5b48f965a80deb93581e443a9f4cecf71bf18d8",
+      "sha256_after": "49df9460ea9f5da92be4a5c5c5b48f965a80deb93581e443a9f4cecf71bf18d8",
+      "sha256_before": "49df9460ea9f5da92be4a5c5c5b48f965a80deb93581e443a9f4cecf71bf18d8",
+      "source_file": "rice_final_eight_benchmarks/adapter.py",
+      "verification": "invoked original adapter code"
+    },
+    {
+      "bytes": 11007,
+      "sha256": "284cf9be78caf335278fed485de0401cd9f933264f08c232885df20e976c291d",
+      "sha256_after": "284cf9be78caf335278fed485de0401cd9f933264f08c232885df20e976c291d",
+      "sha256_before": "284cf9be78caf335278fed485de0401cd9f933264f08c232885df20e976c291d",
+      "source_file": "rice_final_eight_benchmarks/missing_adapter.py",
+      "verification": "invoked continuation adapter code"
+    },
+    {
+      "bytes": 42024,
+      "sha256": "008fde6a577f8476e70663aa00ce539fc0b7261f240de07aefa1809e742b5dfd",
+      "sha256_after": "008fde6a577f8476e70663aa00ce539fc0b7261f240de07aefa1809e742b5dfd",
+      "sha256_before": "008fde6a577f8476e70663aa00ce539fc0b7261f240de07aefa1809e742b5dfd",
+      "source_file": "rice_genomic_g1_g5/run_genomic.py",
+      "verification": "inspected method or scoring definition; never imported"
+    },
+    {
+      "bytes": 28951,
+      "sha256": "63f36d0968d89dc1c730f76706659157f11aa2eda6fc60108a41d3c67d9e9cb1",
+      "sha256_after": "63f36d0968d89dc1c730f76706659157f11aa2eda6fc60108a41d3c67d9e9cb1",
+      "sha256_before": "63f36d0968d89dc1c730f76706659157f11aa2eda6fc60108a41d3c67d9e9cb1",
+      "source_file": "rice_genomic_g1_g5/scoring.py",
+      "verification": "inspected method or scoring definition; never imported"
+    },
+    {
+      "bytes": 37102,
+      "sha256": "76c0c04f4a3610a4aa4d5909f06355ef8da311c38bbed2d057871cdfb2ba4039",
+      "sha256_after": "76c0c04f4a3610a4aa4d5909f06355ef8da311c38bbed2d057871cdfb2ba4039",
+      "sha256_before": "76c0c04f4a3610a4aa4d5909f06355ef8da311c38bbed2d057871cdfb2ba4039",
+      "source_file": "rice_genomic_g6_g8/run_audit.py",
+      "verification": "inspected method or scoring definition; never imported"
+    },
+    {
+      "bytes": 37904,
+      "sha256": "b8a8e0f56366231a580bfab55e27b99e36ede5a1bf1fdef74b0c8b8b3c085156",
+      "sha256_after": "b8a8e0f56366231a580bfab55e27b99e36ede5a1bf1fdef74b0c8b8b3c085156",
+      "sha256_before": "b8a8e0f56366231a580bfab55e27b99e36ede5a1bf1fdef74b0c8b8b3c085156",
+      "source_file": "rice_genomic_g6_g8/scoring.py",
+      "verification": "inspected method or scoring definition; never imported"
+    },
+    {
+      "bytes": 22253,
+      "sha256": "c3632fceac747ee020ea71fd5ebffbc27bcf6e033769ea43ae470c913492d4da",
+      "sha256_after": "c3632fceac747ee020ea71fd5ebffbc27bcf6e033769ea43ae470c913492d4da",
+      "sha256_before": "c3632fceac747ee020ea71fd5ebffbc27bcf6e033769ea43ae470c913492d4da",
+      "source_file": "rice_genomic_g8_g10/exposure.py",
+      "verification": "inspected method or scoring definition; never imported"
+    },
+    {
+      "bytes": 750631,
+      "sha256": "6bcf48f65ea7c56c879196084c93230dd0e943234a2870812c0a4b73a2ac4764",
+      "sha256_after": "6bcf48f65ea7c56c879196084c93230dd0e943234a2870812c0a4b73a2ac4764",
+      "sha256_before": "6bcf48f65ea7c56c879196084c93230dd0e943234a2870812c0a4b73a2ac4764",
+      "source_file": "rice_final_eight_benchmarks/cache/features.parquet",
+      "verification": "saved columnar artifact; no model loading"
+    },
+    {
+      "bytes": 85026,
+      "sha256": "08d086045aff442f25ffd664683f3b309761ae858207f32ce69ab4e3f4fe8da1",
+      "sha256_after": "08d086045aff442f25ffd664683f3b309761ae858207f32ce69ab4e3f4fe8da1",
+      "sha256_before": "08d086045aff442f25ffd664683f3b309761ae858207f32ce69ab4e3f4fe8da1",
+      "source_file": "rice_genomic_g1_g5/cache/targets.parquet",
+      "verification": "saved columnar artifact; no model loading"
+    },
+    {
+      "bytes": 1921141,
+      "sha256": "223049bac5cf51fb20578a2ed177638569ee513f319e448c35c8ca65627655b7",
+      "sha256_after": "223049bac5cf51fb20578a2ed177638569ee513f319e448c35c8ca65627655b7",
+      "sha256_before": "223049bac5cf51fb20578a2ed177638569ee513f319e448c35c8ca65627655b7",
+      "source_file": "rice_final_eight_benchmarks/cache/rosters.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 82867,
+      "sha256": "a5071dc90dd11d033d341087726e559f14e7a783e20c9ae8e0e59121ea852175",
+      "sha256_after": "a5071dc90dd11d033d341087726e559f14e7a783e20c9ae8e0e59121ea852175",
+      "sha256_before": "a5071dc90dd11d033d341087726e559f14e7a783e20c9ae8e0e59121ea852175",
+      "source_file": "rice_final_eight_benchmarks/cache/profile_index.csv",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 524,
+      "sha256": "d4c98a3d153602242f494ed1863e4b723ae74293647f18652ef734f7c95e67ab",
+      "sha256_after": "d4c98a3d153602242f494ed1863e4b723ae74293647f18652ef734f7c95e67ab",
+      "sha256_before": "d4c98a3d153602242f494ed1863e4b723ae74293647f18652ef734f7c95e67ab",
+      "source_file": "rice_final_eight_benchmarks/results/roster_summary.csv",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 3182818,
+      "sha256": "ae631778f6070df21df94424ebf98bf41e094376cc0b5c40132ce52b4dff9d3e",
+      "sha256_after": "ae631778f6070df21df94424ebf98bf41e094376cc0b5c40132ce52b4dff9d3e",
+      "sha256_before": "ae631778f6070df21df94424ebf98bf41e094376cc0b5c40132ce52b4dff9d3e",
+      "source_file": "rice_predictive_signal_e1_e5/cache/features.parquet",
+      "verification": "saved columnar artifact; no model loading"
+    },
+    {
+      "bytes": 1921141,
+      "sha256": "223049bac5cf51fb20578a2ed177638569ee513f319e448c35c8ca65627655b7",
+      "sha256_after": "223049bac5cf51fb20578a2ed177638569ee513f319e448c35c8ca65627655b7",
+      "sha256_before": "223049bac5cf51fb20578a2ed177638569ee513f319e448c35c8ca65627655b7",
+      "source_file": "rice_genomic_g1_g5/cache/rosters.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 902305,
+      "sha256": "7550039a831a41dcc31bad87d007eecaa42f4fa6de0c59d9b4e6fb74dccc582b",
+      "sha256_after": "7550039a831a41dcc31bad87d007eecaa42f4fa6de0c59d9b4e6fb74dccc582b",
+      "sha256_before": "7550039a831a41dcc31bad87d007eecaa42f4fa6de0c59d9b4e6fb74dccc582b",
+      "source_file": "rice_genomic_g8_g10/results/g8_neighbors.csv",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 6886,
+      "sha256": "bf9d9ed475e4908fb2ae82be97d2987c19bad4ba7bcec5f5c1079e4bf902e5f9",
+      "sha256_after": "bf9d9ed475e4908fb2ae82be97d2987c19bad4ba7bcec5f5c1079e4bf902e5f9",
+      "sha256_before": "bf9d9ed475e4908fb2ae82be97d2987c19bad4ba7bcec5f5c1079e4bf902e5f9",
+      "source_file": "rice_genomic_g8_g10/results/g8_similarity_summary.csv",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 388,
+      "sha256": "440866501b9ff5d83251823cd11e989925c54526dbbba0d1ec697c9b21c9d966",
+      "sha256_after": "440866501b9ff5d83251823cd11e989925c54526dbbba0d1ec697c9b21c9d966",
+      "sha256_before": "440866501b9ff5d83251823cd11e989925c54526dbbba0d1ec697c9b21c9d966",
+      "source_file": "rice_genomic_g1_g5/results/pca_summary.csv",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 31868,
+      "sha256": "1dc02cb5fa813868fc12f24fa6d36755cf48cf1a680ea6eb5193b58fd3ca5e23",
+      "sha256_after": "1dc02cb5fa813868fc12f24fa6d36755cf48cf1a680ea6eb5193b58fd3ca5e23",
+      "sha256_before": "1dc02cb5fa813868fc12f24fa6d36755cf48cf1a680ea6eb5193b58fd3ca5e23",
+      "source_file": "rice_genomic_g1_g5/cache/preprocess_G3.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 93939,
+      "sha256": "65e91c086aab0ffc1bc59a269faa87ec8fc450d6c5f606f17edefb07c49548ad",
+      "sha256_after": "65e91c086aab0ffc1bc59a269faa87ec8fc450d6c5f606f17edefb07c49548ad",
+      "sha256_before": "65e91c086aab0ffc1bc59a269faa87ec8fc450d6c5f606f17edefb07c49548ad",
+      "source_file": "rice_genomic_g1_g5/cache/pcs_G3.parquet",
+      "verification": "saved PC artifact digest checked; no PCA fitting or model loading"
+    },
+    {
+      "bytes": 31632,
+      "sha256": "f7ed214de6bf6177e52f798ac0139ea70999c70b4429aabff8dd831c6505a06a",
+      "sha256_after": "f7ed214de6bf6177e52f798ac0139ea70999c70b4429aabff8dd831c6505a06a",
+      "sha256_before": "f7ed214de6bf6177e52f798ac0139ea70999c70b4429aabff8dd831c6505a06a",
+      "source_file": "rice_genomic_g1_g5/cache/preprocess_G2_F1.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 93283,
+      "sha256": "a9b7333e6128fd26426577b2ec561750568feef7312b340ba3fd8278c0e92f14",
+      "sha256_after": "a9b7333e6128fd26426577b2ec561750568feef7312b340ba3fd8278c0e92f14",
+      "sha256_before": "a9b7333e6128fd26426577b2ec561750568feef7312b340ba3fd8278c0e92f14",
+      "source_file": "rice_genomic_g1_g5/cache/pcs_G2_F1.parquet",
+      "verification": "saved PC artifact digest checked; no PCA fitting or model loading"
+    },
+    {
+      "bytes": 31631,
+      "sha256": "cb9119dc727acdbaaca15bcd5846223fc1607be5f3c4ed1a073dc27ecd757340",
+      "sha256_after": "cb9119dc727acdbaaca15bcd5846223fc1607be5f3c4ed1a073dc27ecd757340",
+      "sha256_before": "cb9119dc727acdbaaca15bcd5846223fc1607be5f3c4ed1a073dc27ecd757340",
+      "source_file": "rice_genomic_g1_g5/cache/preprocess_G2_F2.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 93279,
+      "sha256": "7aee945e2c176e925c4cbcffdd857d4d0117150a436490085eb6cb47e51dac8b",
+      "sha256_after": "7aee945e2c176e925c4cbcffdd857d4d0117150a436490085eb6cb47e51dac8b",
+      "sha256_before": "7aee945e2c176e925c4cbcffdd857d4d0117150a436490085eb6cb47e51dac8b",
+      "source_file": "rice_genomic_g1_g5/cache/pcs_G2_F2.parquet",
+      "verification": "saved PC artifact digest checked; no PCA fitting or model loading"
+    },
+    {
+      "bytes": 31632,
+      "sha256": "cf891eefcb85725b15bf3d942aac9cb1a22b82283550843e8f1b8074eb882df5",
+      "sha256_after": "cf891eefcb85725b15bf3d942aac9cb1a22b82283550843e8f1b8074eb882df5",
+      "sha256_before": "cf891eefcb85725b15bf3d942aac9cb1a22b82283550843e8f1b8074eb882df5",
+      "source_file": "rice_genomic_g1_g5/cache/preprocess_G2_F3.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 93297,
+      "sha256": "457c8be68a8effad457d1fb31296e0793cc79646ebb9775461fcd82b2ce318a4",
+      "sha256_after": "457c8be68a8effad457d1fb31296e0793cc79646ebb9775461fcd82b2ce318a4",
+      "sha256_before": "457c8be68a8effad457d1fb31296e0793cc79646ebb9775461fcd82b2ce318a4",
+      "source_file": "rice_genomic_g1_g5/cache/pcs_G2_F3.parquet",
+      "verification": "saved PC artifact digest checked; no PCA fitting or model loading"
+    },
+    {
+      "bytes": 31632,
+      "sha256": "4533b871bf95c104d376c005ce0f0ea701e7ed436f09a575a5cfae3bd0a9332b",
+      "sha256_after": "4533b871bf95c104d376c005ce0f0ea701e7ed436f09a575a5cfae3bd0a9332b",
+      "sha256_before": "4533b871bf95c104d376c005ce0f0ea701e7ed436f09a575a5cfae3bd0a9332b",
+      "source_file": "rice_genomic_g1_g5/cache/preprocess_G2_F4.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 93314,
+      "sha256": "6aaf55ee2fc44d975cc64aa2a75954e8b3cd5ee87eaf59b496b482e373d5a9ed",
+      "sha256_after": "6aaf55ee2fc44d975cc64aa2a75954e8b3cd5ee87eaf59b496b482e373d5a9ed",
+      "sha256_before": "6aaf55ee2fc44d975cc64aa2a75954e8b3cd5ee87eaf59b496b482e373d5a9ed",
+      "source_file": "rice_genomic_g1_g5/cache/pcs_G2_F4.parquet",
+      "verification": "saved PC artifact digest checked; no PCA fitting or model loading"
+    },
+    {
+      "bytes": 31632,
+      "sha256": "4a3d7a19b7a8704f244396affe32eab523e665de54c53af7b410219792b5b918",
+      "sha256_after": "4a3d7a19b7a8704f244396affe32eab523e665de54c53af7b410219792b5b918",
+      "sha256_before": "4a3d7a19b7a8704f244396affe32eab523e665de54c53af7b410219792b5b918",
+      "source_file": "rice_genomic_g1_g5/cache/preprocess_G2_F5.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 93286,
+      "sha256": "7393f77b8180b713ce03a8c68eb105acf3cd9c8fc1ecf34fed7f8b093853feaf",
+      "sha256_after": "7393f77b8180b713ce03a8c68eb105acf3cd9c8fc1ecf34fed7f8b093853feaf",
+      "sha256_before": "7393f77b8180b713ce03a8c68eb105acf3cd9c8fc1ecf34fed7f8b093853feaf",
+      "source_file": "rice_genomic_g1_g5/cache/pcs_G2_F5.parquet",
+      "verification": "saved PC artifact digest checked; no PCA fitting or model loading"
+    },
+    {
+      "bytes": 1748,
+      "sha256": "71924e362a4d3de3484b25d073a234908b1747880d8ae22042d7f9028a5bb636",
+      "sha256_after": "71924e362a4d3de3484b25d073a234908b1747880d8ae22042d7f9028a5bb636",
+      "sha256_before": "71924e362a4d3de3484b25d073a234908b1747880d8ae22042d7f9028a5bb636",
+      "source_file": "rice_final_eight_benchmarks/receipts/G3__mlp.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 8961,
+      "sha256": "889ec3e08e0af3c10fc7bc3af6264160f2be28a026830b144edf0a12b92db518",
+      "sha256_after": "889ec3e08e0af3c10fc7bc3af6264160f2be28a026830b144edf0a12b92db518",
+      "sha256_before": "889ec3e08e0af3c10fc7bc3af6264160f2be28a026830b144edf0a12b92db518",
+      "source_file": "rice_final_eight_benchmarks/predictions/G3__mlp.npz",
+      "verification": "worker forecast digest; not loaded"
+    },
+    {
+      "bytes": 1374,
+      "sha256": "e6e80e543361f678ff2d1b3f53bd32512e354bf19b4d83bc0f28ea3fbf7ab307",
+      "sha256_after": "e6e80e543361f678ff2d1b3f53bd32512e354bf19b4d83bc0f28ea3fbf7ab307",
+      "sha256_before": "e6e80e543361f678ff2d1b3f53bd32512e354bf19b4d83bc0f28ea3fbf7ab307",
+      "source_file": "rice_final_eight_benchmarks/receipts/G2_F1__mlp.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 15475,
+      "sha256": "b4745deac75268c1f8248c1d920be699eae00d456dc44adbdd3ef9b90d93276f",
+      "sha256_after": "b4745deac75268c1f8248c1d920be699eae00d456dc44adbdd3ef9b90d93276f",
+      "sha256_before": "b4745deac75268c1f8248c1d920be699eae00d456dc44adbdd3ef9b90d93276f",
+      "source_file": "rice_final_eight_benchmarks/predictions/G2_F1__mlp.npz",
+      "verification": "worker forecast digest; not loaded"
+    },
+    {
+      "bytes": 1374,
+      "sha256": "f04e276431f76e865b9f85527188f8adfa2f3d21a5b9a75c748931835a8f7ba9",
+      "sha256_after": "f04e276431f76e865b9f85527188f8adfa2f3d21a5b9a75c748931835a8f7ba9",
+      "sha256_before": "f04e276431f76e865b9f85527188f8adfa2f3d21a5b9a75c748931835a8f7ba9",
+      "source_file": "rice_final_eight_benchmarks/receipts/G2_F2__mlp.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 15384,
+      "sha256": "5dc8a1846970f883bc8e78f84f55e1a8d856fb465eaf805b23fdcc5f09882424",
+      "sha256_after": "5dc8a1846970f883bc8e78f84f55e1a8d856fb465eaf805b23fdcc5f09882424",
+      "sha256_before": "5dc8a1846970f883bc8e78f84f55e1a8d856fb465eaf805b23fdcc5f09882424",
+      "source_file": "rice_final_eight_benchmarks/predictions/G2_F2__mlp.npz",
+      "verification": "worker forecast digest; not loaded"
+    },
+    {
+      "bytes": 1374,
+      "sha256": "732b7367f8c11e07d521f4041ef67b0775d80eabfa2c84eb57d804ccdb5eb677",
+      "sha256_after": "732b7367f8c11e07d521f4041ef67b0775d80eabfa2c84eb57d804ccdb5eb677",
+      "sha256_before": "732b7367f8c11e07d521f4041ef67b0775d80eabfa2c84eb57d804ccdb5eb677",
+      "source_file": "rice_final_eight_benchmarks/receipts/G2_F3__mlp.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 15279,
+      "sha256": "d4e7b5771f7a9572317d6256c5dd775b9e1209f1e1c2d65948f7f3ef5f7b9e78",
+      "sha256_after": "d4e7b5771f7a9572317d6256c5dd775b9e1209f1e1c2d65948f7f3ef5f7b9e78",
+      "sha256_before": "d4e7b5771f7a9572317d6256c5dd775b9e1209f1e1c2d65948f7f3ef5f7b9e78",
+      "source_file": "rice_final_eight_benchmarks/predictions/G2_F3__mlp.npz",
+      "verification": "worker forecast digest; not loaded"
+    },
+    {
+      "bytes": 1752,
+      "sha256": "3fb3844abf41c4e4f7c18fc113caf4a1e4e5ea7e511fe38a27d15f5b5f8deefd",
+      "sha256_after": "3fb3844abf41c4e4f7c18fc113caf4a1e4e5ea7e511fe38a27d15f5b5f8deefd",
+      "sha256_before": "3fb3844abf41c4e4f7c18fc113caf4a1e4e5ea7e511fe38a27d15f5b5f8deefd",
+      "source_file": "rice_final_eight_benchmarks/receipts/G2_F4__mlp.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 15619,
+      "sha256": "65f65448666f81fa176205a9e914856d5d0b4cb0c1dd4f2376f2fb9ac1c970ff",
+      "sha256_after": "65f65448666f81fa176205a9e914856d5d0b4cb0c1dd4f2376f2fb9ac1c970ff",
+      "sha256_before": "65f65448666f81fa176205a9e914856d5d0b4cb0c1dd4f2376f2fb9ac1c970ff",
+      "source_file": "rice_final_eight_benchmarks/predictions/G2_F4__mlp.npz",
+      "verification": "worker forecast digest; not loaded"
+    },
+    {
+      "bytes": 1373,
+      "sha256": "d8af33a014f8f40dd7c3642ddbfb427b13f86996f607cb0281834a51487a572b",
+      "sha256_after": "d8af33a014f8f40dd7c3642ddbfb427b13f86996f607cb0281834a51487a572b",
+      "sha256_before": "d8af33a014f8f40dd7c3642ddbfb427b13f86996f607cb0281834a51487a572b",
+      "source_file": "rice_final_eight_benchmarks/receipts/G2_F5__mlp.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 15579,
+      "sha256": "d6f1382dc9d1a072c8b5e575ce81c4257b835b0ffcc46ef1184c0ab5e5f35a98",
+      "sha256_after": "d6f1382dc9d1a072c8b5e575ce81c4257b835b0ffcc46ef1184c0ab5e5f35a98",
+      "sha256_before": "d6f1382dc9d1a072c8b5e575ce81c4257b835b0ffcc46ef1184c0ab5e5f35a98",
+      "source_file": "rice_final_eight_benchmarks/predictions/G2_F5__mlp.npz",
+      "verification": "worker forecast digest; not loaded"
+    },
+    {
+      "bytes": 309,
+      "sha256": "4ca76826e7fb29d5b0f442747dfb7d84b5b5cbec72dc4421e2f0e6116d9eee4c",
+      "sha256_after": "4ca76826e7fb29d5b0f442747dfb7d84b5b5cbec72dc4421e2f0e6116d9eee4c",
+      "sha256_before": "4ca76826e7fb29d5b0f442747dfb7d84b5b5cbec72dc4421e2f0e6116d9eee4c",
+      "source_file": "rice_final_eight_benchmarks/cache/G3_training_receipt.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 312,
+      "sha256": "dd4fbd12615cf58ad911cd73fc2f3c93267c3911b5cba43e7d28ded320152fc5",
+      "sha256_after": "dd4fbd12615cf58ad911cd73fc2f3c93267c3911b5cba43e7d28ded320152fc5",
+      "sha256_before": "dd4fbd12615cf58ad911cd73fc2f3c93267c3911b5cba43e7d28ded320152fc5",
+      "source_file": "rice_final_eight_benchmarks/cache/G2_F1_training_receipt.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 312,
+      "sha256": "df29ce4ebc1f6a1156a5cb81b5240a71f932253335c6595e6d602d6a28258393",
+      "sha256_after": "df29ce4ebc1f6a1156a5cb81b5240a71f932253335c6595e6d602d6a28258393",
+      "sha256_before": "df29ce4ebc1f6a1156a5cb81b5240a71f932253335c6595e6d602d6a28258393",
+      "source_file": "rice_final_eight_benchmarks/cache/G2_F2_training_receipt.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 313,
+      "sha256": "ae1c2ec33e39942250cd1365dfb71f736bf1ff352582159aaeb04ecf970587c3",
+      "sha256_after": "ae1c2ec33e39942250cd1365dfb71f736bf1ff352582159aaeb04ecf970587c3",
+      "sha256_before": "ae1c2ec33e39942250cd1365dfb71f736bf1ff352582159aaeb04ecf970587c3",
+      "source_file": "rice_final_eight_benchmarks/cache/G2_F3_training_receipt.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 312,
+      "sha256": "8038314cb9d9e800325584cca2e2488dbeafe27d87890bdf1fa93ece68760706",
+      "sha256_after": "8038314cb9d9e800325584cca2e2488dbeafe27d87890bdf1fa93ece68760706",
+      "sha256_before": "8038314cb9d9e800325584cca2e2488dbeafe27d87890bdf1fa93ece68760706",
+      "source_file": "rice_final_eight_benchmarks/cache/G2_F4_training_receipt.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 313,
+      "sha256": "a2e36af39150edc6d6c0d0841ec725430fa4b25650c344a9317a26309964cdff",
+      "sha256_after": "a2e36af39150edc6d6c0d0841ec725430fa4b25650c344a9317a26309964cdff",
+      "sha256_before": "a2e36af39150edc6d6c0d0841ec725430fa4b25650c344a9317a26309964cdff",
+      "source_file": "rice_final_eight_benchmarks/cache/G2_F5_training_receipt.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 1214,
+      "sha256": "a2ad37d997d0e586a5c4c5deb3b47c07a78423cf9597035abb7c3345b1d769a3",
+      "sha256_after": "a2ad37d997d0e586a5c4c5deb3b47c07a78423cf9597035abb7c3345b1d769a3",
+      "sha256_before": "a2ad37d997d0e586a5c4c5deb3b47c07a78423cf9597035abb7c3345b1d769a3",
+      "source_file": "rice_final_eight_benchmarks/receipts/G3__extra_trees.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 8852,
+      "sha256": "02d8ff47ed7cba48e2f2c24e2efba91b8a11394cb4af8cd88b6f1baadfb3afb0",
+      "sha256_after": "02d8ff47ed7cba48e2f2c24e2efba91b8a11394cb4af8cd88b6f1baadfb3afb0",
+      "sha256_before": "02d8ff47ed7cba48e2f2c24e2efba91b8a11394cb4af8cd88b6f1baadfb3afb0",
+      "source_file": "rice_final_eight_benchmarks/predictions/G3__extra_trees.npz",
+      "verification": "worker forecast digest; not loaded"
+    },
+    {
+      "bytes": 1217,
+      "sha256": "f4da139aa496f76a6da3c2dcb7f62f8f8749666333f09f6a2c89e4dee5df5d43",
+      "sha256_after": "f4da139aa496f76a6da3c2dcb7f62f8f8749666333f09f6a2c89e4dee5df5d43",
+      "sha256_before": "f4da139aa496f76a6da3c2dcb7f62f8f8749666333f09f6a2c89e4dee5df5d43",
+      "source_file": "rice_final_eight_benchmarks/receipts/G2_F1__extra_trees.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 15359,
+      "sha256": "f8feb535fa53e5aa0141c0e51c789bb55abbcd915598a02989a0d1bf044849ee",
+      "sha256_after": "f8feb535fa53e5aa0141c0e51c789bb55abbcd915598a02989a0d1bf044849ee",
+      "sha256_before": "f8feb535fa53e5aa0141c0e51c789bb55abbcd915598a02989a0d1bf044849ee",
+      "source_file": "rice_final_eight_benchmarks/predictions/G2_F1__extra_trees.npz",
+      "verification": "worker forecast digest; not loaded"
+    },
+    {
+      "bytes": 1217,
+      "sha256": "83482ba317afa112549d8f5f450a4423987964f3ebbaf3e5f4710d9058d50ffd",
+      "sha256_after": "83482ba317afa112549d8f5f450a4423987964f3ebbaf3e5f4710d9058d50ffd",
+      "sha256_before": "83482ba317afa112549d8f5f450a4423987964f3ebbaf3e5f4710d9058d50ffd",
+      "source_file": "rice_final_eight_benchmarks/receipts/G2_F2__extra_trees.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 15330,
+      "sha256": "dba4831d61aa8c1c10a83e6176fbb6898d2ce5b81436b8bfb677d6d8faffd79d",
+      "sha256_after": "dba4831d61aa8c1c10a83e6176fbb6898d2ce5b81436b8bfb677d6d8faffd79d",
+      "sha256_before": "dba4831d61aa8c1c10a83e6176fbb6898d2ce5b81436b8bfb677d6d8faffd79d",
+      "source_file": "rice_final_eight_benchmarks/predictions/G2_F2__extra_trees.npz",
+      "verification": "worker forecast digest; not loaded"
+    },
+    {
+      "bytes": 1217,
+      "sha256": "57de5937f4e55fcbbaa3d829807a324a9d707aa3a6af44bd99b01b0e4ef18faf",
+      "sha256_after": "57de5937f4e55fcbbaa3d829807a324a9d707aa3a6af44bd99b01b0e4ef18faf",
+      "sha256_before": "57de5937f4e55fcbbaa3d829807a324a9d707aa3a6af44bd99b01b0e4ef18faf",
+      "source_file": "rice_final_eight_benchmarks/receipts/G2_F3__extra_trees.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 15208,
+      "sha256": "a473706ec0c2afc88d820b7ff8854e56a5732b187edccc6973279567b1f68c5b",
+      "sha256_after": "a473706ec0c2afc88d820b7ff8854e56a5732b187edccc6973279567b1f68c5b",
+      "sha256_before": "a473706ec0c2afc88d820b7ff8854e56a5732b187edccc6973279567b1f68c5b",
+      "source_file": "rice_final_eight_benchmarks/predictions/G2_F3__extra_trees.npz",
+      "verification": "worker forecast digest; not loaded"
+    },
+    {
+      "bytes": 1217,
+      "sha256": "16b6c96cca2844c5a1b364cbe58467ff2b2d4b6846899f2a783c5f69f1f8af0f",
+      "sha256_after": "16b6c96cca2844c5a1b364cbe58467ff2b2d4b6846899f2a783c5f69f1f8af0f",
+      "sha256_before": "16b6c96cca2844c5a1b364cbe58467ff2b2d4b6846899f2a783c5f69f1f8af0f",
+      "source_file": "rice_final_eight_benchmarks/receipts/G2_F4__extra_trees.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 15552,
+      "sha256": "d821117ef53cc2a937cf6b3b893e2c7e3ab0d0b6ab61a44909cd8dcd4f8c2230",
+      "sha256_after": "d821117ef53cc2a937cf6b3b893e2c7e3ab0d0b6ab61a44909cd8dcd4f8c2230",
+      "sha256_before": "d821117ef53cc2a937cf6b3b893e2c7e3ab0d0b6ab61a44909cd8dcd4f8c2230",
+      "source_file": "rice_final_eight_benchmarks/predictions/G2_F4__extra_trees.npz",
+      "verification": "worker forecast digest; not loaded"
+    },
+    {
+      "bytes": 1216,
+      "sha256": "28fa0ed80504be43b4d9508836a6147360a29bd1f0d743279d00fb73bd402832",
+      "sha256_after": "28fa0ed80504be43b4d9508836a6147360a29bd1f0d743279d00fb73bd402832",
+      "sha256_before": "28fa0ed80504be43b4d9508836a6147360a29bd1f0d743279d00fb73bd402832",
+      "source_file": "rice_final_eight_benchmarks/receipts/G2_F5__extra_trees.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 15521,
+      "sha256": "0fc0f533f63b6c1334f5ad4cf03c56a8fd14277bc27a42a90c23206edbef8f79",
+      "sha256_after": "0fc0f533f63b6c1334f5ad4cf03c56a8fd14277bc27a42a90c23206edbef8f79",
+      "sha256_before": "0fc0f533f63b6c1334f5ad4cf03c56a8fd14277bc27a42a90c23206edbef8f79",
+      "source_file": "rice_final_eight_benchmarks/predictions/G2_F5__extra_trees.npz",
+      "verification": "worker forecast digest; not loaded"
+    },
+    {
+      "bytes": 1214,
+      "sha256": "9679fe509a518042e78e66cc8eb860a2954a91e2579360b6631ec4c106defdc2",
+      "sha256_after": "9679fe509a518042e78e66cc8eb860a2954a91e2579360b6631ec4c106defdc2",
+      "sha256_before": "9679fe509a518042e78e66cc8eb860a2954a91e2579360b6631ec4c106defdc2",
+      "source_file": "rice_final_eight_benchmarks/receipts/G3__random_forest.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 8895,
+      "sha256": "db87aa9e3470a9cd783db1e8284bf9a9d0704d989f55b7ec69fa1d6874218935",
+      "sha256_after": "db87aa9e3470a9cd783db1e8284bf9a9d0704d989f55b7ec69fa1d6874218935",
+      "sha256_before": "db87aa9e3470a9cd783db1e8284bf9a9d0704d989f55b7ec69fa1d6874218935",
+      "source_file": "rice_final_eight_benchmarks/predictions/G3__random_forest.npz",
+      "verification": "worker forecast digest; not loaded"
+    },
+    {
+      "bytes": 1218,
+      "sha256": "d8744d0a1c9cae21c0a348d1bb72843d8e022da87ed2e0949803eca4838a9ed5",
+      "sha256_after": "d8744d0a1c9cae21c0a348d1bb72843d8e022da87ed2e0949803eca4838a9ed5",
+      "sha256_before": "d8744d0a1c9cae21c0a348d1bb72843d8e022da87ed2e0949803eca4838a9ed5",
+      "source_file": "rice_final_eight_benchmarks/receipts/G2_F1__random_forest.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 15378,
+      "sha256": "c6aa027aac09c243a45d8d49c7860dbe8f1ff7daf8a7d4bea899384ec4255911",
+      "sha256_after": "c6aa027aac09c243a45d8d49c7860dbe8f1ff7daf8a7d4bea899384ec4255911",
+      "sha256_before": "c6aa027aac09c243a45d8d49c7860dbe8f1ff7daf8a7d4bea899384ec4255911",
+      "source_file": "rice_final_eight_benchmarks/predictions/G2_F1__random_forest.npz",
+      "verification": "worker forecast digest; not loaded"
+    },
+    {
+      "bytes": 1218,
+      "sha256": "fe0e388479df0b7379325c1ccf020e91baf91993dcd4ba59b5691554447222fe",
+      "sha256_after": "fe0e388479df0b7379325c1ccf020e91baf91993dcd4ba59b5691554447222fe",
+      "sha256_before": "fe0e388479df0b7379325c1ccf020e91baf91993dcd4ba59b5691554447222fe",
+      "source_file": "rice_final_eight_benchmarks/receipts/G2_F2__random_forest.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 15337,
+      "sha256": "aebc5790f656caddca48d23b3523bf44ec1656855171fd77a4330f570957f853",
+      "sha256_after": "aebc5790f656caddca48d23b3523bf44ec1656855171fd77a4330f570957f853",
+      "sha256_before": "aebc5790f656caddca48d23b3523bf44ec1656855171fd77a4330f570957f853",
+      "source_file": "rice_final_eight_benchmarks/predictions/G2_F2__random_forest.npz",
+      "verification": "worker forecast digest; not loaded"
+    },
+    {
+      "bytes": 1217,
+      "sha256": "515b66aef59514ec3b08746d544b6a0d6d3a27832542281474a588ac9eaabcac",
+      "sha256_after": "515b66aef59514ec3b08746d544b6a0d6d3a27832542281474a588ac9eaabcac",
+      "sha256_before": "515b66aef59514ec3b08746d544b6a0d6d3a27832542281474a588ac9eaabcac",
+      "source_file": "rice_final_eight_benchmarks/receipts/G2_F3__random_forest.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 15236,
+      "sha256": "6b0ec6e5a4d230f826a3481b798217ef458d702752a07f53ebc7fb4bfa0a5291",
+      "sha256_after": "6b0ec6e5a4d230f826a3481b798217ef458d702752a07f53ebc7fb4bfa0a5291",
+      "sha256_before": "6b0ec6e5a4d230f826a3481b798217ef458d702752a07f53ebc7fb4bfa0a5291",
+      "source_file": "rice_final_eight_benchmarks/predictions/G2_F3__random_forest.npz",
+      "verification": "worker forecast digest; not loaded"
+    },
+    {
+      "bytes": 1218,
+      "sha256": "d13715b4c81645b1ae237f4e68d40d6a8596d1cfa07cbb46600f6095b173a481",
+      "sha256_after": "d13715b4c81645b1ae237f4e68d40d6a8596d1cfa07cbb46600f6095b173a481",
+      "sha256_before": "d13715b4c81645b1ae237f4e68d40d6a8596d1cfa07cbb46600f6095b173a481",
+      "source_file": "rice_final_eight_benchmarks/receipts/G2_F4__random_forest.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 15566,
+      "sha256": "470b47e97f43e549987d83b2f502a97f4c1073bb8c024a0f303fcb5f9bff08bd",
+      "sha256_after": "470b47e97f43e549987d83b2f502a97f4c1073bb8c024a0f303fcb5f9bff08bd",
+      "sha256_before": "470b47e97f43e549987d83b2f502a97f4c1073bb8c024a0f303fcb5f9bff08bd",
+      "source_file": "rice_final_eight_benchmarks/predictions/G2_F4__random_forest.npz",
+      "verification": "worker forecast digest; not loaded"
+    },
+    {
+      "bytes": 1216,
+      "sha256": "74764ee2de0dab62e442e55957b297d6152cbf68216a63c197d3ec3f580f74d7",
+      "sha256_after": "74764ee2de0dab62e442e55957b297d6152cbf68216a63c197d3ec3f580f74d7",
+      "sha256_before": "74764ee2de0dab62e442e55957b297d6152cbf68216a63c197d3ec3f580f74d7",
+      "source_file": "rice_final_eight_benchmarks/receipts/G2_F5__random_forest.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 15529,
+      "sha256": "7ab65d07467886e93d8da9cd40698c926927d4435cfa1f0f0706ebbf2b3b1a1d",
+      "sha256_after": "7ab65d07467886e93d8da9cd40698c926927d4435cfa1f0f0706ebbf2b3b1a1d",
+      "sha256_before": "7ab65d07467886e93d8da9cd40698c926927d4435cfa1f0f0706ebbf2b3b1a1d",
+      "source_file": "rice_final_eight_benchmarks/predictions/G2_F5__random_forest.npz",
+      "verification": "worker forecast digest; not loaded"
+    },
+    {
+      "bytes": 795,
+      "sha256": "d73d06194757b2286a781de324c9f01baaa795d71dfab4c50436548ecad7fe80",
+      "sha256_after": "d73d06194757b2286a781de324c9f01baaa795d71dfab4c50436548ecad7fe80",
+      "sha256_before": "d73d06194757b2286a781de324c9f01baaa795d71dfab4c50436548ecad7fe80",
+      "source_file": "rice_final_eight_benchmarks/receipts/G3__tabm.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 8913,
+      "sha256": "cacc994cc03fd3b7885e4d12e5e693effa9a0cf8045429b7bb4cd4b81b14f9e0",
+      "sha256_after": "cacc994cc03fd3b7885e4d12e5e693effa9a0cf8045429b7bb4cd4b81b14f9e0",
+      "sha256_before": "cacc994cc03fd3b7885e4d12e5e693effa9a0cf8045429b7bb4cd4b81b14f9e0",
+      "source_file": "rice_final_eight_benchmarks/predictions/G3__tabm.npz",
+      "verification": "worker forecast digest; not loaded"
+    },
+    {
+      "bytes": 797,
+      "sha256": "f6c01720ba14306eaca9ef55d2225cef33682021895a6623128d05c0af797023",
+      "sha256_after": "f6c01720ba14306eaca9ef55d2225cef33682021895a6623128d05c0af797023",
+      "sha256_before": "f6c01720ba14306eaca9ef55d2225cef33682021895a6623128d05c0af797023",
+      "source_file": "rice_final_eight_benchmarks/receipts/G2_F1__tabm.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 15404,
+      "sha256": "7bad6fc329cae5a023d54e4917875a5d95a88bd46e11473077365d397c113620",
+      "sha256_after": "7bad6fc329cae5a023d54e4917875a5d95a88bd46e11473077365d397c113620",
+      "sha256_before": "7bad6fc329cae5a023d54e4917875a5d95a88bd46e11473077365d397c113620",
+      "source_file": "rice_final_eight_benchmarks/predictions/G2_F1__tabm.npz",
+      "verification": "worker forecast digest; not loaded"
+    },
+    {
+      "bytes": 797,
+      "sha256": "940a48c8e62e24863b94ee2ec5c2653b86a384f12480ac94dc6db719cef66b8e",
+      "sha256_after": "940a48c8e62e24863b94ee2ec5c2653b86a384f12480ac94dc6db719cef66b8e",
+      "sha256_before": "940a48c8e62e24863b94ee2ec5c2653b86a384f12480ac94dc6db719cef66b8e",
+      "source_file": "rice_final_eight_benchmarks/receipts/G2_F2__tabm.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 15314,
+      "sha256": "723c0a6f6a2d3e4dedfa1f58c99e63e7d13748d0d9ff893d43d5ef915f632893",
+      "sha256_after": "723c0a6f6a2d3e4dedfa1f58c99e63e7d13748d0d9ff893d43d5ef915f632893",
+      "sha256_before": "723c0a6f6a2d3e4dedfa1f58c99e63e7d13748d0d9ff893d43d5ef915f632893",
+      "source_file": "rice_final_eight_benchmarks/predictions/G2_F2__tabm.npz",
+      "verification": "worker forecast digest; not loaded"
+    },
+    {
+      "bytes": 797,
+      "sha256": "264428d404b6c118caea55cea8a47cdd6854f95c526615ef0db533bfa4572be1",
+      "sha256_after": "264428d404b6c118caea55cea8a47cdd6854f95c526615ef0db533bfa4572be1",
+      "sha256_before": "264428d404b6c118caea55cea8a47cdd6854f95c526615ef0db533bfa4572be1",
+      "source_file": "rice_final_eight_benchmarks/receipts/G2_F3__tabm.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 15194,
+      "sha256": "dce329c8b24f5e4a56e9b18fedf2cd2e4a51dbf4d5e32f7166f9d38ea04103a9",
+      "sha256_after": "dce329c8b24f5e4a56e9b18fedf2cd2e4a51dbf4d5e32f7166f9d38ea04103a9",
+      "sha256_before": "dce329c8b24f5e4a56e9b18fedf2cd2e4a51dbf4d5e32f7166f9d38ea04103a9",
+      "source_file": "rice_final_eight_benchmarks/predictions/G2_F3__tabm.npz",
+      "verification": "worker forecast digest; not loaded"
+    },
+    {
+      "bytes": 798,
+      "sha256": "976d43fee6dc7cb41d31b9c36719d876892a3e6325fee1d0f4727bba93698497",
+      "sha256_after": "976d43fee6dc7cb41d31b9c36719d876892a3e6325fee1d0f4727bba93698497",
+      "sha256_before": "976d43fee6dc7cb41d31b9c36719d876892a3e6325fee1d0f4727bba93698497",
+      "source_file": "rice_final_eight_benchmarks/receipts/G2_F4__tabm.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 15538,
+      "sha256": "21141fc44d792c1acfec0bd91a002ec100dacf9989b01e44d1cc2f35eb00f325",
+      "sha256_after": "21141fc44d792c1acfec0bd91a002ec100dacf9989b01e44d1cc2f35eb00f325",
+      "sha256_before": "21141fc44d792c1acfec0bd91a002ec100dacf9989b01e44d1cc2f35eb00f325",
+      "source_file": "rice_final_eight_benchmarks/predictions/G2_F4__tabm.npz",
+      "verification": "worker forecast digest; not loaded"
+    },
+    {
+      "bytes": 798,
+      "sha256": "5b18a63a2058ad7f84cba24da9236cb587feee0b9943060adcf9aa468b40275e",
+      "sha256_after": "5b18a63a2058ad7f84cba24da9236cb587feee0b9943060adcf9aa468b40275e",
+      "sha256_before": "5b18a63a2058ad7f84cba24da9236cb587feee0b9943060adcf9aa468b40275e",
+      "source_file": "rice_final_eight_benchmarks/receipts/G2_F5__tabm.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 15528,
+      "sha256": "4da752a268ceda2dbfab3cc9bcddc8ae316672f599f740cccc0980676bdfa4d5",
+      "sha256_after": "4da752a268ceda2dbfab3cc9bcddc8ae316672f599f740cccc0980676bdfa4d5",
+      "sha256_before": "4da752a268ceda2dbfab3cc9bcddc8ae316672f599f740cccc0980676bdfa4d5",
+      "source_file": "rice_final_eight_benchmarks/predictions/G2_F5__tabm.npz",
+      "verification": "worker forecast digest; not loaded"
+    },
+    {
+      "bytes": 2893,
+      "sha256": "7b576dcc3949d0f04dadca0033df4c1ef1526b13753ded56dbb4d613d5351375",
+      "sha256_after": "7b576dcc3949d0f04dadca0033df4c1ef1526b13753ded56dbb4d613d5351375",
+      "sha256_before": "7b576dcc3949d0f04dadca0033df4c1ef1526b13753ded56dbb4d613d5351375",
+      "source_file": "rice_final_eight_benchmarks/receipts/G3__realmlp.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 6520,
+      "sha256": "03c407c2b4b4e9d82bf0d61ea24fcd62d35a866e41d17a6f7da4cfb19d5ecfa9",
+      "sha256_after": "03c407c2b4b4e9d82bf0d61ea24fcd62d35a866e41d17a6f7da4cfb19d5ecfa9",
+      "sha256_before": "03c407c2b4b4e9d82bf0d61ea24fcd62d35a866e41d17a6f7da4cfb19d5ecfa9",
+      "source_file": "rice_final_eight_benchmarks/predictions/G3__realmlp.npz",
+      "verification": "worker forecast digest; not loaded"
+    },
+    {
+      "bytes": 2896,
+      "sha256": "7772fba1ffd5dbfc9551a4da40c48c2e367a1a304973921c9342b50482d54526",
+      "sha256_after": "7772fba1ffd5dbfc9551a4da40c48c2e367a1a304973921c9342b50482d54526",
+      "sha256_before": "7772fba1ffd5dbfc9551a4da40c48c2e367a1a304973921c9342b50482d54526",
+      "source_file": "rice_final_eight_benchmarks/receipts/G2_F1__realmlp.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 11464,
+      "sha256": "f683d2c6074ddd21b6d47769d6558baa2021c5270d72c02e92c30024b041c20b",
+      "sha256_after": "f683d2c6074ddd21b6d47769d6558baa2021c5270d72c02e92c30024b041c20b",
+      "sha256_before": "f683d2c6074ddd21b6d47769d6558baa2021c5270d72c02e92c30024b041c20b",
+      "source_file": "rice_final_eight_benchmarks/predictions/G2_F1__realmlp.npz",
+      "verification": "worker forecast digest; not loaded"
+    },
+    {
+      "bytes": 2895,
+      "sha256": "9a3416c8aef6e546d8435c358b78c19fc9ebc460a532ad416398d959b0d3ee70",
+      "sha256_after": "9a3416c8aef6e546d8435c358b78c19fc9ebc460a532ad416398d959b0d3ee70",
+      "sha256_before": "9a3416c8aef6e546d8435c358b78c19fc9ebc460a532ad416398d959b0d3ee70",
+      "source_file": "rice_final_eight_benchmarks/receipts/G2_F2__realmlp.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 11387,
+      "sha256": "b7ccb763d723aa73397022c73de988642d2488f5e87dbf49be7f0b4280ab0f6b",
+      "sha256_after": "b7ccb763d723aa73397022c73de988642d2488f5e87dbf49be7f0b4280ab0f6b",
+      "sha256_before": "b7ccb763d723aa73397022c73de988642d2488f5e87dbf49be7f0b4280ab0f6b",
+      "source_file": "rice_final_eight_benchmarks/predictions/G2_F2__realmlp.npz",
+      "verification": "worker forecast digest; not loaded"
+    },
+    {
+      "bytes": 2895,
+      "sha256": "ad0ce27d8dfe447327586d61979896d564d14e39c6dab7c7edfbe3528497e0c5",
+      "sha256_after": "ad0ce27d8dfe447327586d61979896d564d14e39c6dab7c7edfbe3528497e0c5",
+      "sha256_before": "ad0ce27d8dfe447327586d61979896d564d14e39c6dab7c7edfbe3528497e0c5",
+      "source_file": "rice_final_eight_benchmarks/receipts/G2_F3__realmlp.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 11266,
+      "sha256": "b23987e64c65076dc166874337ee09d1bf6d110ae90cabb13dea0835d9a75fd4",
+      "sha256_after": "b23987e64c65076dc166874337ee09d1bf6d110ae90cabb13dea0835d9a75fd4",
+      "sha256_before": "b23987e64c65076dc166874337ee09d1bf6d110ae90cabb13dea0835d9a75fd4",
+      "source_file": "rice_final_eight_benchmarks/predictions/G2_F3__realmlp.npz",
+      "verification": "worker forecast digest; not loaded"
+    },
+    {
+      "bytes": 2895,
+      "sha256": "64f620e20492951a326b7846788a91bd96648326e911f6262811340d0f0ccc18",
+      "sha256_after": "64f620e20492951a326b7846788a91bd96648326e911f6262811340d0f0ccc18",
+      "sha256_before": "64f620e20492951a326b7846788a91bd96648326e911f6262811340d0f0ccc18",
+      "source_file": "rice_final_eight_benchmarks/receipts/G2_F4__realmlp.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 11623,
+      "sha256": "b9aead1a47f21d23d40ad448e446257e10c64a02a7256f7889f1b2832729771a",
+      "sha256_after": "b9aead1a47f21d23d40ad448e446257e10c64a02a7256f7889f1b2832729771a",
+      "sha256_before": "b9aead1a47f21d23d40ad448e446257e10c64a02a7256f7889f1b2832729771a",
+      "source_file": "rice_final_eight_benchmarks/predictions/G2_F4__realmlp.npz",
+      "verification": "worker forecast digest; not loaded"
+    },
+    {
+      "bytes": 2895,
+      "sha256": "421d1ff8ffae2b880a935b452588a7a8d1d6eb39ec194f36fce94766b2081aa1",
+      "sha256_after": "421d1ff8ffae2b880a935b452588a7a8d1d6eb39ec194f36fce94766b2081aa1",
+      "sha256_before": "421d1ff8ffae2b880a935b452588a7a8d1d6eb39ec194f36fce94766b2081aa1",
+      "source_file": "rice_final_eight_benchmarks/receipts/G2_F5__realmlp.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 11586,
+      "sha256": "8ed2fa891eab7df9ecaf6e1424812d73fa7f6f008c55ea80d9c70a96e903c2ae",
+      "sha256_after": "8ed2fa891eab7df9ecaf6e1424812d73fa7f6f008c55ea80d9c70a96e903c2ae",
+      "sha256_before": "8ed2fa891eab7df9ecaf6e1424812d73fa7f6f008c55ea80d9c70a96e903c2ae",
+      "source_file": "rice_final_eight_benchmarks/predictions/G2_F5__realmlp.npz",
+      "verification": "worker forecast digest; not loaded"
+    },
+    {
+      "bytes": 140141,
+      "sha256": "9760954f0c2a42674e40b23615256e9755ed4513fb6aec1109106cd6239c32a9",
+      "sha256_after": "9760954f0c2a42674e40b23615256e9755ed4513fb6aec1109106cd6239c32a9",
+      "sha256_before": "9760954f0c2a42674e40b23615256e9755ed4513fb6aec1109106cd6239c32a9",
+      "source_file": "rice_final_eight_benchmarks/receipts/G3__xrfm.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 6483,
+      "sha256": "3ff9e6bbec66acfab776b61e210a6a189da5e2f2ccad72256492af79d34c047e",
+      "sha256_after": "3ff9e6bbec66acfab776b61e210a6a189da5e2f2ccad72256492af79d34c047e",
+      "sha256_before": "3ff9e6bbec66acfab776b61e210a6a189da5e2f2ccad72256492af79d34c047e",
+      "source_file": "rice_final_eight_benchmarks/predictions/G3__xrfm.npz",
+      "verification": "worker forecast digest; not loaded"
+    },
+    {
+      "bytes": 181055,
+      "sha256": "a743788d9af2a23fcebf7aef2500751482ea9deec7f191edb5569ed2f7f25a2f",
+      "sha256_after": "a743788d9af2a23fcebf7aef2500751482ea9deec7f191edb5569ed2f7f25a2f",
+      "sha256_before": "a743788d9af2a23fcebf7aef2500751482ea9deec7f191edb5569ed2f7f25a2f",
+      "source_file": "rice_final_eight_benchmarks/receipts/G2_F1__xrfm.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 11383,
+      "sha256": "e1d464ef5be08344c3ad5f7b070025273ffbd582ed3746deb4090eef52fcdd4d",
+      "sha256_after": "e1d464ef5be08344c3ad5f7b070025273ffbd582ed3746deb4090eef52fcdd4d",
+      "sha256_before": "e1d464ef5be08344c3ad5f7b070025273ffbd582ed3746deb4090eef52fcdd4d",
+      "source_file": "rice_final_eight_benchmarks/predictions/G2_F1__xrfm.npz",
+      "verification": "worker forecast digest; not loaded"
+    },
+    {
+      "bytes": 180751,
+      "sha256": "6122e823bb590d4066db453e06fe3f696998a795aa1ac707cd940b21930fe402",
+      "sha256_after": "6122e823bb590d4066db453e06fe3f696998a795aa1ac707cd940b21930fe402",
+      "sha256_before": "6122e823bb590d4066db453e06fe3f696998a795aa1ac707cd940b21930fe402",
+      "source_file": "rice_final_eight_benchmarks/receipts/G2_F2__xrfm.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 11305,
+      "sha256": "42373096e81cdbfdff3f8e3df6c3d6c2c0e5476f201193ba6fbcc236df287473",
+      "sha256_after": "42373096e81cdbfdff3f8e3df6c3d6c2c0e5476f201193ba6fbcc236df287473",
+      "sha256_before": "42373096e81cdbfdff3f8e3df6c3d6c2c0e5476f201193ba6fbcc236df287473",
+      "source_file": "rice_final_eight_benchmarks/predictions/G2_F2__xrfm.npz",
+      "verification": "worker forecast digest; not loaded"
+    },
+    {
+      "bytes": 180760,
+      "sha256": "051fd45d76545f5640382feb28cbc1ddaaefc0f2eb49c6d1fce2ea673a2fcd71",
+      "sha256_after": "051fd45d76545f5640382feb28cbc1ddaaefc0f2eb49c6d1fce2ea673a2fcd71",
+      "sha256_before": "051fd45d76545f5640382feb28cbc1ddaaefc0f2eb49c6d1fce2ea673a2fcd71",
+      "source_file": "rice_final_eight_benchmarks/receipts/G2_F3__xrfm.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 11217,
+      "sha256": "8fa8f48cf1862792252a7e5a9f081d04832441fea3db1554bcd4c4349d392a8a",
+      "sha256_after": "8fa8f48cf1862792252a7e5a9f081d04832441fea3db1554bcd4c4349d392a8a",
+      "sha256_before": "8fa8f48cf1862792252a7e5a9f081d04832441fea3db1554bcd4c4349d392a8a",
+      "source_file": "rice_final_eight_benchmarks/predictions/G2_F3__xrfm.npz",
+      "verification": "worker forecast digest; not loaded"
+    },
+    {
+      "bytes": 180772,
+      "sha256": "dda4dc0b6586ca7b721ebb0559a92b5cf65643a2ac9f54624d6c145518d6d0c0",
+      "sha256_after": "dda4dc0b6586ca7b721ebb0559a92b5cf65643a2ac9f54624d6c145518d6d0c0",
+      "sha256_before": "dda4dc0b6586ca7b721ebb0559a92b5cf65643a2ac9f54624d6c145518d6d0c0",
+      "source_file": "rice_final_eight_benchmarks/receipts/G2_F4__xrfm.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 11576,
+      "sha256": "3a860a385d768fa814f32445621eb9e85ade5de77ba6c3603f7236c281088c56",
+      "sha256_after": "3a860a385d768fa814f32445621eb9e85ade5de77ba6c3603f7236c281088c56",
+      "sha256_before": "3a860a385d768fa814f32445621eb9e85ade5de77ba6c3603f7236c281088c56",
+      "source_file": "rice_final_eight_benchmarks/predictions/G2_F4__xrfm.npz",
+      "verification": "worker forecast digest; not loaded"
+    },
+    {
+      "bytes": 180921,
+      "sha256": "6da990bab9767b0350f14599e92a6d7c479e462670afa44af8b75bce963b6ef3",
+      "sha256_after": "6da990bab9767b0350f14599e92a6d7c479e462670afa44af8b75bce963b6ef3",
+      "sha256_before": "6da990bab9767b0350f14599e92a6d7c479e462670afa44af8b75bce963b6ef3",
+      "source_file": "rice_final_eight_benchmarks/receipts/G2_F5__xrfm.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 11526,
+      "sha256": "f8db81712c14d1fe15b21f80144a19025fc56a748efab491269e241f08cb1623",
+      "sha256_after": "f8db81712c14d1fe15b21f80144a19025fc56a748efab491269e241f08cb1623",
+      "sha256_before": "f8db81712c14d1fe15b21f80144a19025fc56a748efab491269e241f08cb1623",
+      "source_file": "rice_final_eight_benchmarks/predictions/G2_F5__xrfm.npz",
+      "verification": "worker forecast digest; not loaded"
+    },
+    {
+      "bytes": 1548,
+      "sha256": "68941814935d8c47c557f103668a02b39a6fd0181333b243705f7e067dc18947",
+      "sha256_after": "68941814935d8c47c557f103668a02b39a6fd0181333b243705f7e067dc18947",
+      "sha256_before": "68941814935d8c47c557f103668a02b39a6fd0181333b243705f7e067dc18947",
+      "source_file": "rice_genomic_g1_g5/models/G3__hgb_AG.json",
+      "verification": "JSON fit receipt; no model object loaded"
+    },
+    {
+      "bytes": 1551,
+      "sha256": "88256bf51cffacddf0c52bc26b29442629863d1dcea58a0bae2341af136c8bfe",
+      "sha256_after": "88256bf51cffacddf0c52bc26b29442629863d1dcea58a0bae2341af136c8bfe",
+      "sha256_before": "88256bf51cffacddf0c52bc26b29442629863d1dcea58a0bae2341af136c8bfe",
+      "source_file": "rice_genomic_g1_g5/models/G2_F1__hgb_AG.json",
+      "verification": "JSON receipt only; model object not loaded"
+    },
+    {
+      "bytes": 1551,
+      "sha256": "806dc950ce720984264d507a0bd1395341d38ea2bdeeb629e578a6818bba8712",
+      "sha256_after": "806dc950ce720984264d507a0bd1395341d38ea2bdeeb629e578a6818bba8712",
+      "sha256_before": "806dc950ce720984264d507a0bd1395341d38ea2bdeeb629e578a6818bba8712",
+      "source_file": "rice_genomic_g1_g5/models/G2_F2__hgb_AG.json",
+      "verification": "JSON receipt only; model object not loaded"
+    },
+    {
+      "bytes": 1551,
+      "sha256": "d8bd9da68844614e1fcea67bcbf2d48b12f7a910c561796aa211a231cb62605c",
+      "sha256_after": "d8bd9da68844614e1fcea67bcbf2d48b12f7a910c561796aa211a231cb62605c",
+      "sha256_before": "d8bd9da68844614e1fcea67bcbf2d48b12f7a910c561796aa211a231cb62605c",
+      "source_file": "rice_genomic_g1_g5/models/G2_F3__hgb_AG.json",
+      "verification": "JSON receipt only; model object not loaded"
+    },
+    {
+      "bytes": 1551,
+      "sha256": "573c083c4eda68b033b217180439d8210909a358d96b804c591af869f9544118",
+      "sha256_after": "573c083c4eda68b033b217180439d8210909a358d96b804c591af869f9544118",
+      "sha256_before": "573c083c4eda68b033b217180439d8210909a358d96b804c591af869f9544118",
+      "source_file": "rice_genomic_g1_g5/models/G2_F4__hgb_AG.json",
+      "verification": "JSON receipt only; model object not loaded"
+    },
+    {
+      "bytes": 1551,
+      "sha256": "c25d779a365ecddcf4b314dafadaf9a58c23afee9e8a39c38a22178935902810",
+      "sha256_after": "c25d779a365ecddcf4b314dafadaf9a58c23afee9e8a39c38a22178935902810",
+      "sha256_before": "c25d779a365ecddcf4b314dafadaf9a58c23afee9e8a39c38a22178935902810",
+      "source_file": "rice_genomic_g1_g5/models/G2_F5__hgb_AG.json",
+      "verification": "JSON receipt only; model object not loaded"
+    },
+    {
+      "bytes": 1952,
+      "sha256": "791879c9f181598e57d394960c60cbd045c3e0f7dc58c52c0fa5602ddd79fb65",
+      "sha256_after": "791879c9f181598e57d394960c60cbd045c3e0f7dc58c52c0fa5602ddd79fb65",
+      "sha256_before": "791879c9f181598e57d394960c60cbd045c3e0f7dc58c52c0fa5602ddd79fb65",
+      "source_file": "rice_final_eight_benchmarks/environment_core.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 18153,
+      "sha256": "5820ea427e3dc7a499d3df628859cf7be5631443d7b95d11063030521516d424",
+      "sha256_after": "5820ea427e3dc7a499d3df628859cf7be5631443d7b95d11063030521516d424",
+      "sha256_before": "5820ea427e3dc7a499d3df628859cf7be5631443d7b95d11063030521516d424",
+      "source_file": "rice_final_eight_benchmarks/prediction_manifest.json",
+      "verification": "forecast inventory"
+    },
+    {
+      "bytes": 21986,
+      "sha256": "db72a566347a0b109e70c93d5b7a1414d172d1070465a79a09c89fa6ab71f34e",
+      "sha256_after": "db72a566347a0b109e70c93d5b7a1414d172d1070465a79a09c89fa6ab71f34e",
+      "sha256_before": "db72a566347a0b109e70c93d5b7a1414d172d1070465a79a09c89fa6ab71f34e",
+      "source_file": "rice_final_eight_benchmarks/predictions/G2_F1__primary.parquet",
+      "verification": "saved columnar artifact; no model loading"
+    },
+    {
+      "bytes": 21910,
+      "sha256": "ecf578232b76ba73fe072971ef889670aabc52dff924b039aa79613dd0f4dc5e",
+      "sha256_after": "ecf578232b76ba73fe072971ef889670aabc52dff924b039aa79613dd0f4dc5e",
+      "sha256_before": "ecf578232b76ba73fe072971ef889670aabc52dff924b039aa79613dd0f4dc5e",
+      "source_file": "rice_final_eight_benchmarks/predictions/G2_F2__primary.parquet",
+      "verification": "saved columnar artifact; no model loading"
+    },
+    {
+      "bytes": 22006,
+      "sha256": "0ae1fa6f2edc40ae668080c7028b837346c15c1dfb0fd730caba8207afde5407",
+      "sha256_after": "0ae1fa6f2edc40ae668080c7028b837346c15c1dfb0fd730caba8207afde5407",
+      "sha256_before": "0ae1fa6f2edc40ae668080c7028b837346c15c1dfb0fd730caba8207afde5407",
+      "source_file": "rice_final_eight_benchmarks/predictions/G2_F3__primary.parquet",
+      "verification": "saved columnar artifact; no model loading"
+    },
+    {
+      "bytes": 22445,
+      "sha256": "7e4975beb4a480c4533687481f398f894679b41df0013ce8afa538bd83625c22",
+      "sha256_after": "7e4975beb4a480c4533687481f398f894679b41df0013ce8afa538bd83625c22",
+      "sha256_before": "7e4975beb4a480c4533687481f398f894679b41df0013ce8afa538bd83625c22",
+      "source_file": "rice_final_eight_benchmarks/predictions/G2_F4__primary.parquet",
+      "verification": "saved columnar artifact; no model loading"
+    },
+    {
+      "bytes": 22259,
+      "sha256": "8175d26d7d5444b46bfdbb9ef73ccc30d3e17b0b223d3f7fb41b5ad941b50808",
+      "sha256_after": "8175d26d7d5444b46bfdbb9ef73ccc30d3e17b0b223d3f7fb41b5ad941b50808",
+      "sha256_before": "8175d26d7d5444b46bfdbb9ef73ccc30d3e17b0b223d3f7fb41b5ad941b50808",
+      "source_file": "rice_final_eight_benchmarks/predictions/G2_F5__primary.parquet",
+      "verification": "saved columnar artifact; no model loading"
+    },
+    {
+      "bytes": 13297,
+      "sha256": "19d59a5b53e20c18af3a2c198e24de76f79b049c50fa51afc8c5645a32774337",
+      "sha256_after": "19d59a5b53e20c18af3a2c198e24de76f79b049c50fa51afc8c5645a32774337",
+      "sha256_before": "19d59a5b53e20c18af3a2c198e24de76f79b049c50fa51afc8c5645a32774337",
+      "source_file": "rice_final_eight_benchmarks/predictions/G3__primary.parquet",
+      "verification": "saved columnar artifact; no model loading"
+    },
+    {
+      "bytes": 2878345,
+      "sha256": "6b82231080ec83b6508a0ba91ca56269770f1a076b4bda7e622bf127f36c5ad6",
+      "sha256_after": "6b82231080ec83b6508a0ba91ca56269770f1a076b4bda7e622bf127f36c5ad6",
+      "sha256_before": "6b82231080ec83b6508a0ba91ca56269770f1a076b4bda7e622bf127f36c5ad6",
+      "source_file": "rice_genomic_g6_g8/cache/rosters.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 750631,
+      "sha256": "6bcf48f65ea7c56c879196084c93230dd0e943234a2870812c0a4b73a2ac4764",
+      "sha256_after": "6bcf48f65ea7c56c879196084c93230dd0e943234a2870812c0a4b73a2ac4764",
+      "sha256_before": "6bcf48f65ea7c56c879196084c93230dd0e943234a2870812c0a4b73a2ac4764",
+      "source_file": "rice_genomic_g6_g8/cache/features.parquet",
+      "verification": "saved columnar artifact; no model loading"
+    },
+    {
+      "bytes": 78598,
+      "sha256": "aa19ac7223469164eec15a9050454d23afad3ea68dbc452a19698d09c614878c",
+      "sha256_after": "aa19ac7223469164eec15a9050454d23afad3ea68dbc452a19698d09c614878c",
+      "sha256_before": "aa19ac7223469164eec15a9050454d23afad3ea68dbc452a19698d09c614878c",
+      "source_file": "rice_genomic_g6_g8/results/g7_draw_scores.csv",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 14172,
+      "sha256": "b7c61d19266485253b297671e5b71644f3639e96cfa618cab17b07e4a36eb7cb",
+      "sha256_after": "b7c61d19266485253b297671e5b71644f3639e96cfa618cab17b07e4a36eb7cb",
+      "sha256_before": "b7c61d19266485253b297671e5b71644f3639e96cfa618cab17b07e4a36eb7cb",
+      "source_file": "rice_genomic_g6_g8/results/paired_contrasts.csv",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 27741,
+      "sha256": "d78b35f8f872be4980708b87b55c81fa03460417befe43621c0fc234a21609c9",
+      "sha256_after": "d78b35f8f872be4980708b87b55c81fa03460417befe43621c0fc234a21609c9",
+      "sha256_before": "d78b35f8f872be4980708b87b55c81fa03460417befe43621c0fc234a21609c9",
+      "source_file": "rice_genomic_g6_g8/prediction_manifest.json",
+      "verification": "forecast inventory"
+    },
+    {
+      "bytes": 13217,
+      "sha256": "78aba08e9d62d2b0130ea1bad1d74ef856b79949ac31050ba17f04520ed1eb86",
+      "sha256_after": "78aba08e9d62d2b0130ea1bad1d74ef856b79949ac31050ba17f04520ed1eb86",
+      "sha256_before": "78aba08e9d62d2b0130ea1bad1d74ef856b79949ac31050ba17f04520ed1eb86",
+      "source_file": "rice_genomic_g6_g8/predictions/G1__hgb_A.parquet",
+      "verification": "saved columnar artifact; no model loading"
+    },
+    {
+      "bytes": 12985,
+      "sha256": "c618dae5e7bef4c3641a5c0f9a0d968bbaa3429409eeb6010d1c2048af8bfb7b",
+      "sha256_after": "c618dae5e7bef4c3641a5c0f9a0d968bbaa3429409eeb6010d1c2048af8bfb7b",
+      "sha256_before": "c618dae5e7bef4c3641a5c0f9a0d968bbaa3429409eeb6010d1c2048af8bfb7b",
+      "source_file": "rice_genomic_g6_g8/predictions/G1__hgb_AG.parquet",
+      "verification": "saved columnar artifact; no model loading"
+    },
+    {
+      "bytes": 13209,
+      "sha256": "c91d51c159bd94aa429550009bcc462ff718927f7d3e2849d1591730e9e946b4",
+      "sha256_after": "c91d51c159bd94aa429550009bcc462ff718927f7d3e2849d1591730e9e946b4",
+      "sha256_before": "c91d51c159bd94aa429550009bcc462ff718927f7d3e2849d1591730e9e946b4",
+      "source_file": "rice_genomic_g6_g8/predictions/G7N_17__hgb_A.parquet",
+      "verification": "saved columnar artifact; no model loading"
+    },
+    {
+      "bytes": 13145,
+      "sha256": "0556dd14f833079a451d1bcf45d43f4cd98e6da6ed94ba2fcb4a4e81ce0e92a0",
+      "sha256_after": "0556dd14f833079a451d1bcf45d43f4cd98e6da6ed94ba2fcb4a4e81ce0e92a0",
+      "sha256_before": "0556dd14f833079a451d1bcf45d43f4cd98e6da6ed94ba2fcb4a4e81ce0e92a0",
+      "source_file": "rice_genomic_g6_g8/predictions/G7N_17__hgb_AG.parquet",
+      "verification": "saved columnar artifact; no model loading"
+    },
+    {
+      "bytes": 13217,
+      "sha256": "6fc3ad5ac7abed7b1197c115da13195fde9e957965640db5e8caa8fd4687ec29",
+      "sha256_after": "6fc3ad5ac7abed7b1197c115da13195fde9e957965640db5e8caa8fd4687ec29",
+      "sha256_before": "6fc3ad5ac7abed7b1197c115da13195fde9e957965640db5e8caa8fd4687ec29",
+      "source_file": "rice_genomic_g6_g8/predictions/G7N_29__hgb_A.parquet",
+      "verification": "saved columnar artifact; no model loading"
+    },
+    {
+      "bytes": 13193,
+      "sha256": "e8272e05066bb7f2fe277e839ad6e7e1828365423797fba64917e425287f3ff8",
+      "sha256_after": "e8272e05066bb7f2fe277e839ad6e7e1828365423797fba64917e425287f3ff8",
+      "sha256_before": "e8272e05066bb7f2fe277e839ad6e7e1828365423797fba64917e425287f3ff8",
+      "source_file": "rice_genomic_g6_g8/predictions/G7N_29__hgb_AG.parquet",
+      "verification": "saved columnar artifact; no model loading"
+    },
+    {
+      "bytes": 13209,
+      "sha256": "9656217ae2ff8cd5c1a0ffadccae531b5b3e8f0d0b4bb2249d5e7213c42f0f25",
+      "sha256_after": "9656217ae2ff8cd5c1a0ffadccae531b5b3e8f0d0b4bb2249d5e7213c42f0f25",
+      "sha256_before": "9656217ae2ff8cd5c1a0ffadccae531b5b3e8f0d0b4bb2249d5e7213c42f0f25",
+      "source_file": "rice_genomic_g6_g8/predictions/G7N_43__hgb_A.parquet",
+      "verification": "saved columnar artifact; no model loading"
+    },
+    {
+      "bytes": 13161,
+      "sha256": "0ea3ea6026bf2dd237914ba2a2962eff27b42b4928b48c41cfae8725e78900bd",
+      "sha256_after": "0ea3ea6026bf2dd237914ba2a2962eff27b42b4928b48c41cfae8725e78900bd",
+      "sha256_before": "0ea3ea6026bf2dd237914ba2a2962eff27b42b4928b48c41cfae8725e78900bd",
+      "source_file": "rice_genomic_g6_g8/predictions/G7N_43__hgb_AG.parquet",
+      "verification": "saved columnar artifact; no model loading"
+    },
+    {
+      "bytes": 13257,
+      "sha256": "ae86d39a005308d65c542cf6455a53ca5ab018193958aa3980a419616e58690e",
+      "sha256_after": "ae86d39a005308d65c542cf6455a53ca5ab018193958aa3980a419616e58690e",
+      "sha256_before": "ae86d39a005308d65c542cf6455a53ca5ab018193958aa3980a419616e58690e",
+      "source_file": "rice_genomic_g6_g8/predictions/G7T_17__hgb_A.parquet",
+      "verification": "saved columnar artifact; no model loading"
+    },
+    {
+      "bytes": 13177,
+      "sha256": "f4caf6e3a5916cfa3353233744eebcd06cd144ccbb9d0d6a65dc03597ecf3b5f",
+      "sha256_after": "f4caf6e3a5916cfa3353233744eebcd06cd144ccbb9d0d6a65dc03597ecf3b5f",
+      "sha256_before": "f4caf6e3a5916cfa3353233744eebcd06cd144ccbb9d0d6a65dc03597ecf3b5f",
+      "source_file": "rice_genomic_g6_g8/predictions/G7T_17__hgb_AG.parquet",
+      "verification": "saved columnar artifact; no model loading"
+    },
+    {
+      "bytes": 13225,
+      "sha256": "6735b4b1383a4dfa2d195bb9c9c2e1c5de2ade774447d33da11232b640e6f7f7",
+      "sha256_after": "6735b4b1383a4dfa2d195bb9c9c2e1c5de2ade774447d33da11232b640e6f7f7",
+      "sha256_before": "6735b4b1383a4dfa2d195bb9c9c2e1c5de2ade774447d33da11232b640e6f7f7",
+      "source_file": "rice_genomic_g6_g8/predictions/G7T_29__hgb_A.parquet",
+      "verification": "saved columnar artifact; no model loading"
+    },
+    {
+      "bytes": 13225,
+      "sha256": "036b32d77e98cdc4a491d0acc1e59f76916a676eea03000b2ac6146d1513dc19",
+      "sha256_after": "036b32d77e98cdc4a491d0acc1e59f76916a676eea03000b2ac6146d1513dc19",
+      "sha256_before": "036b32d77e98cdc4a491d0acc1e59f76916a676eea03000b2ac6146d1513dc19",
+      "source_file": "rice_genomic_g6_g8/predictions/G7T_29__hgb_AG.parquet",
+      "verification": "saved columnar artifact; no model loading"
+    },
+    {
+      "bytes": 13225,
+      "sha256": "32580d8eafe6ef28311a0c41c8d414a135b699003943c0d5b0b25d6cd3fec22c",
+      "sha256_after": "32580d8eafe6ef28311a0c41c8d414a135b699003943c0d5b0b25d6cd3fec22c",
+      "sha256_before": "32580d8eafe6ef28311a0c41c8d414a135b699003943c0d5b0b25d6cd3fec22c",
+      "source_file": "rice_genomic_g6_g8/predictions/G7T_43__hgb_A.parquet",
+      "verification": "saved columnar artifact; no model loading"
+    },
+    {
+      "bytes": 13097,
+      "sha256": "cad0af035f702a755b46797279c9c6f238697f19aa43bb58a7667f5103ed7fbd",
+      "sha256_after": "cad0af035f702a755b46797279c9c6f238697f19aa43bb58a7667f5103ed7fbd",
+      "sha256_before": "cad0af035f702a755b46797279c9c6f238697f19aa43bb58a7667f5103ed7fbd",
+      "source_file": "rice_genomic_g6_g8/predictions/G7T_43__hgb_AG.parquet",
+      "verification": "saved columnar artifact; no model loading"
+    },
+    {
+      "bytes": 13249,
+      "sha256": "f208d73fd11a4c063f91e13063d888cf1abc042be5d1bfcc3e38975477d81f1c",
+      "sha256_after": "f208d73fd11a4c063f91e13063d888cf1abc042be5d1bfcc3e38975477d81f1c",
+      "sha256_before": "f208d73fd11a4c063f91e13063d888cf1abc042be5d1bfcc3e38975477d81f1c",
+      "source_file": "rice_genomic_g6_g8/predictions/G3__hgb_A.parquet",
+      "verification": "saved columnar artifact; no model loading"
+    },
+    {
+      "bytes": 13113,
+      "sha256": "23e05e7acf185e708eb90bede1758c08f24f402295bac70b29b4cda0582ad964",
+      "sha256_after": "23e05e7acf185e708eb90bede1758c08f24f402295bac70b29b4cda0582ad964",
+      "sha256_before": "23e05e7acf185e708eb90bede1758c08f24f402295bac70b29b4cda0582ad964",
+      "source_file": "rice_genomic_g6_g8/predictions/G3__hgb_AG.parquet",
+      "verification": "saved columnar artifact; no model loading"
+    },
+    {
+      "bytes": 4162,
+      "sha256": "d305b625bad28ed7ce759a0ca3c03e79cb89c7bcbc6038d841d2ed487ee662c0",
+      "sha256_after": "d305b625bad28ed7ce759a0ca3c03e79cb89c7bcbc6038d841d2ed487ee662c0",
+      "sha256_before": "d305b625bad28ed7ce759a0ca3c03e79cb89c7bcbc6038d841d2ed487ee662c0",
+      "source_file": "rice_genomic_g8_g10/cache/exposure_membership.csv",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 22575,
+      "sha256": "a603ede47678a0a006995a9d35d933622dec028cb1e28ac360f58dedffc62b26",
+      "sha256_after": "a603ede47678a0a006995a9d35d933622dec028cb1e28ac360f58dedffc62b26",
+      "sha256_before": "a603ede47678a0a006995a9d35d933622dec028cb1e28ac360f58dedffc62b26",
+      "source_file": "rice_genomic_g8_g10/results/g9_group_metrics.csv",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 53363,
+      "sha256": "a73dbebd2774a47a8d22e154ef9abdab73e2d1f7e6d3716a5e24a9a40766fcb9",
+      "sha256_after": "a73dbebd2774a47a8d22e154ef9abdab73e2d1f7e6d3716a5e24a9a40766fcb9",
+      "sha256_before": "a73dbebd2774a47a8d22e154ef9abdab73e2d1f7e6d3716a5e24a9a40766fcb9",
+      "source_file": "rice_genomic_g1_g5/results/overall_metrics.csv",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 595,
+      "sha256": "0d69da1493f180091f97b0e2ed285f04b46260af4370db717deb213f6c236eb3",
+      "sha256_after": "0d69da1493f180091f97b0e2ed285f04b46260af4370db717deb213f6c236eb3",
+      "sha256_before": "0d69da1493f180091f97b0e2ed285f04b46260af4370db717deb213f6c236eb3",
+      "source_file": "rice_genomic_g1_g5/reuse_manifest.json",
+      "verification": "read-only metadata"
+    },
+    {
+      "bytes": 19304,
+      "sha256": "cb44120c27e1d2aca3695799da5486121c1e6c2f0c2ebb406e77550e7c25ee90",
+      "sha256_after": "cb44120c27e1d2aca3695799da5486121c1e6c2f0c2ebb406e77550e7c25ee90",
+      "sha256_before": "cb44120c27e1d2aca3695799da5486121c1e6c2f0c2ebb406e77550e7c25ee90",
+      "source_file": "rice_genomic_g1_g5/prediction_manifest.json",
+      "verification": "forecast inventory"
+    },
+    {
+      "bytes": 1355,
+      "sha256": "1151396d52472c2c637ea86218412a35309f52dc58c494618554f0b8ee53d883",
+      "sha256_after": "1151396d52472c2c637ea86218412a35309f52dc58c494618554f0b8ee53d883",
+      "sha256_before": "1151396d52472c2c637ea86218412a35309f52dc58c494618554f0b8ee53d883",
+      "source_file": "rice_genomic_g1_g5/models/G3__hgb_A.json",
+      "verification": "JSON fit receipt; no model object loaded"
+    },
+    {
+      "bytes": 13249,
+      "sha256": "f208d73fd11a4c063f91e13063d888cf1abc042be5d1bfcc3e38975477d81f1c",
+      "sha256_after": "f208d73fd11a4c063f91e13063d888cf1abc042be5d1bfcc3e38975477d81f1c",
+      "sha256_before": "f208d73fd11a4c063f91e13063d888cf1abc042be5d1bfcc3e38975477d81f1c",
+      "source_file": "rice_genomic_g1_g5/predictions/G5__hgb_A.parquet",
+      "verification": "saved columnar artifact; no model loading"
+    },
+    {
+      "bytes": 13113,
+      "sha256": "23e05e7acf185e708eb90bede1758c08f24f402295bac70b29b4cda0582ad964",
+      "sha256_after": "23e05e7acf185e708eb90bede1758c08f24f402295bac70b29b4cda0582ad964",
+      "sha256_before": "23e05e7acf185e708eb90bede1758c08f24f402295bac70b29b4cda0582ad964",
+      "source_file": "rice_genomic_g1_g5/predictions/G5__hgb_AG.parquet",
+      "verification": "saved columnar artifact; no model loading"
+    },
+    {
+      "bytes": 1639,
+      "sha256": "4ec014b0c57e9634ca7163b6ad3f51a1d90ac04f39360fef345f59264163db94",
+      "sha256_after": "4ec014b0c57e9634ca7163b6ad3f51a1d90ac04f39360fef345f59264163db94",
+      "sha256_before": "4ec014b0c57e9634ca7163b6ad3f51a1d90ac04f39360fef345f59264163db94",
+      "source_file": "rice_genomic_g1_g5/models/G5__hgb_AW.json",
+      "verification": "JSON fit receipt; no model object loaded"
+    },
+    {
+      "bytes": 13185,
+      "sha256": "807b9723d3c9e907c0e105f405fd87bac1e5b6888b4b44e164be1d314d2f434e",
+      "sha256_after": "807b9723d3c9e907c0e105f405fd87bac1e5b6888b4b44e164be1d314d2f434e",
+      "sha256_before": "807b9723d3c9e907c0e105f405fd87bac1e5b6888b4b44e164be1d314d2f434e",
+      "source_file": "rice_genomic_g1_g5/predictions/G5__hgb_AW.parquet",
+      "verification": "saved columnar artifact; no model loading"
+    },
+    {
+      "bytes": 1832,
+      "sha256": "4dda6d49cac5f092907e2d61de1b67180a181ae1e986149ec3847a08e9fec982",
+      "sha256_after": "4dda6d49cac5f092907e2d61de1b67180a181ae1e986149ec3847a08e9fec982",
+      "sha256_before": "4dda6d49cac5f092907e2d61de1b67180a181ae1e986149ec3847a08e9fec982",
+      "source_file": "rice_genomic_g1_g5/models/G5__hgb_AGW.json",
+      "verification": "JSON fit receipt; no model object loaded"
+    },
+    {
+      "bytes": 13241,
+      "sha256": "6b7ca260f89aa2100a585366cbdfce63263ae2adea2ad4e9b2b58af24a5365df",
+      "sha256_after": "6b7ca260f89aa2100a585366cbdfce63263ae2adea2ad4e9b2b58af24a5365df",
+      "sha256_before": "6b7ca260f89aa2100a585366cbdfce63263ae2adea2ad4e9b2b58af24a5365df",
+      "source_file": "rice_genomic_g1_g5/predictions/G5__hgb_AGW.parquet",
+      "verification": "saved columnar artifact; no model loading"
+    },
+    {
+      "bytes": 2302,
+      "sha256": "1d3a0419d1ee89d3aa9781f2e68750ded1bbe0f17d18f89d0519b75770a98564",
+      "sha256_after": "1d3a0419d1ee89d3aa9781f2e68750ded1bbe0f17d18f89d0519b75770a98564",
+      "sha256_before": "1d3a0419d1ee89d3aa9781f2e68750ded1bbe0f17d18f89d0519b75770a98564",
+      "source_file": "rice_genomic_g1_g5/models/G5__hgb_AGW_constrained.json",
+      "verification": "JSON fit receipt; no model object loaded"
+    },
+    {
+      "bytes": 13225,
+      "sha256": "eaa0b5d47a16dce5079c883090d9cfb5340642ac530b49220b05dd73b9cfc663",
+      "sha256_after": "eaa0b5d47a16dce5079c883090d9cfb5340642ac530b49220b05dd73b9cfc663",
+      "sha256_before": "eaa0b5d47a16dce5079c883090d9cfb5340642ac530b49220b05dd73b9cfc663",
+      "source_file": "rice_genomic_g1_g5/predictions/G5__hgb_AGW_constrained.parquet",
+      "verification": "saved columnar artifact; no model loading"
+    },
+    {
+      "bytes": 750631,
+      "sha256": "6bcf48f65ea7c56c879196084c93230dd0e943234a2870812c0a4b73a2ac4764",
+      "sha256_after": "6bcf48f65ea7c56c879196084c93230dd0e943234a2870812c0a4b73a2ac4764",
+      "sha256_before": "6bcf48f65ea7c56c879196084c93230dd0e943234a2870812c0a4b73a2ac4764",
+      "source_file": "rice_genomic_g1_g5/cache/features.parquet",
+      "verification": "saved columnar artifact; no model loading"
+    },
+    {
+      "bytes": 282,
+      "sha256": "7311719f48b8f6e489451459da6d5a132e338dd0f60b37bf8fd32a3d412e295f",
+      "sha256_after": "7311719f48b8f6e489451459da6d5a132e338dd0f60b37bf8fd32a3d412e295f",
+      "sha256_before": "7311719f48b8f6e489451459da6d5a132e338dd0f60b37bf8fd32a3d412e295f",
+      "source_file": "rice_genomic_g1_g5/results/weather_coverage.csv",
+      "verification": "read-only metadata"
+    }
+  ]
+}

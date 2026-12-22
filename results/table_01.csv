@@ -1,0 +1,7 @@
+split,train_entries,train_trials,train_lines,test_entries,test_trials,test_lines
+Later years,3479,324,875,676,127,61
+Historical fold 1,4507,572,751,1127,523,177
+Historical fold 2,4507,574,745,1127,485,183
+Historical fold 3,4507,572,743,1127,456,185
+Historical fold 4,4507,563,736,1127,368,192
+Historical fold 5,4508,574,737,1126,397,191

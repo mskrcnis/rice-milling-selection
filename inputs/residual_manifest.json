@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "records": 16619,
+  "input_sha256": "1fa49f5f330c9f15db9b89724403c38eabf02ca7c5be28c6caf10a52bb3c68ab",
+  "scoring_unit": "same-model prediction group; original-trial aggregation",
+  "notes": "No raw outcomes, forecasts, genomic markers, source row IDs, genotype IDs or source trial IDs. Omission facts are rescored frozen forecasts after removing focal line, which the article identifies as 9411."
+}

@@ -1,0 +1,35 @@
+method,parameter,value
+MLP,hidden_widths,16-8
+MLP,activation,tanh
+MLP,solver,lbfgs
+MLP,max_iter,2000
+MLP,tol,1e-06
+MLP,penalty_multiplier,0.01
+Extra Trees,n_estimators,150
+Extra Trees,min_samples_leaf,5
+Random forest,n_estimators,150
+Random forest,min_samples_leaf,5
+HGB,max_iter,150
+HGB,learning_rate,0.05
+HGB,max_leaf_nodes,15
+HGB,min_samples_leaf,10
+HGB,l2_regularization,1.0
+HGB,early_stopping,false
+TabM,blocks,2
+TabM,width,64
+TabM,members,16
+TabM,dropout,0.1
+TabM,batch_trials,32
+TabM,optimizer,AdamW
+TabM,updates,138
+TabM,learning_rate,0.002
+TabM,weight_decay,0.0003
+RealMLP-TD,epochs,256
+RealMLP-TD,batch_size,256
+RealMLP-TD,training_splits,1
+RealMLP-TD,validation_holdout,false
+RealMLP-TD,refit,false
+xRFM,trees,1
+xRFM,leaf_size_limit,1024
+xRFM,gradient_subset,1024
+xRFM,validation_trial_fraction,0.2

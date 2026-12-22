@@ -1,17 +1,36 @@
-# Verification receipt
+# Verification record
 
-This preparation reused completed experiments. It started no training, performed no optimizer steps and ran no new inference.
+The saved-result package passed the private article checker: **17 tables, 630 displayed values/settings and 62 plotted values**. Numerical targets were used only by that independent checker and are excluded from the repository. The public verifier instead checks immutable input hashes and independently regenerates outputs in a new temporary directory.
 
-- 45 unique joint source/configuration/seed cells: all receipts record 138 updates; ten reused cells were followed to their original checkpoints. Checkpoint hashes, initialization/order receipts, exposures and coefficients were checked. The earlier independent gate/optimizer-state audit remains in the private evidence.
-- 180 joint saved forecast cells were joined to exact archive row/trial/year/yield support and rescored. Maximum MAE discrepancy from authoritative scores: 2.6645352591003757e-15 pp.
-- 45 recent-method prediction archives, covering 180 transfers, passed original script-dependent digest, row-order and source-split checks. All 11,232 stored recent-method trial scores were reconstructed. Maximum seed-direction MAE discrepancy: 7.105427357601002e-15 pp.
-- All 440 selected benchmark records were traced to the supplied original archives. The MLP seeds were selected by label; original five-seed combined values were not used. Older MLP/mean trial-score aggregation and tree seed-direction aggregation are weaker evidence levels than direct saved-prediction replay. Tree row forecasts are unavailable.
-- The independent standard-library scorer reconstructed all 620 records and 220 averages. All 11 printed reference means matched within 1e-8 pp. All 16 reference output files matched byte-for-byte in a fresh export whose path contained spaces. Three offline tests passed, including rejection of duplicated support and the observed direction reversal.
-- All 11 Python source files passed syntax checks. Core modules were imported without executing fits, model construction or prediction. Optional benchmark modules received syntax checks. The active objective and Gaussian helper function ASTs match the original implementation; inactive, unrelated objective branches were removed. No new numerical training or inference equivalence check is claimed.
-- New public content passed scope/schema and disclosure scans. It contains only program-level aggregates, source hashes and code/docs. No source dataset, private archive, checkpoint, draft or row/trial identifier is included in this project.
+| Check | Result |
+|---|---:|
+| Main forecast cells verified from saved row predictions | 54 / 54 |
+| Main method-row predictions verified | 56,790 / 56,790 |
+| Main archive reconciliation checks | 95,175 |
+| Independent main endpoint comparisons | 198 |
+| Maximum independent main discrepancy | 1.066 × 10⁻¹⁴ |
+| Maximum main archived-score discrepancy | 2.274 × 10⁻¹³ |
+| Residual/control construction checks | 230,751 |
+| Maximum residual archived-cell discrepancy | 3.184 × 10⁻¹² |
+| Sampling/exposure/weather construction checks | 655 |
+| Public standard-library tests | 19 passed |
+| Optional production static/algebraic tests | 12 passed |
+| Vector figures visually reviewed | 4 / 4 |
+| New supervised fits / PCA fits / inference calls / model loads | 0 / 0 / 0 / 0 |
+| Scientific mismatches | 0 |
 
-Machine-readable receipts: `provenance/evidence_verification.json`, `provenance/public_verification.json`, `provenance/joint_fits.csv`, `provenance/source_archives.json`, and `reference/verification.json`. The anonymized score input SHA-256 is `49774d3b897ea4104d4d0dbe7711445e00c802a7c52e43a7a1a64e274f25f27b`.
+The independently checked files, source hashes and numerical boundaries are in [benchmark_source_audit.json](provenance/benchmark_source_audit.json), [residual_source_audit.json](provenance/residual_source_audit.json) and [diagnostics_source_audit.json](provenance/diagnostics_source_audit.json). Consumed original research files were hashed before and after and remained unchanged. Existing environments were preserved. No research data or weather was downloaded.
 
-The earlier studies and reproduction commands are preserved in [Git history](https://github.com/mskrcnis/rice-milling-selection/blob/a74a909eb9cf2d54f3d8a78d2953b096263fc743/README.md). Their fitting commands were not run for this project. Future training entry points are provided for researchers, with dependency/version and evidence limitations documented in `METHODS.md`.
+Group-mean equality and common-offset invariance passed. The matched primary/raw pair counts were independently counted as 17/18 and 2/18, then checked against the correlation identity. Later-year sensitivity retains 595 entries after omitting GID 9411. Group and fold isolation, singleton handling, cell versus entry weights, paired defined-rank support and MSE decomposition were checked. Changed and missing immutable inputs fail verification. All scoring runs start from empty output directories.
 
-The X0 project now occupies the repository root. The prior root files were removed in a normal descendant commit; their history remains intact. The root-layout verification replays saved aggregate tables only.
+The original absolute-MAE ranks are retained in [benchmark_endpoint_ranks.csv](results/benchmark_endpoint_ranks.csv): fifth in G3 and eighth in G2 for the primary method. The change in emphasis toward ranking was exploratory after inspecting outcomes.
+
+## Exercised and unexercised paths
+
+Numerical replay and the public test suite run with `python3 -S` (site packages disabled). Figure rendering uses only the recorded plotting environment and is network-blocked. All four PDFs were rasterized and inspected. The supplied design is retained; Figure 2's title font was reduced from 7.95 to 7.5 points to prevent right-edge clipping. Published numerical files and figures have hashes in `provenance/`.
+
+Optional preparation/fitting is a separate explicit path. Its fit-free environment/input-contract preflight and focused checks are reported in `provenance/production_preflight.json`. No preparation/PCA/fit/predict path was executed to establish fresh-fit equivalence. Public-source reconstruction must meet the archived exact roster/design contracts; archived weather inputs remain a separately documented prerequisite. See [production/README.md](production/README.md).
+
+The publication check clones the exact candidate commit without hardlinks into a clean path containing spaces, clears inherited project paths, runs replay/verification/tests, renders the figures, and compares a second fresh replay. The independent private article checker is applied separately. Final commit and remote readback status are recorded in the publication receipt returned to the author; the repository does not contain a circular self-referencing commit hash.
+
+The manuscript was not edited. Its old code-availability sentence must be updated by the authors to identify the genomic release commit and distinguish aggregate replay from unexecuted fresh fitting.

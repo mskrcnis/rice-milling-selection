@@ -1,0 +1,10 @@
+# Separate completed RealMLP/xRFM environment; never merge with core.
+--extra-index-url https://download.pytorch.org/whl/cpu
+numpy==2.3.5
+scipy==1.17.0
+pandas==2.2.3
+scikit-learn==1.8.0
+torch==2.8.0+cpu
+pytabkit==1.8.0
+xrfm==0.4.5
+threadpoolctl==3.6.0

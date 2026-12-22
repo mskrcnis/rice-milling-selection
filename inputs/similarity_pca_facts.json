@@ -1,0 +1,71 @@
+{
+  "splits": [
+    {
+      "closest_max": 0.969262161279791,
+      "closest_min": 0.6323212536728697,
+      "closest_sum": 53.31728697355534,
+      "nearest5_sum": 52.837730982696705,
+      "pc_components": 16,
+      "pc_variance_fraction": 0.6643964052200317,
+      "profiles": 61,
+      "released_marker_columns": 61260,
+      "split": "G3"
+    },
+    {
+      "closest_max": 0.9874469474371531,
+      "closest_min": 0.668511263467189,
+      "closest_sum": 165.41787463271302,
+      "nearest5_sum": 163.237375122429,
+      "pc_components": 16,
+      "pc_variance_fraction": 0.6614001989364624,
+      "profiles": 177,
+      "released_marker_columns": 61260,
+      "split": "G2_F1"
+    },
+    {
+      "closest_max": 0.9901403852432256,
+      "closest_min": 0.5924420502775057,
+      "closest_sum": 170.97255958210906,
+      "nearest5_sum": 168.1588834476004,
+      "pc_components": 16,
+      "pc_variance_fraction": 0.662285566329956,
+      "profiles": 183,
+      "released_marker_columns": 61260,
+      "split": "G2_F2"
+    },
+    {
+      "closest_max": 0.9891609533137447,
+      "closest_min": 0.696865817825661,
+      "closest_sum": 172.7026118184786,
+      "nearest5_sum": 170.53370225269344,
+      "pc_components": 16,
+      "pc_variance_fraction": 0.6632871031761169,
+      "profiles": 185,
+      "released_marker_columns": 61260,
+      "split": "G2_F3"
+    },
+    {
+      "closest_max": 0.9901403852432256,
+      "closest_min": 0.7121612797910546,
+      "closest_sum": 179.43635324844922,
+      "nearest5_sum": 176.64449559255632,
+      "pc_components": 16,
+      "pc_variance_fraction": 0.6634279489517212,
+      "profiles": 192,
+      "released_marker_columns": 61260,
+      "split": "G2_F4"
+    },
+    {
+      "closest_max": 0.989781260202416,
+      "closest_min": 0.6323212536728697,
+      "closest_sum": 179.60994123408423,
+      "nearest5_sum": 176.6958210904342,
+      "pc_components": 16,
+      "pc_variance_fraction": 0.6589149236679077,
+      "profiles": 191,
+      "released_marker_columns": 61260,
+      "split": "G2_F5"
+    }
+  ],
+  "verification_boundary": "Categorical agreement reduced from saved per-line neighbor metadata; no marker matrix recomputation. PCA explained variance is an archived fitted-receipt fact checked against saved summary and PC artifact digest, not refitted."
+}

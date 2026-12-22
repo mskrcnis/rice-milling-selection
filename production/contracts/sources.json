@@ -1,0 +1,44 @@
+{
+  "acquisition": "Manual/offline input contract. No download is performed by production code.",
+  "coding": "Source jointly BEAGLE-imputed 0/1/2 codes; allele-count mapping and historical availability are unverified.",
+  "doi": "10.5061/dryad.x69p8czn8",
+  "files": {
+    "GenomicInformation.txt": {
+      "bytes": 59126027,
+      "repository_checksum": "md5:ff4c3308fb9c225cbabf6587d80256b9",
+      "sha256": "d5ca3cba8f7e66bb50bbfea038698ddbf109c0f9c346845420a3807751733608",
+      "url": "https://zenodo.org/api/records/8222856/files/GenomicInformation.txt/content"
+    },
+    "Lines.txt": {
+      "bytes": 1006798,
+      "repository_checksum": "md5:ff236c1226e758f657d9ad4e43781c8c",
+      "sha256": "644417788d35a4e236e084ecc24a230c9ed13c5896befdd052409470e6fed4f6",
+      "url": "https://zenodo.org/api/records/8222856/files/Lines.txt/content"
+    },
+    "Phenotypes.txt": {
+      "bytes": 9293354,
+      "repository_checksum": "md5:e1a27f241ee0a43afac3149611d9476c",
+      "sha256": "8e587890c3d5d479f4f43b7202eb365c4b866f4fe6f15c5d709ff2bc3eb33d0b",
+      "url": "https://zenodo.org/api/records/8222856/files/Phenotypes.txt/content"
+    },
+    "README.md": {
+      "bytes": 11866,
+      "repository_checksum": "md5:42b639b62c25e33e71a6ca0f1b0ee1ac",
+      "sha256": "da3cee8cee3121dc1f90c8b86604a070eda7bc4e2215b6106329235e0488ea52",
+      "url": "https://zenodo.org/api/records/8222856/files/README.md/content"
+    },
+    "SNPs.txt": {
+      "bytes": 1387621,
+      "repository_checksum": "md5:a20aa3e212d6ee092bd026f9086de819",
+      "sha256": "e00be78a14c446de7f5ed5996542719ddd54cb3b63bd74653298c9da1477196a",
+      "url": "https://zenodo.org/api/records/8222856/files/SNPs.txt/content"
+    },
+    "Trials.txt": {
+      "bytes": 64317,
+      "repository_checksum": "md5:5b04d04d4c06d14123be18d2c8de223b",
+      "sha256": "2a75b0b5488fd243093bb4f6178e31142c0f42e8e739f58130782529f7dc103a",
+      "url": "https://zenodo.org/api/records/8222856/files/Trials.txt/content"
+    }
+  },
+  "mirror_record": 8222856
+}

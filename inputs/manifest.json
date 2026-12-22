@@ -1,0 +1,56 @@
+{
+  "files": {
+    "benchmark_cells.csv.gz": {
+      "bytes": 776697,
+      "sha256": "fb9578376433da493c3890bdf972be4d58769be601aa046ea374a782d28cfc5b"
+    },
+    "benchmark_denominators.json": {
+      "bytes": 560,
+      "sha256": "ce8650210959f54b055dc1d02cf3b670aa18a9bab07600448d16c103ade3796b"
+    },
+    "effective_settings.json": {
+      "bytes": 2176,
+      "sha256": "f8bcf2afcd8b1b090f8cec93947591bd163e9309e759fd3067d3c61db541e6f0"
+    },
+    "exposure_diagnostics.json": {
+      "bytes": 103241,
+      "sha256": "3ec794a4f6afd16553ad23c01d75f1443225d47317321b1e8f6dfaba1531cb76"
+    },
+    "group_support.json": {
+      "bytes": 4583,
+      "sha256": "c9460622b784706ae4a699ad70246a096e804845a5f1d5461e7627edffe9b16c"
+    },
+    "input_manifest.json": {
+      "bytes": 859,
+      "sha256": "2742886756343e17ef93e269db91d53256e9f92c45bc6da36606673037774df0"
+    },
+    "residual_cells.csv.gz": {
+      "bytes": 392912,
+      "sha256": "1fa49f5f330c9f15db9b89724403c38eabf02ca7c5be28c6caf10a52bb3c68ab"
+    },
+    "residual_manifest.json": {
+      "bytes": 428,
+      "sha256": "fcb3448239e3968325d1f65897008bea3bd84b2c0763c3d1c599e9dbd0e740b3"
+    },
+    "sampling_diagnostics.json": {
+      "bytes": 40134,
+      "sha256": "7967aa6ef185c2bd883cc802e1bafd4da28580ed8f4ba8eb4aa2987eed60e0d0"
+    },
+    "similarity_pca_facts.json": {
+      "bytes": 2309,
+      "sha256": "03f820f0987cdf77248e9277785205f59d19a84ab6d896f6e78227b525181c33"
+    },
+    "source_provenance.json": {
+      "bytes": 70050,
+      "sha256": "8cf01aeb31aeaa7ebf1cd6795482ca8514a08ef9953e82205ee0a3511490a152"
+    },
+    "split_facts.json": {
+      "bytes": 1610,
+      "sha256": "b82cc7afcd286f3452715739b60916b6ba57a185b8462b3abb35d637ff452ac2"
+    },
+    "weather_diagnostics.json": {
+      "bytes": 25476,
+      "sha256": "609c3dc1211874749d9871dda46afa6455ca847484233ec36b46f4c4fd4e3a80"
+    }
+  }
+}

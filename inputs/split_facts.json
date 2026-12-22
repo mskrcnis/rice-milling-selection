@@ -1,0 +1,68 @@
+{
+  "cohort_flow": {
+    "complete_field_entries": 26810,
+    "eligible_entries": 6310,
+    "eligible_lines": 936,
+    "eligible_trials": 701,
+    "paired_uruguay_entries": 34423,
+    "removed_historical_entries": 2155,
+    "removed_recurring_lines": 53
+  },
+  "splits": [
+    {
+      "split": "G3",
+      "test_entries": 676,
+      "test_lines": 61,
+      "test_trials": 127,
+      "train_entries": 3479,
+      "train_lines": 875,
+      "train_trials": 324
+    },
+    {
+      "split": "G2_F1",
+      "test_entries": 1127,
+      "test_lines": 177,
+      "test_trials": 523,
+      "train_entries": 4507,
+      "train_lines": 751,
+      "train_trials": 572
+    },
+    {
+      "split": "G2_F2",
+      "test_entries": 1127,
+      "test_lines": 183,
+      "test_trials": 485,
+      "train_entries": 4507,
+      "train_lines": 745,
+      "train_trials": 574
+    },
+    {
+      "split": "G2_F3",
+      "test_entries": 1127,
+      "test_lines": 185,
+      "test_trials": 456,
+      "train_entries": 4507,
+      "train_lines": 743,
+      "train_trials": 572
+    },
+    {
+      "split": "G2_F4",
+      "test_entries": 1127,
+      "test_lines": 192,
+      "test_trials": 368,
+      "train_entries": 4507,
+      "train_lines": 736,
+      "train_trials": 563
+    },
+    {
+      "split": "G2_F5",
+      "test_entries": 1126,
+      "test_lines": 191,
+      "test_trials": 397,
+      "train_entries": 4508,
+      "train_lines": 737,
+      "train_trials": 574
+    }
+  ],
+  "verification_boundary": "Counts and isolation recomputed privately from archived row identities and profile hashes; identities are not redistributed."
+}

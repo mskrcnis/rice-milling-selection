@@ -1,0 +1,12 @@
+# Recorded direct runtime pins; install in a dedicated CPython 3.12.4 environment.
+# This installation has not been executed for the extracted package.
+--extra-index-url https://download.pytorch.org/whl/cu121
+numpy==2.0.1
+scipy==1.16.3
+pandas==2.2.2
+scikit-learn==1.8.0
+torch==2.5.1+cu121
+tabm==0.0.3
+pyarrow==26.0.1
+joblib==1.5.3
+threadpoolctl==3.6.0

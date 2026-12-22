@@ -1,0 +1,238 @@
+{
+  "delivery": {
+    "PCA_operations": 0,
+    "downloads": 0,
+    "files": {
+      "environment/requirements-core.txt": {
+        "bytes": 352,
+        "sha256": "fb33534293928aca1135a96c38d22a8a024f7c4fc6723e647df35b05ab1c6f64"
+      },
+      "environment/requirements-missing.txt": {
+        "bytes": 252,
+        "sha256": "c9e9fec0a17c75e5ef72c35ce70bad08fe77422289516fa9a25d7980cbffceb2"
+      },
+      "production/README.md": {
+        "bytes": 11186,
+        "sha256": "38a7d49b11ee198e9a9e5f1bcd6533684f610ee4a74ad3884616fb6571289db3"
+      },
+      "production/__init__.py": {
+        "bytes": 111,
+        "sha256": "ecc006563cd0e6f179933375318b34a09022e36699be2ca0de7905fad1910907"
+      },
+      "production/__main__.py": {
+        "bytes": 4466,
+        "sha256": "d204636b3112b501207b49a16ecc7c8d4d606dc6d59f95537afdd1041c921b7b"
+      },
+      "production/algebra.py": {
+        "bytes": 2775,
+        "sha256": "b705725b30eeefda54740575000b0b32fcef069b37fefba49c26bc5abb8386eb"
+      },
+      "production/benchmarks.py": {
+        "bytes": 8268,
+        "sha256": "03c9e26dbfb9bd1c134c2ea42e234a3f01ed0dc2bb5af85464dad8b28bd05875"
+      },
+      "production/contracts/article_inputs.json": {
+        "bytes": 14553,
+        "sha256": "2b50566073783aa7a218403a9291b4350d0c3fc06973ac032eb98ca6fc3b27cf"
+      },
+      "production/contracts/environments.json": {
+        "bytes": 751,
+        "sha256": "f6edf2ccf02131e6d741f6d61031e3607eea8e03f896061579b4027cfa79c871"
+      },
+      "production/contracts/extraction_provenance.json": {
+        "bytes": 2270,
+        "sha256": "fa80e69ac536282b1a107c8e58dbb147fa78686208efe824c96bc9e191f710f5"
+      },
+      "production/contracts/sources.json": {
+        "bytes": 2022,
+        "sha256": "12f323a0d53f8174c6aa2bf494c585682d2574c9bb59ca8c056ec42cbcd11ca7"
+      },
+      "production/contracts/weather_sources.json": {
+        "bytes": 17121,
+        "sha256": "697e33d2ef9c340ce5441364c193686e6dbb7731be2c8b92ef315f236ee20784"
+      },
+      "production/fit.py": {
+        "bytes": 18216,
+        "sha256": "3f8025e2314f9b3302fd88d5efdd4583ed575a483263ba1853d76eeeb15db29b"
+      },
+      "production/io.py": {
+        "bytes": 4697,
+        "sha256": "09cf03a45c6a0a8f3b96d8d0c5c1002ac4edb4006b92e5141c9232905724fa85"
+      },
+      "production/prepare.py": {
+        "bytes": 11996,
+        "sha256": "1d2e00deacaab5d9594d51e928fc2a6c60d83b1a3ed57be15c9263162cc72376"
+      },
+      "production/sensitivity.py": {
+        "bytes": 3986,
+        "sha256": "6cd04bdc38cf7fc5912adf3ac8123b566530138941f5bea002316a31466ce74d"
+      },
+      "production/tests/test_production_contracts.py": {
+        "bytes": 6198,
+        "sha256": "b911ae689a58ca90f03371e54e9f16ea2f7e7488694a9b9adbfcbae39646e907"
+      }
+    },
+    "fits": 0,
+    "fresh_fit_equivalence_verified": false,
+    "limitations": [
+      "Public source reconstruction has not been executed; strict roster/field/training-response hashes must pass before fitting.",
+      "G5 requires exact archived weather intermediate; automatic date-anchor/hourly-weather reconstruction is not implemented.",
+      "Environment pins were checked against existing interpreters, not installed in new environments.",
+      "Only static and literal algebraic tests were run, not synthetic model tests."
+    ],
+    "missing_environment_pyarrow_installed": false,
+    "missing_suite_parquet_reads": false,
+    "model_instances": 0,
+    "prediction_calls": 0,
+    "public_source_reconstruction_executed": false,
+    "source_preparation_executions": 0,
+    "standard_library_preflight_core_passed": true,
+    "standard_library_preflight_missing_passed": true,
+    "status": "passed_static_and_algebra_only",
+    "test_command": "python -B -m unittest discover -s production/tests -v",
+    "test_count": 12,
+    "weather_reconstruction_implemented": false
+  },
+  "preflight": {
+    "core": {
+      "PCA_operations": 0,
+      "environment": {
+        "environment": "core",
+        "expected_python": "3.12.4",
+        "packages": [
+          {
+            "actual": "1.5.3",
+            "expected": "1.5.3",
+            "package": "joblib",
+            "passed": true
+          },
+          {
+            "actual": "2.0.1",
+            "expected": "2.0.1",
+            "package": "numpy",
+            "passed": true
+          },
+          {
+            "actual": "2.2.2",
+            "expected": "2.2.2",
+            "package": "pandas",
+            "passed": true
+          },
+          {
+            "actual": "26.0.1",
+            "expected": "26.0.1",
+            "package": "pyarrow",
+            "passed": true
+          },
+          {
+            "actual": "1.8.0",
+            "expected": "1.8.0",
+            "package": "scikit-learn",
+            "passed": true
+          },
+          {
+            "actual": "1.16.3",
+            "expected": "1.16.3",
+            "package": "scipy",
+            "passed": true
+          },
+          {
+            "actual": "0.0.3",
+            "expected": "0.0.3",
+            "package": "tabm",
+            "passed": true
+          },
+          {
+            "actual": "3.6.0",
+            "expected": "3.6.0",
+            "package": "threadpoolctl",
+            "passed": true
+          },
+          {
+            "actual": "2.5.1+cu121",
+            "expected": "2.5.1+cu121",
+            "package": "torch",
+            "passed": true
+          }
+        ],
+        "passed": true,
+        "python": "3.12.4",
+        "python_passed": true
+      },
+      "fits": 0,
+      "mode": "fit_free_preflight",
+      "models_instantiated": 0,
+      "network_calls": 0,
+      "passed": true,
+      "prediction_calls": 0,
+      "scope": "Input/version checks are not evidence of a successful refit."
+    },
+    "missing": {
+      "PCA_operations": 0,
+      "environment": {
+        "environment": "missing",
+        "expected_python": "3.12.4",
+        "packages": [
+          {
+            "actual": "2.3.5",
+            "expected": "2.3.5",
+            "package": "numpy",
+            "passed": true
+          },
+          {
+            "actual": "2.2.3",
+            "expected": "2.2.3",
+            "package": "pandas",
+            "passed": true
+          },
+          {
+            "actual": "1.8.0",
+            "expected": "1.8.0",
+            "package": "pytabkit",
+            "passed": true
+          },
+          {
+            "actual": "1.8.0",
+            "expected": "1.8.0",
+            "package": "scikit-learn",
+            "passed": true
+          },
+          {
+            "actual": "1.17.0",
+            "expected": "1.17.0",
+            "package": "scipy",
+            "passed": true
+          },
+          {
+            "actual": "3.6.0",
+            "expected": "3.6.0",
+            "package": "threadpoolctl",
+            "passed": true
+          },
+          {
+            "actual": "2.8.0+cpu",
+            "expected": "2.8.0+cpu",
+            "package": "torch",
+            "passed": true
+          },
+          {
+            "actual": "0.4.5",
+            "expected": "0.4.5",
+            "package": "xrfm",
+            "passed": true
+          }
+        ],
+        "passed": true,
+        "python": "3.12.4",
+        "python_passed": true
+      },
+      "fits": 0,
+      "mode": "fit_free_preflight",
+      "models_instantiated": 0,
+      "network_calls": 0,
+      "passed": true,
+      "prediction_calls": 0,
+      "scope": "Input/version checks are not evidence of a successful refit."
+    }
+  }
+}

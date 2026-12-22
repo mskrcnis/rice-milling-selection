@@ -1,0 +1,51 @@
+{
+  "changes": "Removed project-global paths, audit hooks, legacy orchestration, reporting, and result reuse. Added explicit offline CLI, source/cohort/design hash gates and local fit receipts. No intentional recipe change.",
+  "refit_validated": false,
+  "source_files": [
+    {
+      "sha256": "4ec97de552bb64c6efa99c1e9d74926bca28fc9f5eaf325e7f788f6a351cbabf",
+      "source_relative_label": "rice_genomic_residual_6/residual.py"
+    },
+    {
+      "sha256": "008fde6a577f8476e70663aa00ce539fc0b7261f240de07aefa1809e742b5dfd",
+      "source_relative_label": "rice_genomic_g1_g5/run_genomic.py"
+    },
+    {
+      "sha256": "76c0c04f4a3610a4aa4d5909f06355ef8da311c38bbed2d057871cdfb2ba4039",
+      "source_relative_label": "rice_genomic_g6_g8/run_audit.py"
+    },
+    {
+      "sha256": "d32a844977af76088e95ed7dac716fec8e8d49fac79ffa7b8af2ef1a2a3b8623",
+      "source_relative_label": "rice_predictive_signal_e1_e5/investigate.py"
+    },
+    {
+      "sha256": "b96c35b71bff47758bfdf6b30bd6604e31868ffc8c7b73a13a746a6a9c2ee1a2",
+      "source_relative_label": "rice_feature_linkage/linkage.py"
+    },
+    {
+      "sha256": "18b170e5cb85567a012fae91e75f9d47ad96931d0d3da35945dd9540649f9d76",
+      "source_relative_label": "rice_feature_linkage/acquire.py"
+    },
+    {
+      "sha256": "49df9460ea9f5da92be4a5c5c5b48f965a80deb93581e443a9f4cecf71bf18d8",
+      "source_relative_label": "rice_final_eight_benchmarks/adapter.py"
+    },
+    {
+      "sha256": "284cf9be78caf335278fed485de0401cd9f933264f08c232885df20e976c291d",
+      "source_relative_label": "rice_final_eight_benchmarks/missing_adapter.py"
+    },
+    {
+      "sha256": "b8b2f5a3731b9e81c64dd62445416878da6a7cd940d4d348f99a6d90afac0eda",
+      "source_relative_label": "rice_final_eight_benchmarks/benchmark.py"
+    },
+    {
+      "sha256": "31211860ac0668b36b7b2c3f0ac9d02b9c5221187582d2c44c707a806a15773b",
+      "source_relative_label": "paper1_rice_milling_selection/src/prepare_uruguay.py"
+    },
+    {
+      "sha256": "60fd985dc5d5227666f4b9f784bcdd7fc4f0d92549319fa09b3a522c547e68bd",
+      "source_relative_label": "paper1_rice_milling_selection/src/data.py"
+    }
+  ],
+  "status": "Extracted code; no preparation, PCA, fitting, transformation, or prediction executed for this repository package."
+}

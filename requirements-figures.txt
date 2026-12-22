@@ -1,0 +1,3 @@
+# Verified existing rendering environment; fitting has separate recorded pins.
+numpy==2.0.1
+matplotlib==3.11.2

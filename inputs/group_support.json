@@ -1,0 +1,205 @@
+{
+  "evaluations": {
+    "historical": {
+      "groups": [
+        {
+          "count": 1168,
+          "distinct_lines": 1,
+          "entries": 1,
+          "rank_defined": false
+        },
+        {
+          "count": 1,
+          "distinct_lines": 2,
+          "entries": 2,
+          "rank_defined": false
+        },
+        {
+          "count": 304,
+          "distinct_lines": 2,
+          "entries": 2,
+          "rank_defined": true
+        },
+        {
+          "count": 208,
+          "distinct_lines": 3,
+          "entries": 3,
+          "rank_defined": true
+        },
+        {
+          "count": 200,
+          "distinct_lines": 4,
+          "entries": 4,
+          "rank_defined": true
+        },
+        {
+          "count": 94,
+          "distinct_lines": 5,
+          "entries": 5,
+          "rank_defined": true
+        },
+        {
+          "count": 84,
+          "distinct_lines": 6,
+          "entries": 6,
+          "rank_defined": true
+        },
+        {
+          "count": 71,
+          "distinct_lines": 7,
+          "entries": 7,
+          "rank_defined": true
+        },
+        {
+          "count": 33,
+          "distinct_lines": 8,
+          "entries": 8,
+          "rank_defined": true
+        },
+        {
+          "count": 25,
+          "distinct_lines": 9,
+          "entries": 9,
+          "rank_defined": true
+        },
+        {
+          "count": 16,
+          "distinct_lines": 10,
+          "entries": 10,
+          "rank_defined": true
+        },
+        {
+          "count": 10,
+          "distinct_lines": 11,
+          "entries": 11,
+          "rank_defined": true
+        },
+        {
+          "count": 5,
+          "distinct_lines": 12,
+          "entries": 12,
+          "rank_defined": true
+        },
+        {
+          "count": 6,
+          "distinct_lines": 13,
+          "entries": 13,
+          "rank_defined": true
+        },
+        {
+          "count": 4,
+          "distinct_lines": 16,
+          "entries": 16,
+          "rank_defined": true
+        }
+      ],
+      "large_group_original_trials": 252,
+      "original_trials": 574,
+      "rank_contributing_trials": 326
+    },
+    "later": {
+      "groups": [
+        {
+          "count": 4,
+          "distinct_lines": 1,
+          "entries": 1,
+          "rank_defined": false
+        },
+        {
+          "count": 18,
+          "distinct_lines": 2,
+          "entries": 2,
+          "rank_defined": true
+        },
+        {
+          "count": 15,
+          "distinct_lines": 3,
+          "entries": 3,
+          "rank_defined": true
+        },
+        {
+          "count": 40,
+          "distinct_lines": 4,
+          "entries": 4,
+          "rank_defined": true
+        },
+        {
+          "count": 15,
+          "distinct_lines": 5,
+          "entries": 5,
+          "rank_defined": true
+        },
+        {
+          "count": 10,
+          "distinct_lines": 6,
+          "entries": 6,
+          "rank_defined": true
+        },
+        {
+          "count": 6,
+          "distinct_lines": 7,
+          "entries": 7,
+          "rank_defined": true
+        },
+        {
+          "count": 4,
+          "distinct_lines": 8,
+          "entries": 8,
+          "rank_defined": true
+        },
+        {
+          "count": 3,
+          "distinct_lines": 9,
+          "entries": 9,
+          "rank_defined": true
+        },
+        {
+          "count": 2,
+          "distinct_lines": 10,
+          "entries": 10,
+          "rank_defined": true
+        },
+        {
+          "count": 2,
+          "distinct_lines": 11,
+          "entries": 11,
+          "rank_defined": true
+        },
+        {
+          "count": 1,
+          "distinct_lines": 12,
+          "entries": 12,
+          "rank_defined": true
+        },
+        {
+          "count": 1,
+          "distinct_lines": 17,
+          "entries": 17,
+          "rank_defined": true
+        },
+        {
+          "count": 2,
+          "distinct_lines": 19,
+          "entries": 19,
+          "rank_defined": true
+        },
+        {
+          "count": 2,
+          "distinct_lines": 21,
+          "entries": 21,
+          "rank_defined": true
+        },
+        {
+          "count": 2,
+          "distinct_lines": 22,
+          "entries": 22,
+          "rank_defined": true
+        }
+      ],
+      "large_group_original_trials": 105,
+      "original_trials": 127,
+      "rank_contributing_trials": 123
+    }
+  },
+  "verification_boundary": "Privately rebuilt from exact six primary forecasts, observed answers and trial-by-fold identities. Only frequency bins and distinct-trial counts are released."
+}
